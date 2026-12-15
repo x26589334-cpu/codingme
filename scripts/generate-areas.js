@@ -76,12 +76,12 @@ function header() {
   return `<header>
   <div class="wrap nav">
     <a class="logo" href="/"><span class="logo-mark">&lt;/&gt;</span>코딩미</a>
-    <a class="nav-cta" href="tel:010-3951-0535">무료 시범수업<span class="nav-cta-num">010-3951-0535</span></a>
+    <a class="nav-cta" href="/#apply">무료 시범수업</a>
   </div>
 </header>
 <div class="mobile-cta-bar">
-  <a class="mobile-cta-call" href="tel:010-3951-0535">☎ 전화</a>
-  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/sOXeVnpi" target="_blank" rel="noopener">💬 카톡</a>
+  <a class="mobile-cta-call" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅</a>
+  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/svHm7W8b" target="_blank" rel="noopener">💬 카톡</a>
   <a class="mobile-cta-apply" href="/#apply">무료체험</a>
 </div>`;
 }
@@ -92,7 +92,7 @@ function footer() {
 // actually displayed on the page (Google structured data guideline).
 const FAQ_MINI_ITEMS = [
   { q: '수업은 어떻게 진행되나요? 방문 수업도 가능한가요?', a: '코딩미는 1:1 화상 수업만 진행하며, 방문·대면 수업은 제공하지 않습니다. 화면 공유를 통해 실시간으로 코드를 함께 작성하고 확인하는 방식으로, 전국 어디서나 동일하게 수업받을 수 있습니다.' },
-  { q: '무료 시범수업은 어떻게 신청하나요?', a: '전화 또는 카카오톡으로 신청하시면 간단한 상담 후 무료 시범수업 일정을 잡아드립니다.' },
+  { q: '무료 시범수업은 어떻게 신청하나요?', a: '채팅 또는 카카오톡으로 신청하시면 간단한 상담 후 무료 시범수업 일정을 잡아드립니다.' },
 ];
 function faqMini() {
   return `<section>
@@ -188,7 +188,7 @@ ${districtLinks ? `<section class="cta-section" style="text-align:left;">
     <p>시범수업은 무료이며, 등록을 강요하지 않습니다.</p>
     <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
       <a class="btn-primary" href="/#apply">무료 시범수업 신청</a>
-      <a class="btn-ghost" href="tel:010-3951-0535">☎ 전화 문의</a>
+      <a class="btn-ghost" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅 문의</a>
     </div>
     <p style="margin-top:16px; font-size:13px;">${esc(region.name)}의 다른 트랙: ${otherTrack}</p>
     <p style="margin-top:8px;"><a href="/areas/" style="color:var(--cyan-dark); font-weight:700;">전국 지역별 코딩과외 전체 보기 →</a></p>
@@ -249,7 +249,7 @@ ${faqMini()}
     <p>시범수업은 무료이며, 등록을 강요하지 않습니다.</p>
     <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
       <a class="btn-primary" href="/#apply">무료 시범수업 신청</a>
-      <a class="btn-ghost" href="tel:010-3951-0535">☎ 전화 문의</a>
+      <a class="btn-ghost" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅 문의</a>
     </div>
     <p style="margin-top:16px;"><a href="${parentUrl}" style="color:var(--cyan-dark); font-weight:700;">${esc(region.name)} 전체 보기 →</a> · <a href="/areas/" style="color:var(--cyan-dark); font-weight:700;">전국 지역별 코딩과외 전체 보기 →</a></p>
   </div>

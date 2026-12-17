@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://coding.me.kr/sitemap.xml
 Sitemap: https://coding.me.kr/sitemap-areas.xml
+Sitemap: https://coding.me.kr/sitemap-schools.xml

@@ -21,3 +21,4 @@ Sitemap: https://coding.me.kr/sitemap-schools-jeonnam.xml
 Sitemap: https://coding.me.kr/sitemap-schools-jeonbuk.xml
 Sitemap: https://coding.me.kr/sitemap-schools-gangwon.xml
 Sitemap: https://coding.me.kr/sitemap-schools-jeju.xml
+#DaumWebMasterTool:af04afe768e8e1bd8e2d93ece1eb9073dc740dbb71a66e92f102db3ea74f0a63:NL+/hHI9BCi+CkEzk7qTug==

@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#1a1b3a">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<title>경기 중·고등학교별 코딩과외 안내 | 정보 수행평가·파이썬 - 코딩미</title>
+<meta name="description" content="경기의 중학교와 고등학교를 시·군·구별로 모았습니다. 학교를 누르면 정보 과목과 시험 일정, 코딩 수업 안내를 볼 수 있습니다. 중학교 689곳, 고등학교 501곳.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://coding.me.kr/schools-gyeonggi.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="코딩미">
+<meta property="og:title" content="경기 중·고등학교별 코딩과외 안내 | 정보 수행평가·파이썬 - 코딩미">
+<meta property="og:description" content="경기의 중학교와 고등학교를 시·군·구별로 모았습니다. 학교를 누르면 정보 과목과 시험 일정, 코딩 수업 안내를 볼 수 있습니다. 중학교 689곳, 고등학교 501곳.">
+<meta property="og:url" content="https://coding.me.kr/schools-gyeonggi.html">
+<meta property="og:image" content="https://coding.me.kr/og-image.jpg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1a1b3a;
+    --ink-2:#262755;
+    --paper:#f5f6fb;
+    --paper-2:#ffffff;
+    --cyan:#06b6d4;
+    --cyan-dark:#0891b2;
+    --cyan-light:#d6f5fb;
+    --violet:#6c5ce7;
+    --violet-light:#ece9fc;
+    --green:#22c55e;
+    --green-light:#dcfce7;
+    --slate:#5c6178;
+    --slate-2:#9498ab;
+    --line:#e3e5f0;
+    --line-dark:#33355e;
+    --radius:16px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Pretendard', -apple-system, sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{font-family:'Pretendard', sans-serif; font-weight:800; letter-spacing:-0.02em;}
+  .mono{font-family:'JetBrains Mono', monospace;}
+  a{color:inherit; text-decoration:none;}
+  button{font-family:inherit; cursor:pointer;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 32px;}
+  :focus-visible{outline:2px solid var(--cyan); outline-offset:3px;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky; top:0; z-index:100;
+    background:rgba(245,246,251,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex; align-items:center; justify-content:space-between; height:76px;}
+  .logo{display:flex; align-items:center; gap:10px; font-weight:800; font-size:19px; color:var(--ink);}
+  .logo-mark{
+    width:36px; height:36px; border-radius:10px;
+    background:linear-gradient(135deg, var(--ink), var(--cyan-dark));
+    display:flex; align-items:center; justify-content:center;
+    color:var(--cyan-light); font-size:14px; font-weight:700;
+    font-family:'JetBrains Mono', monospace;
+  }
+  .nav-links{display:flex; gap:20px; font-size:13.5px; font-weight:600; color:var(--slate);}
+  .nav-links a{position:relative; padding:6px 0; white-space:nowrap;}
+  .nav-links a:hover{color:var(--ink);}
+  .nav-links a::after{
+    content:''; position:absolute; left:0; bottom:0; width:0; height:2px; border-radius:2px;
+    background:var(--cyan); transition:width .25s ease;
+  }
+  .nav-links a:hover::after{width:100%;}
+  .nav-cta{
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px;
+    background:var(--ink); color:#fff; font-size:13.5px; font-weight:700; line-height:1.2;
+    padding:10px 20px; border:none; border-radius:10px; letter-spacing:0.01em;
+  }
+  .nav-cta-num{font-family:'JetBrains Mono', monospace; font-size:11px; font-weight:500; color:var(--cyan-light); letter-spacing:0;}
+  .nav-cta:hover{background:var(--ink-2);}
+  .nav-right{display:flex; align-items:center; gap:14px;}
+  .burger{
+    display:none; width:38px; height:38px; padding:0; border:none; background:transparent;
+    flex-direction:column; align-items:center; justify-content:center; gap:5px; flex-shrink:0;
+  }
+  .burger span{display:block; width:22px; height:2px; border-radius:2px; background:var(--ink); transition:transform .2s ease, opacity .2s ease;}
+  .burger.active span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .burger.active span:nth-child(2){opacity:0;}
+  .burger.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+  .mobile-nav{
+    display:none; flex-direction:column; background:var(--paper-2);
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  }
+  .mobile-nav.open{display:flex;}
+  .mobile-nav a{padding:17px 32px; font-size:15px; font-weight:700; color:var(--ink); border-bottom:1px solid var(--line);}
+  .mobile-nav a:last-child{border-bottom:none;}
+
+  /* ---------- Mobile sticky CTA bar ---------- */
+  .mobile-cta-bar{
+    display:none; position:fixed; left:0; right:0; bottom:0; z-index:200;
+    background:var(--paper-2); border-top:1px solid var(--line);
+    box-shadow:0 -6px 18px rgba(26,27,58,0.12);
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    gap:10px;
+  }
+  .mobile-cta-bar a, .mobile-cta-bar button{
+    flex:1; display:flex; align-items:center; justify-content:center; gap:6px;
+    height:48px; font-size:14.5px; font-weight:700; border:none; border-radius:10px;
+  }
+  .mobile-cta-call{background:var(--ink); color:#fff;}
+  .mobile-cta-kakao{background:#FEE500; color:#191919;}
+  .mobile-cta-apply{background:var(--cyan); color:#fff;}
+
+  /* ---------- Hero ---------- */
+  .hero{background:var(--ink); color:#fff; position:relative; overflow:hidden;}
+  .hero::after{
+    content:''; position:absolute; inset:-12px;
+    background:url('/assets/hero-bg.jpg') center/cover no-repeat;
+    filter:blur(5px) brightness(0.55) saturate(1.1);
+    z-index:0;
+  }
+  .hero::before{
+    content:''; position:absolute; inset:0; z-index:1;
+    background:
+      radial-gradient(ellipse 600px 400px at 85% 10%, rgba(6,182,212,0.22), transparent 60%),
+      radial-gradient(ellipse 500px 350px at 10% 90%, rgba(108,92,231,0.18), transparent 60%);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid; grid-template-columns:1.15fr 0.85fr; gap:60px; padding:92px 0 80px; align-items:center; position:relative; z-index:2;}
+  .hero-eyebrow{display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:700; color:var(--cyan-light); letter-spacing:0.06em; margin-bottom:20px; font-family:'JetBrains Mono', monospace;}
+  .hero-eyebrow .dot{width:6px; height:6px; border-radius:50%; background:var(--cyan);}
+  .hero h1{font-size:44px; line-height:1.32; color:#fff; margin-bottom:20px;}
+  .hero h1 em{font-style:normal; color:var(--cyan-light);}
+  .hero p{font-size:16px; color:#c4c6e0; max-width:500px; margin-bottom:30px;}
+  .hero-actions{display:flex; gap:14px; flex-wrap:wrap;}
+  .btn-primary{background:var(--cyan); color:#fff; font-weight:700; font-size:14.5px; padding:15px 28px; border:none; border-radius:10px; letter-spacing:0.01em;}
+  .btn-primary:hover{background:var(--cyan-dark);}
+  .btn-ghost{background:transparent; color:#fff; font-weight:600; font-size:14.5px; padding:15px 26px; border:1px solid rgba(255,255,255,0.25); border-radius:10px;}
+  .btn-ghost:hover{border-color:#fff;}
+
+  .hero-card{background:var(--ink-2); border:1px solid var(--line-dark); border-radius:20px; padding:32px 28px; position:relative;}
+  .hero-card-label{font-size:12px; color:#9a9dc2; letter-spacing:0.08em; margin-bottom:6px; font-family:'JetBrains Mono', monospace;}
+  .hero-card-title{font-size:16px; color:#f0f1fa; font-weight:700; margin-bottom:22px;}
+  .hero-stat{display:flex; align-items:center; gap:14px; padding:13px 0; border-top:1px solid var(--line-dark);}
+  .hero-stat:first-of-type{border-top:none;}
+  .hero-stat-icon{flex-shrink:0; width:38px; height:38px; border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:16px; background:rgba(255,255,255,0.06);}
+  .hero-stat b{display:block; font-size:14px; color:#f0f1fa; font-weight:700;}
+  .hero-stat span{font-size:12.5px; color:#9a9dc2;}
+
+  /* ---------- Section shared ---------- */
+  section{padding:92px 0;}
+  .section-head{max-width:640px; margin-bottom:52px;}
+  .section-head.center{max-width:660px; margin-left:auto; margin-right:auto; text-align:center;}
+  .eyebrow-line{display:flex; align-items:center; gap:10px; margin-bottom:16px;}
+  .section-head.center .eyebrow-line{justify-content:center;}
+  .eyebrow-line .bar{width:24px; height:3px; border-radius:2px; background:var(--cyan);}
+  .eyebrow-line span{font-size:13px; font-weight:700; color:var(--cyan-dark); letter-spacing:0.08em; font-family:'JetBrains Mono', monospace;}
+  .section-head h2{font-size:32px; line-height:1.4; color:var(--ink);}
+  .section-head p{font-size:15px; color:var(--slate); margin-top:14px;}
+
+  /* ---------- Why necessary ---------- */
+  #why-necessary{background:var(--paper-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .thinking-badges{display:flex; justify-content:center; gap:24px; margin:0 0 44px; flex-wrap:wrap;}
+  .thinking-badge{display:flex; flex-direction:column; align-items:center; gap:10px; width:140px;}
+  .thinking-badge-icon{width:64px; height:64px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:26px; background:var(--cyan-light); color:var(--cyan-dark);}
+  .thinking-badge span{font-size:13.5px; font-weight:700; color:var(--ink); text-align:center;}
+  .fact-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; max-width:960px; margin:0 auto;}
+  .compare-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; max-width:960px; margin:40px auto 0;}
+  .compare-card{background:var(--paper-2); border:1px solid var(--line); border-radius:var(--radius); padding:24px 22px;}
+  .compare-card h4{font-family:'JetBrains Mono', monospace; font-size:13px; font-weight:700; color:var(--cyan-dark); margin-bottom:16px; letter-spacing:0.04em;}
+  .compare-row{padding:12px 0; border-top:1px solid var(--line);}
+  .compare-row:first-of-type{border-top:none; padding-top:0;}
+  .compare-row b{display:block; font-size:11.5px; color:var(--slate-2); margin-bottom:4px; font-weight:600;}
+  .compare-row span{font-size:13px; color:var(--ink); line-height:1.6;}
+  .compare-source{text-align:right; font-size:11.5px; color:var(--slate-2); margin-top:16px; max-width:960px; margin-left:auto; margin-right:auto;}
+  .fact-card{background:var(--paper); border:1px solid var(--line); border-radius:var(--radius); padding:26px 24px;}
+  .fact-year{font-family:'JetBrains Mono', monospace; font-size:13px; font-weight:700; color:var(--cyan-dark); margin-bottom:10px;}
+  .fact-card h3{font-size:16px; margin-bottom:8px; color:var(--ink);}
+  .fact-card p{font-size:13.5px; color:var(--slate); line-height:1.7;}
+
+  /* ---------- Process ---------- */
+  .process{background:var(--ink); color:#fff;}
+  .process .section-head h2{color:#fff;}
+  .process .section-head p{color:#c4c6e0;}
+  .process-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:20px;}
+  .p-step{position:relative; background:rgba(255,255,255,0.05); border:1px solid var(--line-dark); border-radius:var(--radius); padding:28px 24px;}
+  .p-num{
+    width:44px; height:44px; border-radius:10px; background:var(--cyan);
+    display:flex; align-items:center; justify-content:center; font-family:'JetBrains Mono', monospace;
+    font-size:15px; color:#fff; font-weight:700; margin-bottom:20px;
+  }
+  .p-step h3{font-size:16.5px; margin-bottom:10px; color:#fff;}
+  .p-step p{font-size:13.5px; color:#c4c6e0;}
+
+  /* ---------- Tracks ---------- */
+  .track-section{padding:80px 0; border-bottom:1px solid var(--line);}
+  .track-head{display:flex; align-items:flex-start; justify-content:space-between; gap:32px; margin-bottom:44px; flex-wrap:wrap;}
+  .track-tag{display:inline-block; font-family:'JetBrains Mono', monospace; font-size:12px; font-weight:700; letter-spacing:0.06em; padding:6px 12px; border-radius:999px; margin-bottom:14px;}
+  .track-js .track-tag{background:var(--violet-light); color:var(--violet);}
+  .track-py .track-tag{background:var(--green-light); color:#16803f;}
+  .track-head h2{font-size:28px; color:var(--ink); margin-bottom:10px;}
+  .track-head p{font-size:14.5px; color:var(--slate); max-width:480px;}
+  .track-meta{display:flex; flex-direction:column; gap:10px; flex-shrink:0; min-width:220px;}
+  .track-meta-item{display:flex; gap:10px; font-size:13px; color:var(--ink);}
+  .track-meta-item b{color:var(--slate-2); font-weight:600; min-width:76px;}
+  .level-grid{display:grid; grid-template-columns:repeat(5, 1fr); gap:14px;}
+  .track-py .level-grid{grid-template-columns:repeat(4, 1fr);}
+  .level-card{background:var(--paper-2); border:1px solid var(--line); border-radius:14px; padding:20px 16px; text-align:center;}
+  .track-js .level-card{border-top:3px solid var(--violet);}
+  .track-py .level-card{border-top:3px solid var(--green);}
+  .level-badge{font-family:'JetBrains Mono', monospace; font-size:12px; font-weight:700; margin-bottom:10px;}
+  .track-js .level-badge{color:var(--violet);}
+  .track-py .level-badge{color:#16803f;}
+  .level-card h4{font-size:13.5px; margin-bottom:6px; color:var(--ink); font-weight:700;}
+  .level-card p{font-size:11.5px; color:var(--slate); line-height:1.5;}
+
+  /* ---------- CTA / form ---------- */
+  .cta-section{background:var(--paper-2); border-top:1px solid var(--line);}
+  .cta-grid{display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:start;}
+  .cta-left h2{font-size:32px; margin-bottom:18px; color:var(--ink);}
+  .cta-left p{font-size:15px; color:var(--slate); margin-bottom:28px; max-width:420px;}
+  .cta-info-item{display:flex; gap:14px; margin-bottom:20px; align-items:flex-start;}
+  .cta-info-icon{width:38px; height:38px; border-radius:10px; background:var(--cyan-light); flex-shrink:0; display:flex; align-items:center; justify-content:center; color:var(--cyan-dark); font-size:15px;}
+  .cta-info-item b{display:block; font-size:14px; color:var(--ink); margin-bottom:2px;}
+  .cta-info-item span{font-size:13px; color:var(--slate);}
+
+  .form-card{background:var(--ink); padding:40px; color:#fff; border-radius:20px;}
+  .form-row{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:14px;}
+  .field{margin-bottom:14px;}
+  .field label{display:block; font-size:12.5px; color:#9a9dc2; margin-bottom:7px; font-weight:600;}
+  .field input, .field select{
+    width:100%; padding:12px 14px; background:var(--ink-2); border:1px solid var(--line-dark);
+    color:#fff; font-size:16px; font-family:inherit; border-radius:10px;
+  }
+  .field input::placeholder{color:#6d70a0;}
+  .field input:focus, .field select:focus{border-color:var(--cyan); outline:none;}
+  .form-submit{width:100%; padding:15px; background:var(--cyan); color:#fff; border:none; border-radius:10px; font-weight:700; font-size:14.5px; margin-top:8px;}
+  .form-submit:hover{background:var(--cyan-dark);}
+  .form-note{font-size:11.5px; color:#9a9dc2; margin-top:12px; text-align:center;}
+
+  /* ---------- News ---------- */
+  .news-grid{display:flex; flex-direction:column; gap:18px; max-width:760px; margin:0 auto;}
+  .news-card{background:var(--paper-2); border:1px solid var(--line); border-radius:12px; padding:28px 26px;}
+  .news-date{font-size:12px; font-weight:700; color:var(--cyan-dark); letter-spacing:0.04em; margin-bottom:10px;}
+  .news-card h3{font-size:16px; line-height:1.5; margin-bottom:10px; color:var(--ink);}
+  .news-card p{font-size:13.5px; color:var(--slate); line-height:1.75; margin-bottom:12px;}
+  .news-card a{font-size:12.5px; font-weight:700; color:var(--cyan-dark); text-decoration:underline;}
+
+  /* ---------- FAQ ---------- */
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-q{display:flex; justify-content:space-between; align-items:center; padding:22px 4px; cursor:pointer; font-size:15.5px; font-weight:700; color:var(--ink);}
+  .faq-q .plus{font-family:'JetBrains Mono', monospace; color:var(--cyan); font-size:18px; transition:transform .2s ease;}
+  .faq-item.open .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0; overflow:hidden; transition:max-height .3s ease;}
+  .faq-item.open .faq-a{max-height:260px;}
+  .faq-a p{padding:0 4px 22px; font-size:14px; color:var(--slate); max-width:640px;}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--ink); color:#9a9dc2; padding:56px 0 28px;}
+  .foot-grid{display:grid; grid-template-columns:1.2fr 1fr 1fr 1fr; gap:40px; margin-bottom:40px;}
+  .foot-logo{font-size:19px; font-weight:800; color:#fff; margin-bottom:14px;}
+  .foot-grid p{font-size:13px; line-height:1.8;}
+  .foot-col h4{font-size:13px; color:#fff; margin-bottom:16px; font-weight:700;}
+  .foot-col a{display:block; font-size:13px; margin-bottom:10px; color:#9a9dc2;}
+  .foot-col a:hover{color:var(--cyan-light);}
+  .foot-keywords{border-top:1px solid var(--line-dark); padding:22px 0; font-size:12px; line-height:2;}
+  .foot-keywords b{color:#e3e5f5; font-weight:600; margin-right:8px;}
+  .foot-bottom{border-top:1px solid var(--line-dark); padding-top:22px; font-size:12px; display:flex; justify-content:space-between;}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:900px){
+    body{padding-bottom:70px;}
+    .nav-links{display:none;}
+    .burger{display:flex;}
+    .mobile-cta-bar{display:flex;}
+    section{padding:60px 0;}
+    .track-section{padding:56px 0;}
+    .section-head{margin-bottom:32px;}
+    .hero-grid{grid-template-columns:1fr; padding:40px 0 48px; gap:32px;}
+    .hero h1{font-size:32px;}
+    .fact-grid{grid-template-columns:1fr;}
+    .compare-grid{grid-template-columns:1fr;}
+    .process-grid{grid-template-columns:1fr;}
+    .track-head{flex-direction:column;}
+    .level-grid{grid-template-columns:repeat(3, 1fr);}
+    .track-py .level-grid{grid-template-columns:repeat(2, 1fr);}
+    .cta-grid{grid-template-columns:1fr; gap:36px;}
+    .form-card{padding:28px 22px;}
+    .form-row{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr; row-gap:28px;}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 20px;}
+    .nav{height:64px;}
+    section{padding:44px 0;}
+    .hero h1{font-size:27px;}
+    .section-head h2{font-size:25px;}
+    .hero-actions{flex-direction:column;}
+    .hero-actions button, .hero-actions a{width:100%;}
+    .level-grid{grid-template-columns:1fr 1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .foot-bottom{flex-direction:column; gap:6px; align-items:flex-start;}
+  }
+  @media (max-width:420px){
+    .level-grid{grid-template-columns:1fr;}
+  }
+
+  /* ---------- Subpage: breadcrumb & page hero ---------- */
+  .breadcrumb{max-width:1180px; margin:0 auto; padding:16px 32px; font-size:12.5px; color:var(--slate-2);}
+  .breadcrumb a{color:var(--slate-2);}
+  .breadcrumb a:hover{color:var(--cyan-dark);}
+  .breadcrumb .sep{margin:0 6px;}
+  .page-hero{background:var(--ink); color:#fff; position:relative; overflow:hidden; padding:52px 0 64px;}
+  .page-hero::after{content:''; position:absolute; inset:-12px; background:url('/assets/hero-bg.jpg') center/cover no-repeat; filter:blur(5px) brightness(0.5) saturate(1.1); z-index:0;}
+  .page-hero::before{content:''; position:absolute; inset:0; z-index:1; background:radial-gradient(ellipse 600px 400px at 85% 10%, rgba(6,182,212,0.22), transparent 60%); pointer-events:none;}
+  .page-hero .wrap{position:relative; z-index:2;}
+  .page-hero h1{font-size:34px; line-height:1.38; color:#fff; margin-bottom:16px; max-width:720px;}
+  .page-hero h1 em{font-style:normal; color:var(--cyan-light);}
+  .page-hero p{font-size:15px; color:#c4c6e0; max-width:600px; margin-bottom:26px;}
+  .sibling-links{display:flex; gap:12px; flex-wrap:wrap; margin-top:22px; justify-content:center;}
+  .sibling-links a{font-size:13px; font-weight:700; color:var(--cyan-dark); background:var(--cyan-light); padding:9px 16px; border-radius:999px;}
+  .sibling-links a:hover{background:var(--cyan); color:#fff;}
+  .btn-ghost-light{background:transparent; color:var(--ink); font-weight:600; font-size:14.5px; padding:15px 26px; border:1px solid var(--line); border-radius:10px;}
+  .btn-ghost-light:hover{border-color:var(--ink);}
+  @media (max-width:640px){ .breadcrumb{padding:16px 20px;} .page-hero h1{font-size:25px;} }
+</style>
+<link rel="stylesheet" href="/assets/school-page.css?v=20261217b">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/"><span class="logo-mark">&lt;/&gt;</span>코딩미</a>
+    <nav class="nav-links">
+      <a href="/#why-necessary">왜 필수인가</a>
+      <a href="/#process">진행 방식</a>
+      <a href="/#track-js">자바스크립트</a>
+      <a href="/#track-py">파이썬</a>
+      <a href="/elementary.html">초등</a>
+      <a href="/middle.html">중학</a>
+      <a href="/high.html">고등</a>
+      <a href="/#news">뉴스</a>
+      <a href="/#faq">FAQ</a>
+    </nav>
+    <div class="nav-right">
+      <a class="nav-cta" href="/#apply">무료 시범수업</a>
+      <button class="burger" id="burgerBtn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="/#why-necessary">왜 필수인가</a>
+    <a href="/#process">진행 방식</a>
+    <a href="/#track-js">자바스크립트</a>
+    <a href="/#track-py">파이썬</a>
+    <a href="/elementary.html">초등코딩</a>
+    <a href="/middle.html">중학코딩</a>
+    <a href="/high.html">고등코딩</a>
+    <a href="/#news">뉴스</a>
+    <a href="/#faq">FAQ</a>
+    <a href="https://kukje-gwaoe.co.kr/" target="_blank" rel="noopener">국제학교전문과외</a>
+  </nav>
+</header>
+
+<div class="mobile-cta-bar">
+  <a class="mobile-cta-call" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅</a>
+  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/svHm7W8b" target="_blank" rel="noopener">💬 카톡</a>
+  <a class="mobile-cta-apply" href="/#apply">무료체험</a>
+</div>
+
+<div class="breadcrumb"><a href="/">홈</a><span class="sep">/</span><a href="/schools.html">학교 안내</a><span class="sep">/</span><span>경기</span></div>
+
+<div class="cm-hero"><div class="wrap"><h1>경기 학교별 코딩과외 안내</h1><p>경기의 중학교와 고등학교를 시·군·구별로 모았습니다. 학교를 누르면 정보 과목과 시험 일정, 코딩 수업 안내를 볼 수 있습니다. 중학교 689곳, 고등학교 501곳.</p></div></div>
+
+<!--학교목록-->
+<div class="wrap" id="local-schools">
+<section class="cm-dir"><h2>고등학교</h2><div class="cm-grp"><h3>수원시</h3><div class="cm-chips"><a href="/school/경기과학고-코딩과외.html">경기과학고</a><a href="/school/경기대명고-코딩과외.html">경기대명고</a><a href="/school/경기체고-코딩과외.html">경기체고</a><a href="/school/고색고-코딩과외.html">고색고</a><a href="/school/곡정고-코딩과외.html">곡정고</a><a href="/school/광교고-코딩과외.html">광교고</a><a href="/school/권선고-코딩과외.html">권선고</a><a href="/school/대평고-코딩과외.html">대평고</a><a href="/school/동우여고-코딩과외.html">동우여고</a><a href="/school/동원동우고-코딩과외.html">동원동우고</a><a href="/school/망포고-코딩과외.html">망포고</a><a href="/school/매원고-코딩과외.html">매원고</a><a href="/school/매탄고-코딩과외.html">매탄고</a><a href="/school/매향여자정보고-코딩과외.html">매향여자정보고</a><a href="/school/삼일고-수원시-코딩과외.html">삼일고</a><a href="/school/삼일공고-코딩과외.html">삼일공고</a><a href="/school/수성고-수원시-코딩과외.html">수성고</a><a href="/school/수원고-코딩과외.html">수원고</a><a href="/school/수원공고-코딩과외.html">수원공고</a><a href="/school/수원농생명과학고-코딩과외.html">수원농생명과학고</a><a href="/school/수원여고-코딩과외.html">수원여고</a><a href="/school/수원외고-코딩과외.html">수원외고</a><a href="/school/수원정보과학고-코딩과외.html">수원정보과학고</a><a href="/school/수원칠보고-코딩과외.html">수원칠보고</a><a href="/school/수원하이텍고-코딩과외.html">수원하이텍고</a><a href="/school/수일고-코딩과외.html">수일고</a><a href="/school/숙지고-코딩과외.html">숙지고</a><a href="/school/영덕고-수원시-코딩과외.html">영덕고</a><a href="/school/영복여고-코딩과외.html">영복여고</a><a href="/school/영생고-코딩과외.html">영생고</a><a href="/school/영신여고-수원시-코딩과외.html">영신여고</a><a href="/school/유신고-코딩과외.html">유신고</a><a href="/school/율천고-코딩과외.html">율천고</a><a href="/school/이의고-코딩과외.html">이의고</a><a href="/school/장안고-코딩과외.html">장안고</a><a href="/school/조원고-코딩과외.html">조원고</a><a href="/school/중앙기독고-코딩과외.html">중앙기독고</a><a href="/school/창현고-코딩과외.html">창현고</a><a href="/school/천천고-코딩과외.html">천천고</a><a href="/school/청명고-코딩과외.html">청명고</a><a href="/school/태장고-코딩과외.html">태장고</a><a href="/school/한봄고-코딩과외.html">한봄고</a><a href="/school/호매실고-코딩과외.html">호매실고</a><a href="/school/화홍고-코딩과외.html">화홍고</a><a href="/school/효원고-코딩과외.html">효원고</a></div></div><div class="cm-grp"><h3>고양시</h3><div class="cm-chips"><a href="/school/가좌고-고양시-코딩과외.html">가좌고</a><a href="/school/경기영상과학고-코딩과외.html">경기영상과학고</a><a href="/school/고양고-코딩과외.html">고양고</a><a href="/school/고양국제고-코딩과외.html">고양국제고</a><a href="/school/고양동산고-코딩과외.html">고양동산고</a><a href="/school/고양예고-코딩과외.html">고양예고</a><a href="/school/고양외고-코딩과외.html">고양외고</a><a href="/school/고양일고-코딩과외.html">고양일고</a><a href="/school/능곡고-코딩과외.html">능곡고</a><a href="/school/대화고-고양시-코딩과외.html">대화고</a><a href="/school/덕이고-코딩과외.html">덕이고</a><a href="/school/도래울고-코딩과외.html">도래울고</a><a href="/school/무원고-코딩과외.html">무원고</a><a href="/school/백마고-코딩과외.html">백마고</a><a href="/school/백석고-고양시-코딩과외.html">백석고</a><a href="/school/백송고-코딩과외.html">백송고</a><a href="/school/백신고-코딩과외.html">백신고</a><a href="/school/백양고-코딩과외.html">백양고</a><a href="/school/서정고-코딩과외.html">서정고</a><a href="/school/성사고-코딩과외.html">성사고</a><a href="/school/세원고-코딩과외.html">세원고</a><a href="/school/신원고-코딩과외.html">신원고</a><a href="/school/신일비즈니스고-코딩과외.html">신일비즈니스고</a><a href="/school/안곡고-코딩과외.html">안곡고</a><a href="/school/일산고-코딩과외.html">일산고</a><a href="/school/일산국제컨벤션고-코딩과외.html">일산국제컨벤션고</a><a href="/school/일산대진고-코딩과외.html">일산대진고</a><a href="/school/일산동고-코딩과외.html">일산동고</a><a href="/school/저동고-코딩과외.html">저동고</a><a href="/school/저현고-코딩과외.html">저현고</a><a href="/school/정발고-코딩과외.html">정발고</a><a href="/school/주엽고-코딩과외.html">주엽고</a><a href="/school/중산고-고양시-코딩과외.html">중산고</a><a href="/school/풍동고-코딩과외.html">풍동고</a><a href="/school/행신고-코딩과외.html">행신고</a><a href="/school/향동고-코딩과외.html">향동고</a><a href="/school/화수고-코딩과외.html">화수고</a><a href="/school/화정고-코딩과외.html">화정고</a></div></div><div class="cm-grp"><h3>성남시</h3><div class="cm-chips"><a href="/school/계원예고-코딩과외.html">계원예고</a><a href="/school/낙생고-코딩과외.html">낙생고</a><a href="/school/늘푸른고-코딩과외.html">늘푸른고</a><a href="/school/돌마고-코딩과외.html">돌마고</a><a href="/school/동광고-코딩과외.html">동광고</a><a href="/school/보평고-코딩과외.html">보평고</a><a href="/school/복정고-코딩과외.html">복정고</a><a href="/school/분당경영고-코딩과외.html">분당경영고</a><a href="/school/분당고-코딩과외.html">분당고</a><a href="/school/분당대진고-코딩과외.html">분당대진고</a><a href="/school/분당아람고-코딩과외.html">분당아람고</a><a href="/school/분당영덕여고-코딩과외.html">분당영덕여고</a><a href="/school/분당중앙고-코딩과외.html">분당중앙고</a><a href="/school/불곡고-코딩과외.html">불곡고</a><a href="/school/서현고-코딩과외.html">서현고</a><a href="/school/성남고-성남시-코딩과외.html">성남고</a><a href="/school/성남여고-코딩과외.html">성남여고</a><a href="/school/성남외고-코딩과외.html">성남외고</a><a href="/school/성남테크노과학고-코딩과외.html">성남테크노과학고</a><a href="/school/성보경영고-코딩과외.html">성보경영고</a><a href="/school/성일고-성남시-코딩과외.html">성일고</a><a href="/school/성일정보고-코딩과외.html">성일정보고</a><a href="/school/송림고-코딩과외.html">송림고</a><a href="/school/수내고-코딩과외.html">수내고</a><a href="/school/숭신고-코딩과외.html">숭신고</a><a href="/school/야탑고-코딩과외.html">야탑고</a><a href="/school/양영디지털고-코딩과외.html">양영디지털고</a><a href="/school/운중고-코딩과외.html">운중고</a><a href="/school/위례한빛고-코딩과외.html">위례한빛고</a><a href="/school/이매고-코딩과외.html">이매고</a><a href="/school/이우고-코딩과외.html">이우고</a><a href="/school/태원고-코딩과외.html">태원고</a><a href="/school/판교고-코딩과외.html">판교고</a><a href="/school/풍생고-코딩과외.html">풍생고</a><a href="/school/한솔고-성남시-코딩과외.html">한솔고</a><a href="/school/효성고-코딩과외.html">효성고</a></div></div><div class="cm-grp"><h3>용인시</h3><div class="cm-chips"><a href="/school/고림고-코딩과외.html">고림고</a><a href="/school/구성고-코딩과외.html">구성고</a><a href="/school/기흥고-코딩과외.html">기흥고</a><a href="/school/대지고-코딩과외.html">대지고</a><a href="/school/덕영고-코딩과외.html">덕영고</a><a href="/school/동백고-코딩과외.html">동백고</a><a href="/school/백암고-용인시-코딩과외.html">백암고</a><a href="/school/보라고-코딩과외.html">보라고</a><a href="/school/보정고-코딩과외.html">보정고</a><a href="/school/상현고-코딩과외.html">상현고</a><a href="/school/서원고-용인시-코딩과외.html">서원고</a><a href="/school/서천고-용인시-코딩과외.html">서천고</a><a href="/school/성복고-코딩과외.html">성복고</a><a href="/school/성지고-용인시-코딩과외.html">성지고</a><a href="/school/수지고-코딩과외.html">수지고</a><a href="/school/신갈고-코딩과외.html">신갈고</a><a href="/school/신봉고-코딩과외.html">신봉고</a><a href="/school/용인고-용인시-코딩과외.html">용인고</a><a href="/school/용인바이오고-코딩과외.html">용인바이오고</a><a href="/school/용인백현고-코딩과외.html">용인백현고</a><a href="/school/용인삼계고-코딩과외.html">용인삼계고</a><a href="/school/외대부고-코딩과외.html">외대부고</a><a href="/school/용인홍천고-코딩과외.html">용인홍천고</a><a href="/school/죽전고-코딩과외.html">죽전고</a><a href="/school/진덕고-코딩과외.html">진덕고</a><a href="/school/처인고-코딩과외.html">처인고</a><a href="/school/청덕고-코딩과외.html">청덕고</a><a href="/school/초당고-코딩과외.html">초당고</a><a href="/school/태성고-코딩과외.html">태성고</a><a href="/school/포곡고-코딩과외.html">포곡고</a><a href="/school/풍덕고-코딩과외.html">풍덕고</a><a href="/school/현암고-코딩과외.html">현암고</a><a href="/school/흥덕고-용인시-코딩과외.html">흥덕고</a></div></div><div class="cm-grp"><h3>화성시</h3><div class="cm-chips"><a href="/school/나루고-코딩과외.html">나루고</a><a href="/school/남양고-코딩과외.html">남양고</a><a href="/school/능동고-코딩과외.html">능동고</a><a href="/school/동탄고-코딩과외.html">동탄고</a><a href="/school/동탄국제고-코딩과외.html">동탄국제고</a><a href="/school/동탄중앙고-코딩과외.html">동탄중앙고</a><a href="/school/두레자연고-코딩과외.html">두레자연고</a><a href="/school/반송고-코딩과외.html">반송고</a><a href="/school/병점고-코딩과외.html">병점고</a><a href="/school/비봉고-코딩과외.html">비봉고</a><a href="/school/삼괴고-코딩과외.html">삼괴고</a><a href="/school/새솔고-코딩과외.html">새솔고</a><a href="/school/서연고-코딩과외.html">서연고</a><a href="/school/송산고-코딩과외.html">송산고</a><a href="/school/신동고-코딩과외.html">신동고</a><a href="/school/안화고-코딩과외.html">안화고</a><a href="/school/예당고-화성시-코딩과외.html">예당고</a><a href="/school/와우고-코딩과외.html">와우고</a><a href="/school/이산고-코딩과외.html">이산고</a><a href="/school/이솔고-코딩과외.html">이솔고</a><a href="/school/정현고-코딩과외.html">정현고</a><a href="/school/창의고-코딩과외.html">창의고</a><a href="/school/치동고-코딩과외.html">치동고</a><a href="/school/하길고-코딩과외.html">하길고</a><a href="/school/한백고-코딩과외.html">한백고</a><a href="/school/향남고-코딩과외.html">향남고</a><a href="/school/향일고-코딩과외.html">향일고</a><a href="/school/호연고-코딩과외.html">호연고</a><a href="/school/홍익디자인고-화성시-코딩과외.html">홍익디자인고</a><a href="/school/화담고-코딩과외.html">화담고</a><a href="/school/화성고-코딩과외.html">화성고</a><a href="/school/화성반월고-코딩과외.html">화성반월고</a></div></div><div class="cm-grp"><h3>부천시</h3><div class="cm-chips"><a href="/school/경기경영고-코딩과외.html">경기경영고</a><a href="/school/경기국제통상고-코딩과외.html">경기국제통상고</a><a href="/school/경기예고-코딩과외.html">경기예고</a><a href="/school/계남고-코딩과외.html">계남고</a><a href="/school/덕산고-부천시-코딩과외.html">덕산고</a><a href="/school/도당고-코딩과외.html">도당고</a><a href="/school/범박고-코딩과외.html">범박고</a><a href="/school/부명고-코딩과외.html">부명고</a><a href="/school/부천고-코딩과외.html">부천고</a><a href="/school/부천공고-코딩과외.html">부천공고</a><a href="/school/부천북고-코딩과외.html">부천북고</a><a href="/school/부천여고-코딩과외.html">부천여고</a><a href="/school/부천정보산업고-코딩과외.html">부천정보산업고</a><a href="/school/상동고-부천시-코딩과외.html">상동고</a><a href="/school/상원고-코딩과외.html">상원고</a><a href="/school/상일고-코딩과외.html">상일고</a><a href="/school/소명여고-코딩과외.html">소명여고</a><a href="/school/소사고-코딩과외.html">소사고</a><a href="/school/송내고-코딩과외.html">송내고</a><a href="/school/수주고-코딩과외.html">수주고</a><a href="/school/시온고-코딩과외.html">시온고</a><a href="/school/심원고-코딩과외.html">심원고</a><a href="/school/역곡고-코딩과외.html">역곡고</a><a href="/school/옥길새길고-코딩과외.html">옥길새길고</a><a href="/school/원미고-코딩과외.html">원미고</a><a href="/school/원종고-코딩과외.html">원종고</a><a href="/school/정명고-코딩과외.html">정명고</a><a href="/school/중원고-코딩과외.html">중원고</a><a href="/school/중흥고-코딩과외.html">중흥고</a></div></div><div class="cm-grp"><h3>안산시</h3><div class="cm-chips"><a href="/school/경기모바일과학고-코딩과외.html">경기모바일과학고</a><a href="/school/경안고-안산시-코딩과외.html">경안고</a><a href="/school/경일고-안산시-코딩과외.html">경일고</a><a href="/school/고잔고-코딩과외.html">고잔고</a><a href="/school/단원고-코딩과외.html">단원고</a><a href="/school/대부고-코딩과외.html">대부고</a><a href="/school/부곡고-코딩과외.html">부곡고</a><a href="/school/상록고-코딩과외.html">상록고</a><a href="/school/선부고-코딩과외.html">선부고</a><a href="/school/성안고-코딩과외.html">성안고</a><a href="/school/성포고-코딩과외.html">성포고</a><a href="/school/송호고-코딩과외.html">송호고</a><a href="/school/신길고-코딩과외.html">신길고</a><a href="/school/안산강서고-코딩과외.html">안산강서고</a><a href="/school/안산고-코딩과외.html">안산고</a><a href="/school/안산공고-코딩과외.html">안산공고</a><a href="/school/안산국제비즈니스고-코딩과외.html">안산국제비즈니스고</a><a href="/school/안산동산고-코딩과외.html">안산동산고</a><a href="/school/안산디자인문화고-코딩과외.html">안산디자인문화고</a><a href="/school/양지고-안산시-코딩과외.html">양지고</a><a href="/school/원곡고-코딩과외.html">원곡고</a><a href="/school/초지고-코딩과외.html">초지고</a><a href="/school/한국디지털미디어고-코딩과외.html">한국디지털미디어고</a></div></div><div class="cm-grp"><h3>평택시</h3><div class="cm-chips"><a href="/school/경기물류고-코딩과외.html">경기물류고</a><a href="/school/동일공고-코딩과외.html">동일공고</a><a href="/school/라온고-코딩과외.html">라온고</a><a href="/school/비전고-평택시-코딩과외.html">비전고</a><a href="/school/송탄고-코딩과외.html">송탄고</a><a href="/school/신한고-코딩과외.html">신한고</a><a href="/school/안중고-코딩과외.html">안중고</a><a href="/school/용죽고-코딩과외.html">용죽고</a><a href="/school/은혜고-코딩과외.html">은혜고</a><a href="/school/이충고-코딩과외.html">이충고</a><a href="/school/진위고-코딩과외.html">진위고</a><a href="/school/청담고-평택시-코딩과외.html">청담고</a><a href="/school/청북고-코딩과외.html">청북고</a><a href="/school/태광고-코딩과외.html">태광고</a><a href="/school/평택고-코딩과외.html">평택고</a><a href="/school/평택마이스터고-코딩과외.html">평택마이스터고</a><a href="/school/평택여고-코딩과외.html">평택여고</a><a href="/school/한광고-평택시-코딩과외.html">한광고</a><a href="/school/한광여고-코딩과외.html">한광여고</a><a href="/school/한국관광고-코딩과외.html">한국관광고</a><a href="/school/현화고-코딩과외.html">현화고</a><a href="/school/효명고-코딩과외.html">효명고</a></div></div><div class="cm-grp"><h3>남양주시</h3><div class="cm-chips"><a href="/school/가운고-코딩과외.html">가운고</a><a href="/school/광동고-코딩과외.html">광동고</a><a href="/school/금곡고-남양주시-코딩과외.html">금곡고</a><a href="/school/남양주고-코딩과외.html">남양주고</a><a href="/school/남양주다산고-코딩과외.html">남양주다산고</a><a href="/school/덕소고-코딩과외.html">덕소고</a><a href="/school/도농고-코딩과외.html">도농고</a><a href="/school/동화고-코딩과외.html">동화고</a><a href="/school/마석고-코딩과외.html">마석고</a><a href="/school/별가람고-코딩과외.html">별가람고</a><a href="/school/별내고-코딩과외.html">별내고</a><a href="/school/심석고-코딩과외.html">심석고</a><a href="/school/오남고-코딩과외.html">오남고</a><a href="/school/와부고-코딩과외.html">와부고</a><a href="/school/진건고-코딩과외.html">진건고</a><a href="/school/진접고-코딩과외.html">진접고</a><a href="/school/청학고-코딩과외.html">청학고</a><a href="/school/퇴계원고-코딩과외.html">퇴계원고</a><a href="/school/판곡고-코딩과외.html">판곡고</a><a href="/school/평내고-코딩과외.html">평내고</a><a href="/school/호평고-코딩과외.html">호평고</a></div></div><div class="cm-grp"><h3>안양시</h3><div class="cm-chips"><a href="/school/경기게임마이스터고-코딩과외.html">경기게임마이스터고</a><a href="/school/관양고-코딩과외.html">관양고</a><a href="/school/근명고-코딩과외.html">근명고</a><a href="/school/동안고-코딩과외.html">동안고</a><a href="/school/백영고-코딩과외.html">백영고</a><a href="/school/부흥고-안양시-코딩과외.html">부흥고</a><a href="/school/성문고-코딩과외.html">성문고</a><a href="/school/신성고-코딩과외.html">신성고</a><a href="/school/안양고-코딩과외.html">안양고</a><a href="/school/안양공고-코딩과외.html">안양공고</a><a href="/school/안양문화고-코딩과외.html">안양문화고</a><a href="/school/안양여고-코딩과외.html">안양여고</a><a href="/school/안양예고-코딩과외.html">안양예고</a><a href="/school/안양외고-코딩과외.html">안양외고</a><a href="/school/양명고-코딩과외.html">양명고</a><a href="/school/양명여고-코딩과외.html">양명여고</a><a href="/school/인덕원고-코딩과외.html">인덕원고</a><a href="/school/충훈고-코딩과외.html">충훈고</a><a href="/school/평촌경영고-코딩과외.html">평촌경영고</a><a href="/school/평촌고-코딩과외.html">평촌고</a><a href="/school/평촌과학기술고-코딩과외.html">평촌과학기술고</a></div></div><div class="cm-grp"><h3>파주시</h3><div class="cm-chips"><a href="/school/광탄고-코딩과외.html">광탄고</a><a href="/school/교하고-코딩과외.html">교하고</a><a href="/school/금촌고-코딩과외.html">금촌고</a><a href="/school/다율고-코딩과외.html">다율고</a><a href="/school/동패고-코딩과외.html">동패고</a><a href="/school/문산고-코딩과외.html">문산고</a><a href="/school/문산수억고-코딩과외.html">문산수억고</a><a href="/school/문산제일고-코딩과외.html">문산제일고</a><a href="/school/봉일천고-코딩과외.html">봉일천고</a><a href="/school/삼광고-코딩과외.html">삼광고</a><a href="/school/세경고-코딩과외.html">세경고</a><a href="/school/심학고-코딩과외.html">심학고</a><a href="/school/운정고-코딩과외.html">운정고</a><a href="/school/율곡고-파주시-코딩과외.html">율곡고</a><a href="/school/적성융합고-코딩과외.html">적성융합고</a><a href="/school/정목고-코딩과외.html">정목고</a><a href="/school/지산고-파주시-코딩과외.html">지산고</a><a href="/school/파주고-코딩과외.html">파주고</a><a href="/school/한민고-코딩과외.html">한민고</a><a href="/school/한빛고-파주시-코딩과외.html">한빛고</a></div></div><div class="cm-grp"><h3>김포시</h3><div class="cm-chips"><a href="/school/고촌고-코딩과외.html">고촌고</a><a href="/school/김포고-코딩과외.html">김포고</a><a href="/school/김포과학기술고-코딩과외.html">김포과학기술고</a><a href="/school/김포외고-코딩과외.html">김포외고</a><a href="/school/김포제일고-코딩과외.html">김포제일고</a><a href="/school/김포호수고-코딩과외.html">김포호수고</a><a href="/school/마송고-코딩과외.html">마송고</a><a href="/school/사우고-코딩과외.html">사우고</a><a href="/school/솔터고-코딩과외.html">솔터고</a><a href="/school/신양고-코딩과외.html">신양고</a><a href="/school/양곡고-코딩과외.html">양곡고</a><a href="/school/운양고-코딩과외.html">운양고</a><a href="/school/운유고-코딩과외.html">운유고</a><a href="/school/장기고-코딩과외.html">장기고</a><a href="/school/통진고-코딩과외.html">통진고</a><a href="/school/풍무고-코딩과외.html">풍무고</a><a href="/school/하성고-코딩과외.html">하성고</a></div></div><div class="cm-grp"><h3>시흥시</h3><div class="cm-chips"><a href="/school/경기스마트고-코딩과외.html">경기스마트고</a><a href="/school/경기자동차과학고-코딩과외.html">경기자동차과학고</a><a href="/school/군서고-코딩과외.html">군서고</a><a href="/school/군자디지털과학고-코딩과외.html">군자디지털과학고</a><a href="/school/목감고-코딩과외.html">목감고</a><a href="/school/배곧고-코딩과외.html">배곧고</a><a href="/school/서해고-코딩과외.html">서해고</a><a href="/school/소래고-코딩과외.html">소래고</a><a href="/school/시흥고-코딩과외.html">시흥고</a><a href="/school/시흥능곡고-코딩과외.html">시흥능곡고</a><a href="/school/시흥매화고-코딩과외.html">시흥매화고</a><a href="/school/신천고-코딩과외.html">신천고</a><a href="/school/은행고-코딩과외.html">은행고</a><a href="/school/장곡고-코딩과외.html">장곡고</a><a href="/school/정왕고-코딩과외.html">정왕고</a><a href="/school/한국조리과학고-코딩과외.html">한국조리과학고</a><a href="/school/함현고-코딩과외.html">함현고</a></div></div><div class="cm-grp"><h3>의정부시</h3><div class="cm-chips"><a href="/school/경기북과학고-코딩과외.html">경기북과학고</a><a href="/school/경민IT고-코딩과외.html">경민IT고</a><a href="/school/경민고-코딩과외.html">경민고</a><a href="/school/경민비즈니스고-코딩과외.html">경민비즈니스고</a><a href="/school/영석고-코딩과외.html">영석고</a><a href="/school/발곡고-코딩과외.html">발곡고</a><a href="/school/부용고-코딩과외.html">부용고</a><a href="/school/상우고-코딩과외.html">상우고</a><a href="/school/송양고-코딩과외.html">송양고</a><a href="/school/송현고-코딩과외.html">송현고</a><a href="/school/의정부고-코딩과외.html">의정부고</a><a href="/school/의정부광동고-코딩과외.html">의정부광동고</a><a href="/school/의정부여고-코딩과외.html">의정부여고</a><a href="/school/한국모빌리티고-코딩과외.html">한국모빌리티고</a><a href="/school/호원고-코딩과외.html">호원고</a><a href="/school/효자고-코딩과외.html">효자고</a></div></div><div class="cm-grp"><h3>이천시</h3><div class="cm-chips"><a href="/school/다산고-코딩과외.html">다산고</a><a href="/school/마장고-코딩과외.html">마장고</a><a href="/school/부원고-코딩과외.html">부원고</a><a href="/school/율면고-코딩과외.html">율면고</a><a href="/school/이천고-코딩과외.html">이천고</a><a href="/school/이천세무고-코딩과외.html">이천세무고</a><a href="/school/이천양정여고-코딩과외.html">이천양정여고</a><a href="/school/이천제일고-코딩과외.html">이천제일고</a><a href="/school/이현고-코딩과외.html">이현고</a><a href="/school/장호원고-코딩과외.html">장호원고</a><a href="/school/한국도예고-코딩과외.html">한국도예고</a><a href="/school/효양고-코딩과외.html">효양고</a></div></div><div class="cm-grp"><h3>광명시</h3><div class="cm-chips"><a href="/school/경기항공고-코딩과외.html">경기항공고</a><a href="/school/광명고-광명시-코딩과외.html">광명고</a><a href="/school/광명북고-코딩과외.html">광명북고</a><a href="/school/광문고-광명시-코딩과외.html">광문고</a><a href="/school/광휘고-코딩과외.html">광휘고</a><a href="/school/명문고-코딩과외.html">명문고</a><a href="/school/소하고-코딩과외.html">소하고</a><a href="/school/운산고-코딩과외.html">운산고</a><a href="/school/진성고-코딩과외.html">진성고</a><a href="/school/창의경영고-코딩과외.html">창의경영고</a><a href="/school/충현고-코딩과외.html">충현고</a></div></div><div class="cm-grp"><h3>오산시</h3><div class="cm-chips"><a href="/school/경기오산소프트웨어고-코딩과외.html">경기오산소프트웨어고</a><a href="/school/마루고-코딩과외.html">마루고</a><a href="/school/매홀고-코딩과외.html">매홀고</a><a href="/school/성호고-코딩과외.html">성호고</a><a href="/school/세교고-코딩과외.html">세교고</a><a href="/school/세마고-코딩과외.html">세마고</a><a href="/school/오산고-오산시-코딩과외.html">오산고</a><a href="/school/오산정보고-코딩과외.html">오산정보고</a><a href="/school/운암고-오산시-코딩과외.html">운암고</a><a href="/school/운천고-코딩과외.html">운천고</a></div></div><div class="cm-grp"><h3>하남시</h3><div class="cm-chips"><a href="/school/감일고-코딩과외.html">감일고</a><a href="/school/남한고-코딩과외.html">남한고</a><a href="/school/미사강변고-코딩과외.html">미사강변고</a><a href="/school/미사고-코딩과외.html">미사고</a><a href="/school/신장고-코딩과외.html">신장고</a><a href="/school/위례고-코딩과외.html">위례고</a><a href="/school/풍산고-하남시-코딩과외.html">풍산고</a><a href="/school/하남경영고-코딩과외.html">하남경영고</a><a href="/school/하남고-코딩과외.html">하남고</a><a href="/school/한국애니메이션고-코딩과외.html">한국애니메이션고</a></div></div><div class="cm-grp"><h3>광주시</h3><div class="cm-chips"><a href="/school/경화여자EnglishBusiness고-코딩과외.html">경화여자EnglishBusiness고</a><a href="/school/경화여고-광주시-코딩과외.html">경화여고</a><a href="/school/곤지암고-코딩과외.html">곤지암고</a><a href="/school/광남고-광주시-코딩과외.html">광남고</a><a href="/school/광주고-광주시-코딩과외.html">광주고</a><a href="/school/광주중앙고-코딩과외.html">광주중앙고</a><a href="/school/오포고-코딩과외.html">오포고</a><a href="/school/초월고-코딩과외.html">초월고</a><a href="/school/태전고-코딩과외.html">태전고</a></div></div><div class="cm-grp"><h3>안성시</h3><div class="cm-chips"><a href="/school/가온고-코딩과외.html">가온고</a><a href="/school/경기창조고-코딩과외.html">경기창조고</a><a href="/school/두원공고-코딩과외.html">두원공고</a><a href="/school/안법고-코딩과외.html">안법고</a><a href="/school/안성고-안성시-코딩과외.html">안성고</a><a href="/school/안성여고-코딩과외.html">안성여고</a><a href="/school/일죽고-코딩과외.html">일죽고</a><a href="/school/죽산고-코딩과외.html">죽산고</a><a href="/school/한겨레고-코딩과외.html">한겨레고</a></div></div><div class="cm-grp"><h3>여주시</h3><div class="cm-chips"><a href="/school/경기관광고-코딩과외.html">경기관광고</a><a href="/school/대신고-여주시-코딩과외.html">대신고</a><a href="/school/세종고-여주시-코딩과외.html">세종고</a><a href="/school/여강고-코딩과외.html">여강고</a><a href="/school/여주고-코딩과외.html">여주고</a><a href="/school/여주자영농업고-코딩과외.html">여주자영농업고</a><a href="/school/여주제일고-코딩과외.html">여주제일고</a><a href="/school/이포고-코딩과외.html">이포고</a><a href="/school/점동고-코딩과외.html">점동고</a></div></div><div class="cm-grp"><h3>군포시</h3><div class="cm-chips"><a href="/school/경기폴리텍고-코딩과외.html">경기폴리텍고</a><a href="/school/군포e비즈니스고-코딩과외.html">군포e비즈니스고</a><a href="/school/군포고-코딩과외.html">군포고</a><a href="/school/군포중앙고-코딩과외.html">군포중앙고</a><a href="/school/산본고-코딩과외.html">산본고</a><a href="/school/수리고-코딩과외.html">수리고</a><a href="/school/용호고-코딩과외.html">용호고</a><a href="/school/흥진고-코딩과외.html">흥진고</a></div></div><div class="cm-grp"><h3>양주시</h3><div class="cm-chips"><a href="/school/덕계고-코딩과외.html">덕계고</a><a href="/school/덕정고-코딩과외.html">덕정고</a><a href="/school/덕현고-코딩과외.html">덕현고</a><a href="/school/양주고-코딩과외.html">양주고</a><a href="/school/양주백석고-코딩과외.html">양주백석고</a><a href="/school/옥빛고-코딩과외.html">옥빛고</a><a href="/school/옥정고-코딩과외.html">옥정고</a><a href="/school/한국외식과학고-코딩과외.html">한국외식과학고</a></div></div><div class="cm-grp"><h3>양평군</h3><div class="cm-chips"><a href="/school/양동고-코딩과외.html">양동고</a><a href="/school/양서고-코딩과외.html">양서고</a><a href="/school/양일고-코딩과외.html">양일고</a><a href="/school/양평고-코딩과외.html">양평고</a><a href="/school/양평전자과학고-코딩과외.html">양평전자과학고</a><a href="/school/용문고-양평군-코딩과외.html">용문고</a><a href="/school/지평고-코딩과외.html">지평고</a><a href="/school/청운고-코딩과외.html">청운고</a></div></div><div class="cm-grp"><h3>구리시</h3><div class="cm-chips"><a href="/school/갈매고-코딩과외.html">갈매고</a><a href="/school/구리고-코딩과외.html">구리고</a><a href="/school/구리여고-코딩과외.html">구리여고</a><a href="/school/서울삼육고-코딩과외.html">서울삼육고</a><a href="/school/수택고-코딩과외.html">수택고</a><a href="/school/인창고-구리시-코딩과외.html">인창고</a><a href="/school/토평고-코딩과외.html">토평고</a></div></div><div class="cm-grp"><h3>포천시</h3><div class="cm-chips"><a href="/school/관인고-코딩과외.html">관인고</a><a href="/school/동남고-코딩과외.html">동남고</a><a href="/school/송우고-코딩과외.html">송우고</a><a href="/school/영북고-코딩과외.html">영북고</a><a href="/school/일동고-코딩과외.html">일동고</a><a href="/school/포천고-코딩과외.html">포천고</a><a href="/school/포천일고-코딩과외.html">포천일고</a></div></div><div class="cm-grp"><h3>동두천시</h3><div class="cm-chips"><a href="/school/동두천고-코딩과외.html">동두천고</a><a href="/school/동두천외고-코딩과외.html">동두천외고</a><a href="/school/동두천중앙고-코딩과외.html">동두천중앙고</a><a href="/school/신흥고-코딩과외.html">신흥고</a><a href="/school/한국문화영상고-코딩과외.html">한국문화영상고</a><a href="/school/한빛누리고-코딩과외.html">한빛누리고</a></div></div><div class="cm-grp"><h3>의왕시</h3><div class="cm-chips"><a href="/school/경기외고-코딩과외.html">경기외고</a><a href="/school/내손고-코딩과외.html">내손고</a><a href="/school/모락고-코딩과외.html">모락고</a><a href="/school/백운고-코딩과외.html">백운고</a><a href="/school/우성고-코딩과외.html">우성고</a><a href="/school/의왕고-코딩과외.html">의왕고</a></div></div><div class="cm-grp"><h3>가평군</h3><div class="cm-chips"><a href="/school/가평고-코딩과외.html">가평고</a><a href="/school/설악고-가평군-코딩과외.html">설악고</a><a href="/school/조종고-코딩과외.html">조종고</a><a href="/school/청심국제고-코딩과외.html">청심국제고</a><a href="/school/청평고-코딩과외.html">청평고</a></div></div><div class="cm-grp"><h3>과천시</h3><div class="cm-chips"><a href="/school/과천고-코딩과외.html">과천고</a><a href="/school/과천여고-코딩과외.html">과천여고</a><a href="/school/과천외고-코딩과외.html">과천외고</a><a href="/school/과천중앙고-코딩과외.html">과천중앙고</a></div></div><div class="cm-grp"><h3>연천군</h3><div class="cm-chips"><a href="/school/연천고-코딩과외.html">연천고</a><a href="/school/전곡고-코딩과외.html">전곡고</a></div></div></section>
+<section class="cm-dir"><h2>중학교</h2><div class="cm-grp"><h3>수원시</h3><div class="cm-chips"><a href="/school/경기체육중-코딩과외.html">경기체육중</a><a href="/school/고색중-코딩과외.html">고색중</a><a href="/school/곡반중-코딩과외.html">곡반중</a><a href="/school/곡선중-코딩과외.html">곡선중</a><a href="/school/광교중-코딩과외.html">광교중</a><a href="/school/광교호수중-코딩과외.html">광교호수중</a><a href="/school/구운중-코딩과외.html">구운중</a><a href="/school/권선중-코딩과외.html">권선중</a><a href="/school/규장중-코딩과외.html">규장중</a><a href="/school/남수원중-코딩과외.html">남수원중</a><a href="/school/능실중-코딩과외.html">능실중</a><a href="/school/대평중-수원시-코딩과외.html">대평중</a><a href="/school/동성중-수원시-코딩과외.html">동성중</a><a href="/school/동수원중-코딩과외.html">동수원중</a><a href="/school/망포중-코딩과외.html">망포중</a><a href="/school/매원중-코딩과외.html">매원중</a><a href="/school/매탄중-코딩과외.html">매탄중</a><a href="/school/매향중-코딩과외.html">매향중</a><a href="/school/매현중-코딩과외.html">매현중</a><a href="/school/명인중-수원시-코딩과외.html">명인중</a><a href="/school/산남중-수원시-코딩과외.html">산남중</a><a href="/school/삼일중-수원시-코딩과외.html">삼일중</a><a href="/school/상촌중-코딩과외.html">상촌중</a><a href="/school/서호중-코딩과외.html">서호중</a><a href="/school/세류중-코딩과외.html">세류중</a><a href="/school/송원중-수원시-코딩과외.html">송원중</a><a href="/school/수성중-수원시-코딩과외.html">수성중</a><a href="/school/수원다산중-코딩과외.html">수원다산중</a><a href="/school/수원북중-코딩과외.html">수원북중</a><a href="/school/수원원일중-코딩과외.html">수원원일중</a><a href="/school/수원제일중-코딩과외.html">수원제일중</a><a href="/school/수원중-코딩과외.html">수원중</a><a href="/school/수일여중-코딩과외.html">수일여중</a><a href="/school/수일중-코딩과외.html">수일중</a><a href="/school/숙지중-코딩과외.html">숙지중</a><a href="/school/연무중-수원시-코딩과외.html">연무중</a><a href="/school/영덕중-수원시-코딩과외.html">영덕중</a><a href="/school/영동중-수원시-코딩과외.html">영동중</a><a href="/school/영복여중-코딩과외.html">영복여중</a><a href="/school/영신중-수원시-코딩과외.html">영신중</a><a href="/school/영일중-수원시-코딩과외.html">영일중</a><a href="/school/영통중-코딩과외.html">영통중</a><a href="/school/원천중-코딩과외.html">원천중</a><a href="/school/율전중-코딩과외.html">율전중</a><a href="/school/율현중-코딩과외.html">율현중</a><a href="/school/이목중-코딩과외.html">이목중</a><a href="/school/이의중-코딩과외.html">이의중</a><a href="/school/잠원중-코딩과외.html">잠원중</a><a href="/school/정천중-코딩과외.html">정천중</a><a href="/school/조원중-코딩과외.html">조원중</a><a href="/school/중앙기독중-코딩과외.html">중앙기독중</a><a href="/school/창용중-코딩과외.html">창용중</a><a href="/school/천천중-수원시-코딩과외.html">천천중</a><a href="/school/청명중-코딩과외.html">청명중</a><a href="/school/칠보중-수원시-코딩과외.html">칠보중</a><a href="/school/태장중-수원시-코딩과외.html">태장중</a><a href="/school/호매실중-코딩과외.html">호매실중</a><a href="/school/화홍중-코딩과외.html">화홍중</a></div></div><div class="cm-grp"><h3>용인시</h3><div class="cm-chips"><a href="/school/고림중-코딩과외.html">고림중</a><a href="/school/고진중-코딩과외.html">고진중</a><a href="/school/구갈중-코딩과외.html">구갈중</a><a href="/school/구성중-코딩과외.html">구성중</a><a href="/school/나곡중-코딩과외.html">나곡중</a><a href="/school/남사중-코딩과외.html">남사중</a><a href="/school/대지중-코딩과외.html">대지중</a><a href="/school/도현중-코딩과외.html">도현중</a><a href="/school/동백중-용인시-코딩과외.html">동백중</a><a href="/school/모현중-코딩과외.html">모현중</a><a href="/school/문정중-용인시-코딩과외.html">문정중</a><a href="/school/백암중-코딩과외.html">백암중</a><a href="/school/보라중-코딩과외.html">보라중</a><a href="/school/상갈중-코딩과외.html">상갈중</a><a href="/school/상하중-용인시-코딩과외.html">상하중</a><a href="/school/상현중-용인시-코딩과외.html">상현중</a><a href="/school/서원중-용인시-코딩과외.html">서원중</a><a href="/school/서천중-용인시-코딩과외.html">서천중</a><a href="/school/성복중-코딩과외.html">성복중</a><a href="/school/성서중-용인시-코딩과외.html">성서중</a><a href="/school/성지중-용인시-코딩과외.html">성지중</a><a href="/school/소현중-코딩과외.html">소현중</a><a href="/school/손곡중-코딩과외.html">손곡중</a><a href="/school/송전중-코딩과외.html">송전중</a><a href="/school/수지중-코딩과외.html">수지중</a><a href="/school/신갈중-코딩과외.html">신갈중</a><a href="/school/신봉중-코딩과외.html">신봉중</a><a href="/school/어정중-코딩과외.html">어정중</a><a href="/school/언동중-코딩과외.html">언동중</a><a href="/school/영문중-코딩과외.html">영문중</a><a href="/school/용동중-코딩과외.html">용동중</a><a href="/school/용신중-코딩과외.html">용신중</a><a href="/school/용인대덕중-코딩과외.html">용인대덕중</a><a href="/school/용인백현중-코딩과외.html">용인백현중</a><a href="/school/용인솔빛중-코딩과외.html">용인솔빛중</a><a href="/school/용인신릉중-코딩과외.html">용인신릉중</a><a href="/school/용인신촌중-코딩과외.html">용인신촌중</a><a href="/school/용인중-코딩과외.html">용인중</a><a href="/school/용인한빛중-코딩과외.html">용인한빛중</a><a href="/school/용천중-코딩과외.html">용천중</a><a href="/school/원삼중-코딩과외.html">원삼중</a><a href="/school/이현중-코딩과외.html">이현중</a><a href="/school/정평중-코딩과외.html">정평중</a><a href="/school/죽전중-코딩과외.html">죽전중</a><a href="/school/처인중-코딩과외.html">처인중</a><a href="/school/청덕중-코딩과외.html">청덕중</a><a href="/school/초당중-코딩과외.html">초당중</a><a href="/school/태성중-코딩과외.html">태성중</a><a href="/school/포곡중-코딩과외.html">포곡중</a><a href="/school/한숲중-코딩과외.html">한숲중</a><a href="/school/헌산중-코딩과외.html">헌산중</a><a href="/school/현암중-코딩과외.html">현암중</a><a href="/school/홍천중-용인시-코딩과외.html">홍천중</a><a href="/school/흥덕중-용인시-코딩과외.html">흥덕중</a></div></div><div class="cm-grp"><h3>화성시</h3><div class="cm-chips"><a href="/school/기산중-코딩과외.html">기산중</a><a href="/school/기안중-코딩과외.html">기안중</a><a href="/school/남양중-화성시-코딩과외.html">남양중</a><a href="/school/능동중-화성시-코딩과외.html">능동중</a><a href="/school/다원중-코딩과외.html">다원중</a><a href="/school/동탄목동중-코딩과외.html">동탄목동중</a><a href="/school/동탄중-코딩과외.html">동탄중</a><a href="/school/동학중-코딩과외.html">동학중</a><a href="/school/두레자연중-코딩과외.html">두레자연중</a><a href="/school/바른중-코딩과외.html">바른중</a><a href="/school/반송중-화성시-코딩과외.html">반송중</a><a href="/school/발안중-코딩과외.html">발안중</a><a href="/school/방교중-코딩과외.html">방교중</a><a href="/school/병점중-코딩과외.html">병점중</a><a href="/school/봉담중-코딩과외.html">봉담중</a><a href="/school/비봉중-코딩과외.html">비봉중</a><a href="/school/삼괴중-코딩과외.html">삼괴중</a><a href="/school/새동중-코딩과외.html">새동중</a><a href="/school/서연중-화성시-코딩과외.html">서연중</a><a href="/school/석우중-코딩과외.html">석우중</a><a href="/school/솔빛중-코딩과외.html">솔빛중</a><a href="/school/송린중-코딩과외.html">송린중</a><a href="/school/송산중-화성시-코딩과외.html">송산중</a><a href="/school/수현중-코딩과외.html">수현중</a><a href="/school/신백중-코딩과외.html">신백중</a><a href="/school/안용중-코딩과외.html">안용중</a><a href="/school/안화중-코딩과외.html">안화중</a><a href="/school/양감중-코딩과외.html">양감중</a><a href="/school/예당중-화성시-코딩과외.html">예당중</a><a href="/school/와우중-코딩과외.html">와우중</a><a href="/school/이산중-코딩과외.html">이산중</a><a href="/school/장안여중-코딩과외.html">장안여중</a><a href="/school/정남중-코딩과외.html">정남중</a><a href="/school/진안중-화성시-코딩과외.html">진안중</a><a href="/school/청계중-코딩과외.html">청계중</a><a href="/school/청림중-코딩과외.html">청림중</a><a href="/school/청연중-코딩과외.html">청연중</a><a href="/school/치동중-코딩과외.html">치동중</a><a href="/school/푸른중-코딩과외.html">푸른중</a><a href="/school/하길중-코딩과외.html">하길중</a><a href="/school/한백중-코딩과외.html">한백중</a><a href="/school/향남중-코딩과외.html">향남중</a><a href="/school/화담중-코딩과외.html">화담중</a><a href="/school/화도중-코딩과외.html">화도중</a><a href="/school/화성동화중-코딩과외.html">화성동화중</a><a href="/school/화성상신중-코딩과외.html">화성상신중</a><a href="/school/화성세정중-코딩과외.html">화성세정중</a><a href="/school/화성신동중-코딩과외.html">화성신동중</a><a href="/school/화성중-코딩과외.html">화성중</a></div></div><div class="cm-grp"><h3>고양시</h3><div class="cm-chips"><a href="/school/가람중-고양시-코딩과외.html">가람중</a><a href="/school/고양송산중-코딩과외.html">고양송산중</a><a href="/school/고양제일중-코딩과외.html">고양제일중</a><a href="/school/고양중-코딩과외.html">고양중</a><a href="/school/능곡중-코딩과외.html">능곡중</a><a href="/school/대송중-고양시-코딩과외.html">대송중</a><a href="/school/대화중-고양시-코딩과외.html">대화중</a><a href="/school/덕양중-코딩과외.html">덕양중</a><a href="/school/덕은한강중-코딩과외.html">덕은한강중</a><a href="/school/덕이중-코딩과외.html">덕이중</a><a href="/school/도래울중-코딩과외.html">도래울중</a><a href="/school/목암중-코딩과외.html">목암중</a><a href="/school/무원중-코딩과외.html">무원중</a><a href="/school/발산중-코딩과외.html">발산중</a><a href="/school/백마중-코딩과외.html">백마중</a><a href="/school/백석중-고양시-코딩과외.html">백석중</a><a href="/school/백신중-코딩과외.html">백신중</a><a href="/school/백양중-고양시-코딩과외.html">백양중</a><a href="/school/서정중-코딩과외.html">서정중</a><a href="/school/성사중-고양시-코딩과외.html">성사중</a><a href="/school/신능중-코딩과외.html">신능중</a><a href="/school/신원중-고양시-코딩과외.html">신원중</a><a href="/school/신일중-고양시-코딩과외.html">신일중</a><a href="/school/안곡중-코딩과외.html">안곡중</a><a href="/school/오마중-코딩과외.html">오마중</a><a href="/school/원당중-고양시-코딩과외.html">원당중</a><a href="/school/원흥중-코딩과외.html">원흥중</a><a href="/school/일산동중-코딩과외.html">일산동중</a><a href="/school/일산양일중-코딩과외.html">일산양일중</a><a href="/school/일산중-고양시-코딩과외.html">일산중</a><a href="/school/장성중-고양시-코딩과외.html">장성중</a><a href="/school/저동중-코딩과외.html">저동중</a><a href="/school/정발중-코딩과외.html">정발중</a><a href="/school/중산중-고양시-코딩과외.html">중산중</a><a href="/school/지도중-코딩과외.html">지도중</a><a href="/school/지축중-코딩과외.html">지축중</a><a href="/school/풍동중-코딩과외.html">풍동중</a><a href="/school/풍산중-고양시-코딩과외.html">풍산중</a><a href="/school/한수중-코딩과외.html">한수중</a><a href="/school/행신중-코딩과외.html">행신중</a><a href="/school/향동중-코딩과외.html">향동중</a><a href="/school/현산중-고양시-코딩과외.html">현산중</a><a href="/school/호곡중-코딩과외.html">호곡중</a><a href="/school/화수중-코딩과외.html">화수중</a><a href="/school/화정중-고양시-코딩과외.html">화정중</a></div></div><div class="cm-grp"><h3>성남시</h3><div class="cm-chips"><a href="/school/금광중-코딩과외.html">금광중</a><a href="/school/낙원중-코딩과외.html">낙원중</a><a href="/school/내정중-코딩과외.html">내정중</a><a href="/school/늘푸른중-코딩과외.html">늘푸른중</a><a href="/school/대원중-코딩과외.html">대원중</a><a href="/school/도촌중-코딩과외.html">도촌중</a><a href="/school/동광중-성남시-코딩과외.html">동광중</a><a href="/school/매송중-코딩과외.html">매송중</a><a href="/school/백현중-코딩과외.html">백현중</a><a href="/school/보평중-코딩과외.html">보평중</a><a href="/school/분당구미중-코딩과외.html">분당구미중</a><a href="/school/분당중-코딩과외.html">분당중</a><a href="/school/불곡중-코딩과외.html">불곡중</a><a href="/school/삼평중-코딩과외.html">삼평중</a><a href="/school/상원여중-코딩과외.html">상원여중</a><a href="/school/샛별중-성남시-코딩과외.html">샛별중</a><a href="/school/서현중-성남시-코딩과외.html">서현중</a><a href="/school/성남동중-코딩과외.html">성남동중</a><a href="/school/성남문원중-코딩과외.html">성남문원중</a><a href="/school/성남서중-코딩과외.html">성남서중</a><a href="/school/성남여중-성남시-코딩과외.html">성남여중</a><a href="/school/성남중-성남시-코딩과외.html">성남중</a><a href="/school/성일중-성남시-코딩과외.html">성일중</a><a href="/school/송림중-코딩과외.html">송림중</a><a href="/school/수내중-코딩과외.html">수내중</a><a href="/school/수진중-코딩과외.html">수진중</a><a href="/school/숭신중-코딩과외.html">숭신중</a><a href="/school/신백현중-코딩과외.html">신백현중</a><a href="/school/야탑중-코딩과외.html">야탑중</a><a href="/school/양영중-코딩과외.html">양영중</a><a href="/school/영성중-코딩과외.html">영성중</a><a href="/school/운중중-코딩과외.html">운중중</a><a href="/school/위례중앙중-코딩과외.html">위례중앙중</a><a href="/school/위례한빛중-코딩과외.html">위례한빛중</a><a href="/school/은행중-코딩과외.html">은행중</a><a href="/school/이매중-코딩과외.html">이매중</a><a href="/school/이우중-코딩과외.html">이우중</a><a href="/school/장안중-성남시-코딩과외.html">장안중</a><a href="/school/정자중-코딩과외.html">정자중</a><a href="/school/창성중-코딩과외.html">창성중</a><a href="/school/태평중-성남시-코딩과외.html">태평중</a><a href="/school/판교대장중-코딩과외.html">판교대장중</a><a href="/school/판교중-성남시-코딩과외.html">판교중</a><a href="/school/풍생중-코딩과외.html">풍생중</a><a href="/school/하탑중-코딩과외.html">하탑중</a></div></div><div class="cm-grp"><h3>남양주시</h3><div class="cm-chips"><a href="/school/가운중-코딩과외.html">가운중</a><a href="/school/광동중-코딩과외.html">광동중</a><a href="/school/광릉중-코딩과외.html">광릉중</a><a href="/school/금곡중-남양주시-코딩과외.html">금곡중</a><a href="/school/남양주다산중-코딩과외.html">남양주다산중</a><a href="/school/다산새봄중-코딩과외.html">다산새봄중</a><a href="/school/다산한강중-코딩과외.html">다산한강중</a><a href="/school/덕소중-코딩과외.html">덕소중</a><a href="/school/도농중-코딩과외.html">도농중</a><a href="/school/동화중-남양주시-코딩과외.html">동화중</a><a href="/school/마석중-코딩과외.html">마석중</a><a href="/school/미금중-코딩과외.html">미금중</a><a href="/school/별가람중-코딩과외.html">별가람중</a><a href="/school/별내중-코딩과외.html">별내중</a><a href="/school/송라중-코딩과외.html">송라중</a><a href="/school/수동중-남양주시-코딩과외.html">수동중</a><a href="/school/심석중-코딩과외.html">심석중</a><a href="/school/양오중-코딩과외.html">양오중</a><a href="/school/어람중-코딩과외.html">어람중</a><a href="/school/연세중-코딩과외.html">연세중</a><a href="/school/예봉중-코딩과외.html">예봉중</a><a href="/school/오남중-남양주시-코딩과외.html">오남중</a><a href="/school/와부중-코딩과외.html">와부중</a><a href="/school/장내중-코딩과외.html">장내중</a><a href="/school/주곡중-코딩과외.html">주곡중</a><a href="/school/진건중-코딩과외.html">진건중</a><a href="/school/진접중-코딩과외.html">진접중</a><a href="/school/천마중-코딩과외.html">천마중</a><a href="/school/퇴계원중-코딩과외.html">퇴계원중</a><a href="/school/판곡중-코딩과외.html">판곡중</a><a href="/school/평내중-코딩과외.html">평내중</a><a href="/school/풍양중-남양주시-코딩과외.html">풍양중</a><a href="/school/하랑중-남양주시-코딩과외.html">하랑중</a><a href="/school/한별중-코딩과외.html">한별중</a><a href="/school/호평중-코딩과외.html">호평중</a><a href="/school/화광중-코딩과외.html">화광중</a><a href="/school/화접중-코딩과외.html">화접중</a></div></div><div class="cm-grp"><h3>부천시</h3><div class="cm-chips"><a href="/school/계남중-부천시-코딩과외.html">계남중</a><a href="/school/까치울중-코딩과외.html">까치울중</a><a href="/school/내동중-부천시-코딩과외.html">내동중</a><a href="/school/덕산중-부천시-코딩과외.html">덕산중</a><a href="/school/도당중-코딩과외.html">도당중</a><a href="/school/범박중-코딩과외.html">범박중</a><a href="/school/부명중-코딩과외.html">부명중</a><a href="/school/부인중-코딩과외.html">부인중</a><a href="/school/부일중-부천시-코딩과외.html">부일중</a><a href="/school/부천남중-코딩과외.html">부천남중</a><a href="/school/부천동여중-코딩과외.html">부천동여중</a><a href="/school/부천동중-코딩과외.html">부천동중</a><a href="/school/부천부곡중-코딩과외.html">부천부곡중</a><a href="/school/부천부흥중-코딩과외.html">부천부흥중</a><a href="/school/부천여월중-코딩과외.html">부천여월중</a><a href="/school/부천여중-코딩과외.html">부천여중</a><a href="/school/부천일신중-코딩과외.html">부천일신중</a><a href="/school/부천중-코딩과외.html">부천중</a><a href="/school/상도중-부천시-코딩과외.html">상도중</a><a href="/school/상동중-부천시-코딩과외.html">상동중</a><a href="/school/상일중-부천시-코딩과외.html">상일중</a><a href="/school/석천중-부천시-코딩과외.html">석천중</a><a href="/school/성곡중-부천시-코딩과외.html">성곡중</a><a href="/school/성주중-부천시-코딩과외.html">성주중</a><a href="/school/소명여중-코딩과외.html">소명여중</a><a href="/school/소사중-코딩과외.html">소사중</a><a href="/school/수주중-코딩과외.html">수주중</a><a href="/school/심원중-부천시-코딩과외.html">심원중</a><a href="/school/역곡중-코딩과외.html">역곡중</a><a href="/school/옥길새길중-코딩과외.html">옥길새길중</a><a href="/school/옥길중-코딩과외.html">옥길중</a><a href="/school/원미중-코딩과외.html">원미중</a><a href="/school/중원중-부천시-코딩과외.html">중원중</a><a href="/school/중흥중-코딩과외.html">중흥중</a></div></div><div class="cm-grp"><h3>파주시</h3><div class="cm-chips"><a href="/school/광탄중-코딩과외.html">광탄중</a><a href="/school/교하중-코딩과외.html">교하중</a><a href="/school/금릉중-코딩과외.html">금릉중</a><a href="/school/금촌중-코딩과외.html">금촌중</a><a href="/school/다율중-코딩과외.html">다율중</a><a href="/school/동패중-코딩과외.html">동패중</a><a href="/school/두일중-코딩과외.html">두일중</a><a href="/school/문산동중-코딩과외.html">문산동중</a><a href="/school/문산북중-코딩과외.html">문산북중</a><a href="/school/문산수억중-코딩과외.html">문산수억중</a><a href="/school/문산중-파주시-코딩과외.html">문산중</a><a href="/school/법원여중-코딩과외.html">법원여중</a><a href="/school/별하람중-코딩과외.html">별하람중</a><a href="/school/봉일천중-코딩과외.html">봉일천중</a><a href="/school/산내중-파주시-코딩과외.html">산내중</a><a href="/school/산들중-코딩과외.html">산들중</a><a href="/school/삼광중-파주시-코딩과외.html">삼광중</a><a href="/school/선유중-파주시-코딩과외.html">선유중</a><a href="/school/심학중-코딩과외.html">심학중</a><a href="/school/어유중-코딩과외.html">어유중</a><a href="/school/운정중앙중-코딩과외.html">운정중앙중</a><a href="/school/운정중-코딩과외.html">운정중</a><a href="/school/율곡중-파주시-코딩과외.html">율곡중</a><a href="/school/정목중-코딩과외.html">정목중</a><a href="/school/지산중-파주시-코딩과외.html">지산중</a><a href="/school/탄현중-코딩과외.html">탄현중</a><a href="/school/파주중-코딩과외.html">파주중</a><a href="/school/파평중-코딩과외.html">파평중</a><a href="/school/한가람중-코딩과외.html">한가람중</a><a href="/school/한빛중-코딩과외.html">한빛중</a><a href="/school/해솔중-코딩과외.html">해솔중</a></div></div><div class="cm-grp"><h3>평택시</h3><div class="cm-chips"><a href="/school/도곡중-평택시-코딩과외.html">도곡중</a><a href="/school/동삭중-코딩과외.html">동삭중</a><a href="/school/라온중-코딩과외.html">라온중</a><a href="/school/민세중-코딩과외.html">민세중</a><a href="/school/배다리중-코딩과외.html">배다리중</a><a href="/school/비전중-코딩과외.html">비전중</a><a href="/school/세교중-코딩과외.html">세교중</a><a href="/school/소사벌중-코딩과외.html">소사벌중</a><a href="/school/송탄중-코딩과외.html">송탄중</a><a href="/school/신한중-코딩과외.html">신한중</a><a href="/school/안일중-코딩과외.html">안일중</a><a href="/school/안중중-코딩과외.html">안중중</a><a href="/school/오성중-평택시-코딩과외.html">오성중</a><a href="/school/용이중-코딩과외.html">용이중</a><a href="/school/은혜중-코딩과외.html">은혜중</a><a href="/school/이충중-코딩과외.html">이충중</a><a href="/school/장당중-코딩과외.html">장당중</a><a href="/school/진위중-코딩과외.html">진위중</a><a href="/school/청담중-평택시-코딩과외.html">청담중</a><a href="/school/청북중-코딩과외.html">청북중</a><a href="/school/청옥중-코딩과외.html">청옥중</a><a href="/school/태광중-코딩과외.html">태광중</a><a href="/school/평택여중-코딩과외.html">평택여중</a><a href="/school/평택중-코딩과외.html">평택중</a><a href="/school/평택화양중-코딩과외.html">평택화양중</a><a href="/school/포승중-코딩과외.html">포승중</a><a href="/school/한광여중-코딩과외.html">한광여중</a><a href="/school/한광중-코딩과외.html">한광중</a><a href="/school/해창중-코딩과외.html">해창중</a><a href="/school/현화중-코딩과외.html">현화중</a><a href="/school/효명중-코딩과외.html">효명중</a></div></div><div class="cm-grp"><h3>안산시</h3><div class="cm-chips"><a href="/school/경수중-안산시-코딩과외.html">경수중</a><a href="/school/관산중-코딩과외.html">관산중</a><a href="/school/광덕중-안산시-코딩과외.html">광덕중</a><a href="/school/단원중-코딩과외.html">단원중</a><a href="/school/대부중-코딩과외.html">대부중</a><a href="/school/반월중-코딩과외.html">반월중</a><a href="/school/별망중-코딩과외.html">별망중</a><a href="/school/본오중-코딩과외.html">본오중</a><a href="/school/상록중-코딩과외.html">상록중</a><a href="/school/석수중-코딩과외.html">석수중</a><a href="/school/석호중-코딩과외.html">석호중</a><a href="/school/선부중-코딩과외.html">선부중</a><a href="/school/선일중-코딩과외.html">선일중</a><a href="/school/성안중-안산시-코딩과외.html">성안중</a><a href="/school/성포중-안산시-코딩과외.html">성포중</a><a href="/school/송호중-코딩과외.html">송호중</a><a href="/school/시곡중-코딩과외.html">시곡중</a><a href="/school/신길중-안산시-코딩과외.html">신길중</a><a href="/school/안산부곡중-코딩과외.html">안산부곡중</a><a href="/school/안산성호중-코딩과외.html">안산성호중</a><a href="/school/안산중-안산시-코딩과외.html">안산중</a><a href="/school/안산해솔중-코딩과외.html">안산해솔중</a><a href="/school/안산해양중-코딩과외.html">안산해양중</a><a href="/school/양지중-안산시-코딩과외.html">양지중</a><a href="/school/와동중-코딩과외.html">와동중</a><a href="/school/원곡중-코딩과외.html">원곡중</a><a href="/school/원일중-코딩과외.html">원일중</a><a href="/school/이호중-코딩과외.html">이호중</a><a href="/school/중앙중-안산시-코딩과외.html">중앙중</a><a href="/school/초지중-코딩과외.html">초지중</a></div></div><div class="cm-grp"><h3>시흥시</h3><div class="cm-chips"><a href="/school/군자중-코딩과외.html">군자중</a><a href="/school/논곡중-시흥시-코딩과외.html">논곡중</a><a href="/school/대흥중-시흥시-코딩과외.html">대흥중</a><a href="/school/배곧라라중-코딩과외.html">배곧라라중</a><a href="/school/배곧중-코딩과외.html">배곧중</a><a href="/school/배곧해솔중-코딩과외.html">배곧해솔중</a><a href="/school/산현중-코딩과외.html">산현중</a><a href="/school/서해중-코딩과외.html">서해중</a><a href="/school/소래중-코딩과외.html">소래중</a><a href="/school/송운중-코딩과외.html">송운중</a><a href="/school/시화나래중-코딩과외.html">시화나래중</a><a href="/school/시화중-코딩과외.html">시화중</a><a href="/school/시흥가온중-코딩과외.html">시흥가온중</a><a href="/school/시흥능곡중-코딩과외.html">시흥능곡중</a><a href="/school/시흥매화중-코딩과외.html">시흥매화중</a><a href="/school/시흥은행중-코딩과외.html">시흥은행중</a><a href="/school/시흥중-시흥시-코딩과외.html">시흥중</a><a href="/school/신천중-시흥시-코딩과외.html">신천중</a><a href="/school/연성중-시흥시-코딩과외.html">연성중</a><a href="/school/월곶중-코딩과외.html">월곶중</a><a href="/school/은계중-코딩과외.html">은계중</a><a href="/school/응곡중-코딩과외.html">응곡중</a><a href="/school/장곡중-시흥시-코딩과외.html">장곡중</a><a href="/school/정왕중-코딩과외.html">정왕중</a><a href="/school/조남중-코딩과외.html">조남중</a><a href="/school/한국글로벌중-코딩과외.html">한국글로벌중</a><a href="/school/함현중-코딩과외.html">함현중</a></div></div><div class="cm-grp"><h3>김포시</h3><div class="cm-chips"><a href="/school/감정중-코딩과외.html">감정중</a><a href="/school/고창중-김포시-코딩과외.html">고창중</a><a href="/school/고촌중-코딩과외.html">고촌중</a><a href="/school/금파중-코딩과외.html">금파중</a><a href="/school/김포신곡중-코딩과외.html">김포신곡중</a><a href="/school/김포여중-코딩과외.html">김포여중</a><a href="/school/김포중-코딩과외.html">김포중</a><a href="/school/김포한가람중-코딩과외.html">김포한가람중</a><a href="/school/나래중-코딩과외.html">나래중</a><a href="/school/대곶중-코딩과외.html">대곶중</a><a href="/school/마송중-코딩과외.html">마송중</a><a href="/school/모담중-코딩과외.html">모담중</a><a href="/school/분진중-코딩과외.html">분진중</a><a href="/school/신양중-김포시-코딩과외.html">신양중</a><a href="/school/양곡중-김포시-코딩과외.html">양곡중</a><a href="/school/양도중-코딩과외.html">양도중</a><a href="/school/운양중-코딩과외.html">운양중</a><a href="/school/은여울중-코딩과외.html">은여울중</a><a href="/school/장기중-김포시-코딩과외.html">장기중</a><a href="/school/통진중-코딩과외.html">통진중</a><a href="/school/푸른솔중-코딩과외.html">푸른솔중</a><a href="/school/풍무중-코딩과외.html">풍무중</a><a href="/school/하늘빛중-코딩과외.html">하늘빛중</a><a href="/school/하성중-코딩과외.html">하성중</a><a href="/school/향산중-코딩과외.html">향산중</a></div></div><div class="cm-grp"><h3>안양시</h3><div class="cm-chips"><a href="/school/관양중-코딩과외.html">관양중</a><a href="/school/귀인중-코딩과외.html">귀인중</a><a href="/school/근명중-코딩과외.html">근명중</a><a href="/school/대안여중-코딩과외.html">대안여중</a><a href="/school/대안중-코딩과외.html">대안중</a><a href="/school/박달중-코딩과외.html">박달중</a><a href="/school/범계중-코딩과외.html">범계중</a><a href="/school/부림중-코딩과외.html">부림중</a><a href="/school/부안중-안양시-코딩과외.html">부안중</a><a href="/school/비산중-코딩과외.html">비산중</a><a href="/school/성문중-코딩과외.html">성문중</a><a href="/school/신기중-안양시-코딩과외.html">신기중</a><a href="/school/신성중-코딩과외.html">신성중</a><a href="/school/신안중-코딩과외.html">신안중</a><a href="/school/안양부흥중-코딩과외.html">안양부흥중</a><a href="/school/안양서중-코딩과외.html">안양서중</a><a href="/school/안양여중-코딩과외.html">안양여중</a><a href="/school/안양중-코딩과외.html">안양중</a><a href="/school/연현중-코딩과외.html">연현중</a><a href="/school/인덕원중-코딩과외.html">인덕원중</a><a href="/school/임곡중-안양시-코딩과외.html">임곡중</a><a href="/school/평촌중-코딩과외.html">평촌중</a><a href="/school/호계중-안양시-코딩과외.html">호계중</a><a href="/school/호성중-코딩과외.html">호성중</a></div></div><div class="cm-grp"><h3>의정부시</h3><div class="cm-chips"><a href="/school/경민여중-코딩과외.html">경민여중</a><a href="/school/경민중-코딩과외.html">경민중</a><a href="/school/금오중-의정부시-코딩과외.html">금오중</a><a href="/school/녹양중-코딩과외.html">녹양중</a><a href="/school/다온중-코딩과외.html">다온중</a><a href="/school/동암중-의정부시-코딩과외.html">동암중</a><a href="/school/민락중-코딩과외.html">민락중</a><a href="/school/발곡중-코딩과외.html">발곡중</a><a href="/school/부용중-코딩과외.html">부용중</a><a href="/school/솔뫼중-코딩과외.html">솔뫼중</a><a href="/school/송양중-코딩과외.html">송양중</a><a href="/school/신곡중-의정부시-코딩과외.html">신곡중</a><a href="/school/의정부여중-코딩과외.html">의정부여중</a><a href="/school/의정부중-코딩과외.html">의정부중</a><a href="/school/천보중-코딩과외.html">천보중</a><a href="/school/충의중-코딩과외.html">충의중</a><a href="/school/호원중-코딩과외.html">호원중</a><a href="/school/회룡중-코딩과외.html">회룡중</a><a href="/school/효자중-코딩과외.html">효자중</a><a href="/school/훈민중-코딩과외.html">훈민중</a></div></div><div class="cm-grp"><h3>이천시</h3><div class="cm-chips"><a href="/school/대월중-코딩과외.html">대월중</a><a href="/school/마장중-이천시-코딩과외.html">마장중</a><a href="/school/모가중-코딩과외.html">모가중</a><a href="/school/백사중-코딩과외.html">백사중</a><a href="/school/부발중-코딩과외.html">부발중</a><a href="/school/설봉중-코딩과외.html">설봉중</a><a href="/school/율면중-코딩과외.html">율면중</a><a href="/school/이천경남중-코딩과외.html">이천경남중</a><a href="/school/이천사동중-코딩과외.html">이천사동중</a><a href="/school/이천송정중-코딩과외.html">이천송정중</a><a href="/school/이천양정여중-코딩과외.html">이천양정여중</a><a href="/school/이천중-코딩과외.html">이천중</a><a href="/school/장호원중-코딩과외.html">장호원중</a><a href="/school/증포중-코딩과외.html">증포중</a><a href="/school/효양중-코딩과외.html">효양중</a></div></div><div class="cm-grp"><h3>포천시</h3><div class="cm-chips"><a href="/school/갈월중-코딩과외.html">갈월중</a><a href="/school/경북중-코딩과외.html">경북중</a><a href="/school/관인중-코딩과외.html">관인중</a><a href="/school/내촌중-포천시-코딩과외.html">내촌중</a><a href="/school/대경중-포천시-코딩과외.html">대경중</a><a href="/school/동남중-코딩과외.html">동남중</a><a href="/school/삼성중-포천시-코딩과외.html">삼성중</a><a href="/school/송우중-코딩과외.html">송우중</a><a href="/school/영북중-코딩과외.html">영북중</a><a href="/school/영중중-코딩과외.html">영중중</a><a href="/school/이동중-포천시-코딩과외.html">이동중</a><a href="/school/일동중-포천시-코딩과외.html">일동중</a><a href="/school/포천여중-코딩과외.html">포천여중</a><a href="/school/포천중-코딩과외.html">포천중</a></div></div><div class="cm-grp"><h3>하남시</h3><div class="cm-chips"><a href="/school/감일백제중-코딩과외.html">감일백제중</a><a href="/school/감일중-코딩과외.html">감일중</a><a href="/school/남한중-코딩과외.html">남한중</a><a href="/school/덕풍중-코딩과외.html">덕풍중</a><a href="/school/동부중-하남시-코딩과외.html">동부중</a><a href="/school/미사강변중-코딩과외.html">미사강변중</a><a href="/school/미사중-코딩과외.html">미사중</a><a href="/school/신장중-코딩과외.html">신장중</a><a href="/school/신평중-하남시-코딩과외.html">신평중</a><a href="/school/위례중-코딩과외.html">위례중</a><a href="/school/윤슬중-코딩과외.html">윤슬중</a><a href="/school/은가람중-코딩과외.html">은가람중</a><a href="/school/하남중-하남시-코딩과외.html">하남중</a><a href="/school/한홀중-코딩과외.html">한홀중</a></div></div><div class="cm-grp"><h3>광주시</h3><div class="cm-chips"><a href="/school/경안중-광주시-코딩과외.html">경안중</a><a href="/school/경화여중-코딩과외.html">경화여중</a><a href="/school/곤지암중-코딩과외.html">곤지암중</a><a href="/school/광수중-코딩과외.html">광수중</a><a href="/school/광일중-코딩과외.html">광일중</a><a href="/school/광주광남중-코딩과외.html">광주광남중</a><a href="/school/광주중-광주시-코딩과외.html">광주중</a><a href="/school/매양중-코딩과외.html">매양중</a><a href="/school/신현중-광주시-코딩과외.html">신현중</a><a href="/school/오포중-코딩과외.html">오포중</a><a href="/school/초월중-코딩과외.html">초월중</a><a href="/school/탄벌중-코딩과외.html">탄벌중</a><a href="/school/태전중-코딩과외.html">태전중</a></div></div><div class="cm-grp"><h3>안성시</h3><div class="cm-chips"><a href="/school/공도중-코딩과외.html">공도중</a><a href="/school/만정중-코딩과외.html">만정중</a><a href="/school/명륜여중-코딩과외.html">명륜여중</a><a href="/school/비룡중-코딩과외.html">비룡중</a><a href="/school/서운중-안성시-코딩과외.html">서운중</a><a href="/school/안성여중-코딩과외.html">안성여중</a><a href="/school/안성중-안성시-코딩과외.html">안성중</a><a href="/school/안청중-코딩과외.html">안청중</a><a href="/school/양성중-코딩과외.html">양성중</a><a href="/school/양진중-안성시-코딩과외.html">양진중</a><a href="/school/일죽중-코딩과외.html">일죽중</a><a href="/school/죽산중-코딩과외.html">죽산중</a><a href="/school/한겨레중-코딩과외.html">한겨레중</a></div></div><div class="cm-grp"><h3>양주시</h3><div class="cm-chips"><a href="/school/고암중-코딩과외.html">고암중</a><a href="/school/남문중-코딩과외.html">남문중</a><a href="/school/덕계중-코딩과외.html">덕계중</a><a href="/school/덕정중-코딩과외.html">덕정중</a><a href="/school/덕현중-코딩과외.html">덕현중</a><a href="/school/삼숭중-코딩과외.html">삼숭중</a><a href="/school/양주백석중-코딩과외.html">양주백석중</a><a href="/school/옥빛중-코딩과외.html">옥빛중</a><a href="/school/옥정중-양주시-코딩과외.html">옥정중</a><a href="/school/율정중-코딩과외.html">율정중</a><a href="/school/조양중-코딩과외.html">조양중</a><a href="/school/회암중-코딩과외.html">회암중</a><a href="/school/회천중-코딩과외.html">회천중</a></div></div><div class="cm-grp"><h3>여주시</h3><div class="cm-chips"><a href="/school/강천중-코딩과외.html">강천중</a><a href="/school/대신중-여주시-코딩과외.html">대신중</a><a href="/school/상품중-코딩과외.html">상품중</a><a href="/school/세정중-코딩과외.html">세정중</a><a href="/school/세종중-여주시-코딩과외.html">세종중</a><a href="/school/여강중-코딩과외.html">여강중</a><a href="/school/여주제일중-코딩과외.html">여주제일중</a><a href="/school/여주중-코딩과외.html">여주중</a><a href="/school/여흥중-코딩과외.html">여흥중</a><a href="/school/이포중-코딩과외.html">이포중</a><a href="/school/점동중-코딩과외.html">점동중</a><a href="/school/창명여중-코딩과외.html">창명여중</a><a href="/school/흥천중-코딩과외.html">흥천중</a></div></div><div class="cm-grp"><h3>광명시</h3><div class="cm-chips"><a href="/school/가림중-코딩과외.html">가림중</a><a href="/school/광남중-광명시-코딩과외.html">광남중</a><a href="/school/광명북중-코딩과외.html">광명북중</a><a href="/school/광명중-코딩과외.html">광명중</a><a href="/school/광문중-코딩과외.html">광문중</a><a href="/school/빛가온중-코딩과외.html">빛가온중</a><a href="/school/소하중-코딩과외.html">소하중</a><a href="/school/안서중-코딩과외.html">안서중</a><a href="/school/철산중-코딩과외.html">철산중</a><a href="/school/충현중-코딩과외.html">충현중</a><a href="/school/하안북중-코딩과외.html">하안북중</a><a href="/school/하안중-코딩과외.html">하안중</a></div></div><div class="cm-grp"><h3>군포시</h3><div class="cm-chips"><a href="/school/곡란중-코딩과외.html">곡란중</a><a href="/school/군포중-코딩과외.html">군포중</a><a href="/school/궁내중-코딩과외.html">궁내중</a><a href="/school/금정중-군포시-코딩과외.html">금정중</a><a href="/school/당동중-코딩과외.html">당동중</a><a href="/school/당정중-코딩과외.html">당정중</a><a href="/school/도장중-코딩과외.html">도장중</a><a href="/school/부곡중앙중-코딩과외.html">부곡중앙중</a><a href="/school/산본중-코딩과외.html">산본중</a><a href="/school/수리중-코딩과외.html">수리중</a><a href="/school/용호중-군포시-코딩과외.html">용호중</a><a href="/school/흥진중-코딩과외.html">흥진중</a></div></div><div class="cm-grp"><h3>양평군</h3><div class="cm-chips"><a href="/school/강하중-코딩과외.html">강하중</a><a href="/school/개군중-코딩과외.html">개군중</a><a href="/school/국수중-코딩과외.html">국수중</a><a href="/school/단월중-코딩과외.html">단월중</a><a href="/school/서종중-코딩과외.html">서종중</a><a href="/school/양동중-양평군-코딩과외.html">양동중</a><a href="/school/양수중-코딩과외.html">양수중</a><a href="/school/양일중-코딩과외.html">양일중</a><a href="/school/양평중-코딩과외.html">양평중</a><a href="/school/용문중-양평군-코딩과외.html">용문중</a><a href="/school/지평중-코딩과외.html">지평중</a><a href="/school/청운중-양평군-코딩과외.html">청운중</a></div></div><div class="cm-grp"><h3>오산시</h3><div class="cm-chips"><a href="/school/가수중-코딩과외.html">가수중</a><a href="/school/대호중-코딩과외.html">대호중</a><a href="/school/매홀중-코딩과외.html">매홀중</a><a href="/school/문시중-코딩과외.html">문시중</a><a href="/school/성호중-코딩과외.html">성호중</a><a href="/school/세마중-코딩과외.html">세마중</a><a href="/school/오산원일중-코딩과외.html">오산원일중</a><a href="/school/오산중-오산시-코딩과외.html">오산중</a><a href="/school/운암중-오산시-코딩과외.html">운암중</a><a href="/school/운천중-코딩과외.html">운천중</a></div></div><div class="cm-grp"><h3>의왕시</h3><div class="cm-chips"><a href="/school/갈뫼중-코딩과외.html">갈뫼중</a><a href="/school/고천중-코딩과외.html">고천중</a><a href="/school/내손중-코딩과외.html">내손중</a><a href="/school/덕장중-코딩과외.html">덕장중</a><a href="/school/모락중-코딩과외.html">모락중</a><a href="/school/백운중-의왕시-코딩과외.html">백운중</a><a href="/school/백운호수중-코딩과외.html">백운호수중</a><a href="/school/의왕부곡중-코딩과외.html">의왕부곡중</a><a href="/school/의왕중-코딩과외.html">의왕중</a></div></div><div class="cm-grp"><h3>구리시</h3><div class="cm-chips"><a href="/school/갈매중-코딩과외.html">갈매중</a><a href="/school/교문중-코딩과외.html">교문중</a><a href="/school/구리여중-코딩과외.html">구리여중</a><a href="/school/구리중-코딩과외.html">구리중</a><a href="/school/동구중-코딩과외.html">동구중</a><a href="/school/인창중-구리시-코딩과외.html">인창중</a><a href="/school/장자중-코딩과외.html">장자중</a><a href="/school/토평중-코딩과외.html">토평중</a></div></div><div class="cm-grp"><h3>가평군</h3><div class="cm-chips"><a href="/school/가평북중-코딩과외.html">가평북중</a><a href="/school/가평중-코딩과외.html">가평중</a><a href="/school/설악중-가평군-코딩과외.html">설악중</a><a href="/school/조종중-코딩과외.html">조종중</a><a href="/school/청심국제중-코딩과외.html">청심국제중</a><a href="/school/청평중-코딩과외.html">청평중</a></div></div><div class="cm-grp"><h3>동두천시</h3><div class="cm-chips"><a href="/school/동두천여중-코딩과외.html">동두천여중</a><a href="/school/동두천중-코딩과외.html">동두천중</a><a href="/school/생연중-코딩과외.html">생연중</a><a href="/school/송내중앙중-코딩과외.html">송내중앙중</a><a href="/school/신흥중-동두천시-코딩과외.html">신흥중</a><a href="/school/한빛누리중-코딩과외.html">한빛누리중</a></div></div><div class="cm-grp"><h3>연천군</h3><div class="cm-chips"><a href="/school/군남중-코딩과외.html">군남중</a><a href="/school/대광중-연천군-코딩과외.html">대광중</a><a href="/school/백학중-코딩과외.html">백학중</a><a href="/school/연천중-연천군-코딩과외.html">연천중</a><a href="/school/전곡중-코딩과외.html">전곡중</a><a href="/school/청산중-연천군-코딩과외.html">청산중</a></div></div><div class="cm-grp"><h3>과천시</h3><div class="cm-chips"><a href="/school/과천문원중-코딩과외.html">과천문원중</a><a href="/school/과천율목중-코딩과외.html">과천율목중</a><a href="/school/과천중-코딩과외.html">과천중</a></div></div></section>
+</div>
+<!--/학교목록-->
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">코딩미</div>
+        <p>자바스크립트로 앱·게임을 만들고 파이썬으로 데이터를 분석하는<br>초중고 1:1 코딩 수업 코딩미입니다.</p>
+      </div>
+      <div class="foot-col">
+        <h4>바로가기</h4>
+        <a href="/#why-necessary">왜 필수인가</a>
+        <a href="/#process">진행 방식</a>
+        <a href="/#track-js">자바스크립트</a>
+        <a href="/#track-py">파이썬</a>
+        <a href="/elementary.html">초등코딩과외</a>
+        <a href="/middle.html">중학코딩과외</a>
+        <a href="/high.html">고등코딩과외</a>
+        <a href="/#news">뉴스</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/areas/">지역별 코딩과외</a>
+      </div>
+      <div class="foot-col">
+        <h4>고객센터</h4>
+        <a href="https://open.kakao.com/o/svHm7W8b" data-chat>채팅 상담</a>
+        <a href="https://open.kakao.com/o/svHm7W8b" target="_blank" rel="noopener">카카오톡 문의</a>
+      </div>
+      <div class="foot-col">
+        <h4>관련 사이트</h4>
+        <a href="https://kukje-gwaoe.co.kr/" target="_blank" rel="noopener">국제학교전문과외 (국제학교 전문)</a>
+      </div>
+    </div>
+    <div class="foot-keywords">
+      <p><b>코딩 트랙</b>자바스크립트(웹·게임·앱) · 파이썬(데이터분석·AI)</p>
+      <p><b>대상</b>초등 저학년 · 초등 고학년 · 중학생 · 고등학생</p>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 코딩미. All rights reserved.</span>
+      <span>전국 서비스(화상) · 상담 평일 10:00–20:00</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ---------- Mobile nav toggle ---------- */
+(function(){
+  const burgerBtn = document.getElementById('burgerBtn');
+  const mobileNav = document.getElementById('mobileNav');
+  burgerBtn.addEventListener('click', () => {
+    const isOpen = mobileNav.classList.toggle('open');
+    burgerBtn.classList.toggle('active', isOpen);
+    burgerBtn.setAttribute('aria-expanded', isOpen);
+  });
+  mobileNav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      mobileNav.classList.remove('open');
+      burgerBtn.classList.remove('active');
+      burgerBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+})();
+
+/* ---------- FAQ accordion ---------- */
+document.querySelectorAll('.faq-q').forEach(q => {
+  if(!q.parentElement.classList.contains('faq-item')) return;
+  q.addEventListener('click', () => {
+    const item = q.parentElement;
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if(!wasOpen) item.classList.add('open');
+  });
+});
+</script>
+
+<script defer src="/assets/visit-alert.js" data-site="코딩미"></script>
+<script defer src="/assets/chat.js"></script>
+</body>
+</html>

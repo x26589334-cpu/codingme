@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#1a1b3a">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<title>강원 중·고등학교별 코딩과외 안내 | 정보 수행평가·파이썬 - 코딩미</title>
+<meta name="description" content="강원의 중학교와 고등학교를 시·군·구별로 모았습니다. 학교를 누르면 정보 과목과 시험 일정, 코딩 수업 안내를 볼 수 있습니다. 중학교 160곳, 고등학교 116곳.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+<link rel="canonical" href="https://coding.me.kr/schools-gangwon.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="코딩미">
+<meta property="og:title" content="강원 중·고등학교별 코딩과외 안내 | 정보 수행평가·파이썬 - 코딩미">
+<meta property="og:description" content="강원의 중학교와 고등학교를 시·군·구별로 모았습니다. 학교를 누르면 정보 과목과 시험 일정, 코딩 수업 안내를 볼 수 있습니다. 중학교 160곳, 고등학교 116곳.">
+<meta property="og:url" content="https://coding.me.kr/schools-gangwon.html">
+<meta property="og:image" content="https://coding.me.kr/og-image.jpg">
+<link rel="preconnect" href="https://cdn.jsdelivr.net">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1a1b3a;
+    --ink-2:#262755;
+    --paper:#f5f6fb;
+    --paper-2:#ffffff;
+    --cyan:#06b6d4;
+    --cyan-dark:#0891b2;
+    --cyan-light:#d6f5fb;
+    --violet:#6c5ce7;
+    --violet-light:#ece9fc;
+    --green:#22c55e;
+    --green-light:#dcfce7;
+    --slate:#5c6178;
+    --slate-2:#9498ab;
+    --line:#e3e5f0;
+    --line-dark:#33355e;
+    --radius:16px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Pretendard', -apple-system, sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{font-family:'Pretendard', sans-serif; font-weight:800; letter-spacing:-0.02em;}
+  .mono{font-family:'JetBrains Mono', monospace;}
+  a{color:inherit; text-decoration:none;}
+  button{font-family:inherit; cursor:pointer;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 32px;}
+  :focus-visible{outline:2px solid var(--cyan); outline-offset:3px;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky; top:0; z-index:100;
+    background:rgba(245,246,251,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex; align-items:center; justify-content:space-between; height:76px;}
+  .logo{display:flex; align-items:center; gap:10px; font-weight:800; font-size:19px; color:var(--ink);}
+  .logo-mark{
+    width:36px; height:36px; border-radius:10px;
+    background:linear-gradient(135deg, var(--ink), var(--cyan-dark));
+    display:flex; align-items:center; justify-content:center;
+    color:var(--cyan-light); font-size:14px; font-weight:700;
+    font-family:'JetBrains Mono', monospace;
+  }
+  .nav-links{display:flex; gap:20px; font-size:13.5px; font-weight:600; color:var(--slate);}
+  .nav-links a{position:relative; padding:6px 0; white-space:nowrap;}
+  .nav-links a:hover{color:var(--ink);}
+  .nav-links a::after{
+    content:''; position:absolute; left:0; bottom:0; width:0; height:2px; border-radius:2px;
+    background:var(--cyan); transition:width .25s ease;
+  }
+  .nav-links a:hover::after{width:100%;}
+  .nav-cta{
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px;
+    background:var(--ink); color:#fff; font-size:13.5px; font-weight:700; line-height:1.2;
+    padding:10px 20px; border:none; border-radius:10px; letter-spacing:0.01em;
+  }
+  .nav-cta-num{font-family:'JetBrains Mono', monospace; font-size:11px; font-weight:500; color:var(--cyan-light); letter-spacing:0;}
+  .nav-cta:hover{background:var(--ink-2);}
+  .nav-right{display:flex; align-items:center; gap:14px;}
+  .burger{
+    display:none; width:38px; height:38px; padding:0; border:none; background:transparent;
+    flex-direction:column; align-items:center; justify-content:center; gap:5px; flex-shrink:0;
+  }
+  .burger span{display:block; width:22px; height:2px; border-radius:2px; background:var(--ink); transition:transform .2s ease, opacity .2s ease;}
+  .burger.active span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .burger.active span:nth-child(2){opacity:0;}
+  .burger.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+  .mobile-nav{
+    display:none; flex-direction:column; background:var(--paper-2);
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  }
+  .mobile-nav.open{display:flex;}
+  .mobile-nav a{padding:17px 32px; font-size:15px; font-weight:700; color:var(--ink); border-bottom:1px solid var(--line);}
+  .mobile-nav a:last-child{border-bottom:none;}
+
+  /* ---------- Mobile sticky CTA bar ---------- */
+  .mobile-cta-bar{
+    display:none; position:fixed; left:0; right:0; bottom:0; z-index:200;
+    background:var(--paper-2); border-top:1px solid var(--line);
+    box-shadow:0 -6px 18px rgba(26,27,58,0.12);
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    gap:10px;
+  }
+  .mobile-cta-bar a, .mobile-cta-bar button{
+    flex:1; display:flex; align-items:center; justify-content:center; gap:6px;
+    height:48px; font-size:14.5px; font-weight:700; border:none; border-radius:10px;
+  }
+  .mobile-cta-call{background:var(--ink); color:#fff;}
+  .mobile-cta-kakao{background:#FEE500; color:#191919;}
+  .mobile-cta-apply{background:var(--cyan); color:#fff;}
+
+  /* ---------- Hero ---------- */
+  .hero{background:var(--ink); color:#fff; position:relative; overflow:hidden;}
+  .hero::after{
+    content:''; position:absolute; inset:-12px;
+    background:url('/assets/hero-bg.jpg') center/cover no-repeat;
+    filter:blur(5px) brightness(0.55) saturate(1.1);
+    z-index:0;
+  }
+  .hero::before{
+    content:''; position:absolute; inset:0; z-index:1;
+    background:
+      radial-gradient(ellipse 600px 400px at 85% 10%, rgba(6,182,212,0.22), transparent 60%),
+      radial-gradient(ellipse 500px 350px at 10% 90%, rgba(108,92,231,0.18), transparent 60%);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid; grid-template-columns:1.15fr 0.85fr; gap:60px; padding:92px 0 80px; align-items:center; position:relative; z-index:2;}
+  .hero-eyebrow{display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:700; color:var(--cyan-light); letter-spacing:0.06em; margin-bottom:20px; font-family:'JetBrains Mono', monospace;}
+  .hero-eyebrow .dot{width:6px; height:6px; border-radius:50%; background:var(--cyan);}
+  .hero h1{font-size:44px; line-height:1.32; color:#fff; margin-bottom:20px;}
+  .hero h1 em{font-style:normal; color:var(--cyan-light);}
+  .hero p{font-size:16px; color:#c4c6e0; max-width:500px; margin-bottom:30px;}
+  .hero-actions{display:flex; gap:14px; flex-wrap:wrap;}
+  .btn-primary{background:var(--cyan); color:#fff; font-weight:700; font-size:14.5px; padding:15px 28px; border:none; border-radius:10px; letter-spacing:0.01em;}
+  .btn-primary:hover{background:var(--cyan-dark);}
+  .btn-ghost{background:transparent; color:#fff; font-weight:600; font-size:14.5px; padding:15px 26px; border:1px solid rgba(255,255,255,0.25); border-radius:10px;}
+  .btn-ghost:hover{border-color:#fff;}
+
+  .hero-card{background:var(--ink-2); border:1px solid var(--line-dark); border-radius:20px; padding:32px 28px; position:relative;}
+  .hero-card-label{font-size:12px; color:#9a9dc2; letter-spacing:0.08em; margin-bottom:6px; font-family:'JetBrains Mono', monospace;}
+  .hero-card-title{font-size:16px; color:#f0f1fa; font-weight:700; margin-bottom:22px;}
+  .hero-stat{display:flex; align-items:center; gap:14px; padding:13px 0; border-top:1px solid var(--line-dark);}
+  .hero-stat:first-of-type{border-top:none;}
+  .hero-stat-icon{flex-shrink:0; width:38px; height:38px; border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:16px; background:rgba(255,255,255,0.06);}
+  .hero-stat b{display:block; font-size:14px; color:#f0f1fa; font-weight:700;}
+  .hero-stat span{font-size:12.5px; color:#9a9dc2;}
+
+  /* ---------- Section shared ---------- */
+  section{padding:92px 0;}
+  .section-head{max-width:640px; margin-bottom:52px;}
+  .section-head.center{max-width:660px; margin-left:auto; margin-right:auto; text-align:center;}
+  .eyebrow-line{display:flex; align-items:center; gap:10px; margin-bottom:16px;}
+  .section-head.center .eyebrow-line{justify-content:center;}
+  .eyebrow-line .bar{width:24px; height:3px; border-radius:2px; background:var(--cyan);}
+  .eyebrow-line span{font-size:13px; font-weight:700; color:var(--cyan-dark); letter-spacing:0.08em; font-family:'JetBrains Mono', monospace;}
+  .section-head h2{font-size:32px; line-height:1.4; color:var(--ink);}
+  .section-head p{font-size:15px; color:var(--slate); margin-top:14px;}
+
+  /* ---------- Why necessary ---------- */
+  #why-necessary{background:var(--paper-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .thinking-badges{display:flex; justify-content:center; gap:24px; margin:0 0 44px; flex-wrap:wrap;}
+  .thinking-badge{display:flex; flex-direction:column; align-items:center; gap:10px; width:140px;}
+  .thinking-badge-icon{width:64px; height:64px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:26px; background:var(--cyan-light); color:var(--cyan-dark);}
+  .thinking-badge span{font-size:13.5px; font-weight:700; color:var(--ink); text-align:center;}
+  .fact-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; max-width:960px; margin:0 auto;}
+  .compare-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; max-width:960px; margin:40px auto 0;}
+  .compare-card{background:var(--paper-2); border:1px solid var(--line); border-radius:var(--radius); padding:24px 22px;}
+  .compare-card h4{font-family:'JetBrains Mono', monospace; font-size:13px; font-weight:700; color:var(--cyan-dark); margin-bottom:16px; letter-spacing:0.04em;}
+  .compare-row{padding:12px 0; border-top:1px solid var(--line);}
+  .compare-row:first-of-type{border-top:none; padding-top:0;}
+  .compare-row b{display:block; font-size:11.5px; color:var(--slate-2); margin-bottom:4px; font-weight:600;}
+  .compare-row span{font-size:13px; color:var(--ink); line-height:1.6;}
+  .compare-source{text-align:right; font-size:11.5px; color:var(--slate-2); margin-top:16px; max-width:960px; margin-left:auto; margin-right:auto;}
+  .fact-card{background:var(--paper); border:1px solid var(--line); border-radius:var(--radius); padding:26px 24px;}
+  .fact-year{font-family:'JetBrains Mono', monospace; font-size:13px; font-weight:700; color:var(--cyan-dark); margin-bottom:10px;}
+  .fact-card h3{font-size:16px; margin-bottom:8px; color:var(--ink);}
+  .fact-card p{font-size:13.5px; color:var(--slate); line-height:1.7;}
+
+  /* ---------- Process ---------- */
+  .process{background:var(--ink); color:#fff;}
+  .process .section-head h2{color:#fff;}
+  .process .section-head p{color:#c4c6e0;}
+  .process-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:20px;}
+  .p-step{position:relative; background:rgba(255,255,255,0.05); border:1px solid var(--line-dark); border-radius:var(--radius); padding:28px 24px;}
+  .p-num{
+    width:44px; height:44px; border-radius:10px; background:var(--cyan);
+    display:flex; align-items:center; justify-content:center; font-family:'JetBrains Mono', monospace;
+    font-size:15px; color:#fff; font-weight:700; margin-bottom:20px;
+  }
+  .p-step h3{font-size:16.5px; margin-bottom:10px; color:#fff;}
+  .p-step p{font-size:13.5px; color:#c4c6e0;}
+
+  /* ---------- Tracks ---------- */
+  .track-section{padding:80px 0; border-bottom:1px solid var(--line);}
+  .track-head{display:flex; align-items:flex-start; justify-content:space-between; gap:32px; margin-bottom:44px; flex-wrap:wrap;}
+  .track-tag{display:inline-block; font-family:'JetBrains Mono', monospace; font-size:12px; font-weight:700; letter-spacing:0.06em; padding:6px 12px; border-radius:999px; margin-bottom:14px;}
+  .track-js .track-tag{background:var(--violet-light); color:var(--violet);}
+  .track-py .track-tag{background:var(--green-light); color:#16803f;}
+  .track-head h2{font-size:28px; color:var(--ink); margin-bottom:10px;}
+  .track-head p{font-size:14.5px; color:var(--slate); max-width:480px;}
+  .track-meta{display:flex; flex-direction:column; gap:10px; flex-shrink:0; min-width:220px;}
+  .track-meta-item{display:flex; gap:10px; font-size:13px; color:var(--ink);}
+  .track-meta-item b{color:var(--slate-2); font-weight:600; min-width:76px;}
+  .level-grid{display:grid; grid-template-columns:repeat(5, 1fr); gap:14px;}
+  .track-py .level-grid{grid-template-columns:repeat(4, 1fr);}
+  .level-card{background:var(--paper-2); border:1px solid var(--line); border-radius:14px; padding:20px 16px; text-align:center;}
+  .track-js .level-card{border-top:3px solid var(--violet);}
+  .track-py .level-card{border-top:3px solid var(--green);}
+  .level-badge{font-family:'JetBrains Mono', monospace; font-size:12px; font-weight:700; margin-bottom:10px;}
+  .track-js .level-badge{color:var(--violet);}
+  .track-py .level-badge{color:#16803f;}
+  .level-card h4{font-size:13.5px; margin-bottom:6px; color:var(--ink); font-weight:700;}
+  .level-card p{font-size:11.5px; color:var(--slate); line-height:1.5;}
+
+  /* ---------- CTA / form ---------- */
+  .cta-section{background:var(--paper-2); border-top:1px solid var(--line);}
+  .cta-grid{display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:start;}
+  .cta-left h2{font-size:32px; margin-bottom:18px; color:var(--ink);}
+  .cta-left p{font-size:15px; color:var(--slate); margin-bottom:28px; max-width:420px;}
+  .cta-info-item{display:flex; gap:14px; margin-bottom:20px; align-items:flex-start;}
+  .cta-info-icon{width:38px; height:38px; border-radius:10px; background:var(--cyan-light); flex-shrink:0; display:flex; align-items:center; justify-content:center; color:var(--cyan-dark); font-size:15px;}
+  .cta-info-item b{display:block; font-size:14px; color:var(--ink); margin-bottom:2px;}
+  .cta-info-item span{font-size:13px; color:var(--slate);}
+
+  .form-card{background:var(--ink); padding:40px; color:#fff; border-radius:20px;}
+  .form-row{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:14px;}
+  .field{margin-bottom:14px;}
+  .field label{display:block; font-size:12.5px; color:#9a9dc2; margin-bottom:7px; font-weight:600;}
+  .field input, .field select{
+    width:100%; padding:12px 14px; background:var(--ink-2); border:1px solid var(--line-dark);
+    color:#fff; font-size:16px; font-family:inherit; border-radius:10px;
+  }
+  .field input::placeholder{color:#6d70a0;}
+  .field input:focus, .field select:focus{border-color:var(--cyan); outline:none;}
+  .form-submit{width:100%; padding:15px; background:var(--cyan); color:#fff; border:none; border-radius:10px; font-weight:700; font-size:14.5px; margin-top:8px;}
+  .form-submit:hover{background:var(--cyan-dark);}
+  .form-note{font-size:11.5px; color:#9a9dc2; margin-top:12px; text-align:center;}
+
+  /* ---------- News ---------- */
+  .news-grid{display:flex; flex-direction:column; gap:18px; max-width:760px; margin:0 auto;}
+  .news-card{background:var(--paper-2); border:1px solid var(--line); border-radius:12px; padding:28px 26px;}
+  .news-date{font-size:12px; font-weight:700; color:var(--cyan-dark); letter-spacing:0.04em; margin-bottom:10px;}
+  .news-card h3{font-size:16px; line-height:1.5; margin-bottom:10px; color:var(--ink);}
+  .news-card p{font-size:13.5px; color:var(--slate); line-height:1.75; margin-bottom:12px;}
+  .news-card a{font-size:12.5px; font-weight:700; color:var(--cyan-dark); text-decoration:underline;}
+
+  /* ---------- FAQ ---------- */
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-q{display:flex; justify-content:space-between; align-items:center; padding:22px 4px; cursor:pointer; font-size:15.5px; font-weight:700; color:var(--ink);}
+  .faq-q .plus{font-family:'JetBrains Mono', monospace; color:var(--cyan); font-size:18px; transition:transform .2s ease;}
+  .faq-item.open .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0; overflow:hidden; transition:max-height .3s ease;}
+  .faq-item.open .faq-a{max-height:260px;}
+  .faq-a p{padding:0 4px 22px; font-size:14px; color:var(--slate); max-width:640px;}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--ink); color:#9a9dc2; padding:56px 0 28px;}
+  .foot-grid{display:grid; grid-template-columns:1.2fr 1fr 1fr 1fr; gap:40px; margin-bottom:40px;}
+  .foot-logo{font-size:19px; font-weight:800; color:#fff; margin-bottom:14px;}
+  .foot-grid p{font-size:13px; line-height:1.8;}
+  .foot-col h4{font-size:13px; color:#fff; margin-bottom:16px; font-weight:700;}
+  .foot-col a{display:block; font-size:13px; margin-bottom:10px; color:#9a9dc2;}
+  .foot-col a:hover{color:var(--cyan-light);}
+  .foot-keywords{border-top:1px solid var(--line-dark); padding:22px 0; font-size:12px; line-height:2;}
+  .foot-keywords b{color:#e3e5f5; font-weight:600; margin-right:8px;}
+  .foot-bottom{border-top:1px solid var(--line-dark); padding-top:22px; font-size:12px; display:flex; justify-content:space-between;}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:900px){
+    body{padding-bottom:70px;}
+    .nav-links{display:none;}
+    .burger{display:flex;}
+    .mobile-cta-bar{display:flex;}
+    section{padding:60px 0;}
+    .track-section{padding:56px 0;}
+    .section-head{margin-bottom:32px;}
+    .hero-grid{grid-template-columns:1fr; padding:40px 0 48px; gap:32px;}
+    .hero h1{font-size:32px;}
+    .fact-grid{grid-template-columns:1fr;}
+    .compare-grid{grid-template-columns:1fr;}
+    .process-grid{grid-template-columns:1fr;}
+    .track-head{flex-direction:column;}
+    .level-grid{grid-template-columns:repeat(3, 1fr);}
+    .track-py .level-grid{grid-template-columns:repeat(2, 1fr);}
+    .cta-grid{grid-template-columns:1fr; gap:36px;}
+    .form-card{padding:28px 22px;}
+    .form-row{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr; row-gap:28px;}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 20px;}
+    .nav{height:64px;}
+    section{padding:44px 0;}
+    .hero h1{font-size:27px;}
+    .section-head h2{font-size:25px;}
+    .hero-actions{flex-direction:column;}
+    .hero-actions button, .hero-actions a{width:100%;}
+    .level-grid{grid-template-columns:1fr 1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .foot-bottom{flex-direction:column; gap:6px; align-items:flex-start;}
+  }
+  @media (max-width:420px){
+    .level-grid{grid-template-columns:1fr;}
+  }
+
+  /* ---------- Subpage: breadcrumb & page hero ---------- */
+  .breadcrumb{max-width:1180px; margin:0 auto; padding:16px 32px; font-size:12.5px; color:var(--slate-2);}
+  .breadcrumb a{color:var(--slate-2);}
+  .breadcrumb a:hover{color:var(--cyan-dark);}
+  .breadcrumb .sep{margin:0 6px;}
+  .page-hero{background:var(--ink); color:#fff; position:relative; overflow:hidden; padding:52px 0 64px;}
+  .page-hero::after{content:''; position:absolute; inset:-12px; background:url('/assets/hero-bg.jpg') center/cover no-repeat; filter:blur(5px) brightness(0.5) saturate(1.1); z-index:0;}
+  .page-hero::before{content:''; position:absolute; inset:0; z-index:1; background:radial-gradient(ellipse 600px 400px at 85% 10%, rgba(6,182,212,0.22), transparent 60%); pointer-events:none;}
+  .page-hero .wrap{position:relative; z-index:2;}
+  .page-hero h1{font-size:34px; line-height:1.38; color:#fff; margin-bottom:16px; max-width:720px;}
+  .page-hero h1 em{font-style:normal; color:var(--cyan-light);}
+  .page-hero p{font-size:15px; color:#c4c6e0; max-width:600px; margin-bottom:26px;}
+  .sibling-links{display:flex; gap:12px; flex-wrap:wrap; margin-top:22px; justify-content:center;}
+  .sibling-links a{font-size:13px; font-weight:700; color:var(--cyan-dark); background:var(--cyan-light); padding:9px 16px; border-radius:999px;}
+  .sibling-links a:hover{background:var(--cyan); color:#fff;}
+  .btn-ghost-light{background:transparent; color:var(--ink); font-weight:600; font-size:14.5px; padding:15px 26px; border:1px solid var(--line); border-radius:10px;}
+  .btn-ghost-light:hover{border-color:var(--ink);}
+  @media (max-width:640px){ .breadcrumb{padding:16px 20px;} .page-hero h1{font-size:25px;} }
+</style>
+<link rel="stylesheet" href="/assets/school-page.css?v=20261217b">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/"><span class="logo-mark">&lt;/&gt;</span>코딩미</a>
+    <nav class="nav-links">
+      <a href="/#why-necessary">왜 필수인가</a>
+      <a href="/#process">진행 방식</a>
+      <a href="/#track-js">자바스크립트</a>
+      <a href="/#track-py">파이썬</a>
+      <a href="/elementary.html">초등</a>
+      <a href="/middle.html">중학</a>
+      <a href="/high.html">고등</a>
+      <a href="/#news">뉴스</a>
+      <a href="/#faq">FAQ</a>
+    </nav>
+    <div class="nav-right">
+      <a class="nav-cta" href="/#apply">무료 시범수업</a>
+      <button class="burger" id="burgerBtn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="/#why-necessary">왜 필수인가</a>
+    <a href="/#process">진행 방식</a>
+    <a href="/#track-js">자바스크립트</a>
+    <a href="/#track-py">파이썬</a>
+    <a href="/elementary.html">초등코딩</a>
+    <a href="/middle.html">중학코딩</a>
+    <a href="/high.html">고등코딩</a>
+    <a href="/#news">뉴스</a>
+    <a href="/#faq">FAQ</a>
+    <a href="https://kukje-gwaoe.co.kr/" target="_blank" rel="noopener">국제학교전문과외</a>
+  </nav>
+</header>
+
+<div class="mobile-cta-bar">
+  <a class="mobile-cta-call" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅</a>
+  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/svHm7W8b" target="_blank" rel="noopener">💬 카톡</a>
+  <a class="mobile-cta-apply" href="/#apply">무료체험</a>
+</div>
+
+<div class="breadcrumb"><a href="/">홈</a><span class="sep">/</span><a href="/schools.html">학교 안내</a><span class="sep">/</span><span>강원</span></div>
+
+<div class="cm-hero"><div class="wrap"><h1>강원 학교별 코딩과외 안내</h1><p>강원의 중학교와 고등학교를 시·군·구별로 모았습니다. 학교를 누르면 정보 과목과 시험 일정, 코딩 수업 안내를 볼 수 있습니다. 중학교 160곳, 고등학교 116곳.</p></div></div>
+
+<!--학교목록-->
+<div class="wrap" id="local-schools">
+<section class="cm-dir"><h2>고등학교</h2><div class="cm-grp"><h3>원주시</h3><div class="cm-chips"><a href="/school/강원과학고-코딩과외.html">강원과학고</a><a href="/school/대성고-원주시-코딩과외.html">대성고</a><a href="/school/문막고-코딩과외.html">문막고</a><a href="/school/미래고-코딩과외.html">미래고</a><a href="/school/북원여고-코딩과외.html">북원여고</a><a href="/school/상지여고-코딩과외.html">상지여고</a><a href="/school/섬강고-코딩과외.html">섬강고</a><a href="/school/영서고-코딩과외.html">영서고</a><a href="/school/원주고-코딩과외.html">원주고</a><a href="/school/원주금융회계고-코딩과외.html">원주금융회계고</a><a href="/school/원주삼육고-코딩과외.html">원주삼육고</a><a href="/school/원주여고-코딩과외.html">원주여고</a><a href="/school/육민관고-코딩과외.html">육민관고</a><a href="/school/진광고-코딩과외.html">진광고</a><a href="/school/치악고-코딩과외.html">치악고</a><a href="/school/한국의료마이스터고-코딩과외.html">한국의료마이스터고</a></div></div><div class="cm-grp"><h3>춘천시</h3><div class="cm-chips"><a href="/school/강원고-코딩과외.html">강원고</a><a href="/school/강원사대부고-코딩과외.html">강원사대부고</a><a href="/school/강원생명과학고-코딩과외.html">강원생명과학고</a><a href="/school/강원애니고-코딩과외.html">강원애니고</a><a href="/school/강원체고-코딩과외.html">강원체고</a><a href="/school/봉의고-코딩과외.html">봉의고</a><a href="/school/성수고-춘천시-코딩과외.html">성수고</a><a href="/school/성수여고-코딩과외.html">성수여고</a><a href="/school/유봉여고-코딩과외.html">유봉여고</a><a href="/school/전인고-코딩과외.html">전인고</a><a href="/school/춘천고-코딩과외.html">춘천고</a><a href="/school/춘천기계공고-코딩과외.html">춘천기계공고</a><a href="/school/춘천여고-코딩과외.html">춘천여고</a><a href="/school/춘천한샘고-코딩과외.html">춘천한샘고</a></div></div><div class="cm-grp"><h3>강릉시</h3><div class="cm-chips"><a href="/school/강릉고-코딩과외.html">강릉고</a><a href="/school/강릉명륜고-코딩과외.html">강릉명륜고</a><a href="/school/강릉문성고-코딩과외.html">강릉문성고</a><a href="/school/강릉여고-코딩과외.html">강릉여고</a><a href="/school/강릉정보공고-코딩과외.html">강릉정보공고</a><a href="/school/강릉제일고-코딩과외.html">강릉제일고</a><a href="/school/강릉중앙고-코딩과외.html">강릉중앙고</a><a href="/school/강원예고-코딩과외.html">강원예고</a><a href="/school/강일여고-코딩과외.html">강일여고</a><a href="/school/경포고-코딩과외.html">경포고</a><a href="/school/주문진고-코딩과외.html">주문진고</a></div></div><div class="cm-grp"><h3>삼척시</h3><div class="cm-chips"><a href="/school/가곡고-코딩과외.html">가곡고</a><a href="/school/도계고-코딩과외.html">도계고</a><a href="/school/도계전산정보고-코딩과외.html">도계전산정보고</a><a href="/school/삼일고-삼척시-코딩과외.html">삼일고</a><a href="/school/삼척고-코딩과외.html">삼척고</a><a href="/school/삼척여고-코딩과외.html">삼척여고</a><a href="/school/원덕고-코딩과외.html">원덕고</a><a href="/school/한국에너지마이스터고-코딩과외.html">한국에너지마이스터고</a></div></div><div class="cm-grp"><h3>정선군</h3><div class="cm-chips"><a href="/school/고한고-코딩과외.html">고한고</a><a href="/school/사북고-코딩과외.html">사북고</a><a href="/school/여량고-코딩과외.html">여량고</a><a href="/school/임계고-코딩과외.html">임계고</a><a href="/school/정선고-코딩과외.html">정선고</a><a href="/school/정선정보공고-코딩과외.html">정선정보공고</a><a href="/school/함백고-코딩과외.html">함백고</a></div></div><div class="cm-grp"><h3>홍천군</h3><div class="cm-chips"><a href="/school/강원생활과학고-코딩과외.html">강원생활과학고</a><a href="/school/내면고-코딩과외.html">내면고</a><a href="/school/서석고-코딩과외.html">서석고</a><a href="/school/팔렬고-코딩과외.html">팔렬고</a><a href="/school/홍천고-코딩과외.html">홍천고</a><a href="/school/홍천농업고-코딩과외.html">홍천농업고</a><a href="/school/홍천여고-코딩과외.html">홍천여고</a></div></div><div class="cm-grp"><h3>횡성군</h3><div class="cm-chips"><a href="/school/갑천고-코딩과외.html">갑천고</a><a href="/school/둔내고-코딩과외.html">둔내고</a><a href="/school/민족사관고-코딩과외.html">민족사관고</a><a href="/school/안흥고-코딩과외.html">안흥고</a><a href="/school/현천고-코딩과외.html">현천고</a><a href="/school/횡성고-코딩과외.html">횡성고</a><a href="/school/횡성여고-코딩과외.html">횡성여고</a></div></div><div class="cm-grp"><h3>동해시</h3><div class="cm-chips"><a href="/school/동해광희고-코딩과외.html">동해광희고</a><a href="/school/동해삼육고-코딩과외.html">동해삼육고</a><a href="/school/동해상고-코딩과외.html">동해상고</a><a href="/school/묵호고-코딩과외.html">묵호고</a><a href="/school/북평고-코딩과외.html">북평고</a><a href="/school/북평여고-코딩과외.html">북평여고</a></div></div><div class="cm-grp"><h3>영월군</h3><div class="cm-chips"><a href="/school/마차고-코딩과외.html">마차고</a><a href="/school/상동고-영월군-코딩과외.html">상동고</a><a href="/school/석정여고-영월군-코딩과외.html">석정여고</a><a href="/school/영월고-코딩과외.html">영월고</a><a href="/school/주천고-코딩과외.html">주천고</a><a href="/school/한국소방마이스터고-코딩과외.html">한국소방마이스터고</a></div></div><div class="cm-grp"><h3>철원군</h3><div class="cm-chips"><a href="/school/김화고-코딩과외.html">김화고</a><a href="/school/신철원고-코딩과외.html">신철원고</a><a href="/school/철원고-코딩과외.html">철원고</a><a href="/school/철원여고-코딩과외.html">철원여고</a><a href="/school/한국국방과학고-코딩과외.html">한국국방과학고</a></div></div><div class="cm-grp"><h3>태백시</h3><div class="cm-chips"><a href="/school/장성여고-코딩과외.html">장성여고</a><a href="/school/철암고-코딩과외.html">철암고</a><a href="/school/한국항공고-코딩과외.html">한국항공고</a><a href="/school/황지고-코딩과외.html">황지고</a><a href="/school/황지정보산업고-코딩과외.html">황지정보산업고</a></div></div><div class="cm-grp"><h3>평창군</h3><div class="cm-chips"><a href="/school/대화고-평창군-코딩과외.html">대화고</a><a href="/school/봉평고-코딩과외.html">봉평고</a><a href="/school/상지대관령고-코딩과외.html">상지대관령고</a><a href="/school/진부고-코딩과외.html">진부고</a><a href="/school/평창고-코딩과외.html">평창고</a></div></div><div class="cm-grp"><h3>고성군</h3><div class="cm-chips"><a href="/school/거진고-코딩과외.html">거진고</a><a href="/school/고성고-강원고성군-코딩과외.html">고성고</a><a href="/school/대진고-강원고성군-코딩과외.html">대진고</a><a href="/school/동광산업과학고-코딩과외.html">동광산업과학고</a></div></div><div class="cm-grp"><h3>인제군</h3><div class="cm-chips"><a href="/school/기린고-코딩과외.html">기린고</a><a href="/school/신남고-코딩과외.html">신남고</a><a href="/school/원통고-코딩과외.html">원통고</a><a href="/school/인제고-인제군-코딩과외.html">인제고</a></div></div><div class="cm-grp"><h3>화천군</h3><div class="cm-chips"><a href="/school/간동고-코딩과외.html">간동고</a><a href="/school/사내고-코딩과외.html">사내고</a><a href="/school/화천고-코딩과외.html">화천고</a><a href="/school/화천정보산업고-코딩과외.html">화천정보산업고</a></div></div><div class="cm-grp"><h3>속초시</h3><div class="cm-chips"><a href="/school/설악고-속초시-코딩과외.html">설악고</a><a href="/school/속초고-코딩과외.html">속초고</a><a href="/school/속초여고-코딩과외.html">속초여고</a></div></div><div class="cm-grp"><h3>양구군</h3><div class="cm-chips"><a href="/school/강원외고-코딩과외.html">강원외고</a><a href="/school/양구고-코딩과외.html">양구고</a><a href="/school/양구여고-코딩과외.html">양구여고</a></div></div><div class="cm-grp"><h3>양양군</h3><div class="cm-chips"><a href="/school/양양고-코딩과외.html">양양고</a></div></div></section>
+<section class="cm-dir"><h2>중학교</h2><div class="cm-grp"><h3>원주시</h3><div class="cm-chips"><a href="/school/귀래중-코딩과외.html">귀래중</a><a href="/school/남원주중-코딩과외.html">남원주중</a><a href="/school/단구중-코딩과외.html">단구중</a><a href="/school/문막중-코딩과외.html">문막중</a><a href="/school/반곡중-원주시-코딩과외.html">반곡중</a><a href="/school/버들중-코딩과외.html">버들중</a><a href="/school/부론중-코딩과외.html">부론중</a><a href="/school/북원중-코딩과외.html">북원중</a><a href="/school/상지여중-원주시-코딩과외.html">상지여중</a><a href="/school/섬강중-코딩과외.html">섬강중</a><a href="/school/신림중-원주시-코딩과외.html">신림중</a><a href="/school/원주대성중-코딩과외.html">원주대성중</a><a href="/school/원주삼육중-코딩과외.html">원주삼육중</a><a href="/school/원주여중-코딩과외.html">원주여중</a><a href="/school/원주중-코딩과외.html">원주중</a><a href="/school/육민관중-코딩과외.html">육민관중</a><a href="/school/지정중-원주시-코딩과외.html">지정중</a><a href="/school/진광중-코딩과외.html">진광중</a><a href="/school/치악중-코딩과외.html">치악중</a><a href="/school/태장중-원주시-코딩과외.html">태장중</a><a href="/school/평원중-코딩과외.html">평원중</a><a href="/school/학성중-원주시-코딩과외.html">학성중</a><a href="/school/호저중-코딩과외.html">호저중</a><a href="/school/황둔중-코딩과외.html">황둔중</a></div></div><div class="cm-grp"><h3>춘천시</h3><div class="cm-chips"><a href="/school/가정중-코딩과외.html">가정중</a><a href="/school/강서중-춘천시-코딩과외.html">강서중</a><a href="/school/강원중-코딩과외.html">강원중</a><a href="/school/강원체육중-코딩과외.html">강원체육중</a><a href="/school/광판중-코딩과외.html">광판중</a><a href="/school/남춘천여중-코딩과외.html">남춘천여중</a><a href="/school/남춘천중-코딩과외.html">남춘천중</a><a href="/school/대룡중-코딩과외.html">대룡중</a><a href="/school/동산중-춘천시-코딩과외.html">동산중</a><a href="/school/봄내중-코딩과외.html">봄내중</a><a href="/school/봉의중-코딩과외.html">봉의중</a><a href="/school/소양중-춘천시-코딩과외.html">소양중</a><a href="/school/신포중-코딩과외.html">신포중</a><a href="/school/우석중-코딩과외.html">우석중</a><a href="/school/유봉여중-코딩과외.html">유봉여중</a><a href="/school/창촌중-코딩과외.html">창촌중</a><a href="/school/춘성중-코딩과외.html">춘성중</a><a href="/school/춘천중-코딩과외.html">춘천중</a><a href="/school/퇴계중-코딩과외.html">퇴계중</a><a href="/school/후평중-코딩과외.html">후평중</a></div></div><div class="cm-grp"><h3>강릉시</h3><div class="cm-chips"><a href="/school/강릉중-코딩과외.html">강릉중</a><a href="/school/강릉해람중-코딩과외.html">강릉해람중</a><a href="/school/경포중-코딩과외.html">경포중</a><a href="/school/관동중-강릉시-코딩과외.html">관동중</a><a href="/school/동명중-강릉시-코딩과외.html">동명중</a><a href="/school/사천중-강릉시-코딩과외.html">사천중</a><a href="/school/솔올중-코딩과외.html">솔올중</a><a href="/school/옥계중-강릉시-코딩과외.html">옥계중</a><a href="/school/왕산중-코딩과외.html">왕산중</a><a href="/school/율곡중-강릉시-코딩과외.html">율곡중</a><a href="/school/주문진중-코딩과외.html">주문진중</a><a href="/school/하슬라중-코딩과외.html">하슬라중</a></div></div><div class="cm-grp"><h3>홍천군</h3><div class="cm-chips"><a href="/school/내면중-코딩과외.html">내면중</a><a href="/school/내촌중-홍천군-코딩과외.html">내촌중</a><a href="/school/동화중-홍천군-코딩과외.html">동화중</a><a href="/school/두촌중-코딩과외.html">두촌중</a><a href="/school/서석중-홍천군-코딩과외.html">서석중</a><a href="/school/양덕중-홍천군-코딩과외.html">양덕중</a><a href="/school/팔렬중-코딩과외.html">팔렬중</a><a href="/school/한서중-코딩과외.html">한서중</a><a href="/school/홍천여중-코딩과외.html">홍천여중</a><a href="/school/홍천중-홍천군-코딩과외.html">홍천중</a><a href="/school/화촌중-코딩과외.html">화촌중</a></div></div><div class="cm-grp"><h3>삼척시</h3><div class="cm-chips"><a href="/school/가곡중-코딩과외.html">가곡중</a><a href="/school/근덕중-코딩과외.html">근덕중</a><a href="/school/도계중-삼척시-코딩과외.html">도계중</a><a href="/school/미로중-코딩과외.html">미로중</a><a href="/school/삼일중-삼척시-코딩과외.html">삼일중</a><a href="/school/삼척중-코딩과외.html">삼척중</a><a href="/school/원덕중-코딩과외.html">원덕중</a><a href="/school/임원중-코딩과외.html">임원중</a><a href="/school/청아중-코딩과외.html">청아중</a><a href="/school/하장중-코딩과외.html">하장중</a></div></div><div class="cm-grp"><h3>영월군</h3><div class="cm-chips"><a href="/school/녹전중-코딩과외.html">녹전중</a><a href="/school/마차중-코딩과외.html">마차중</a><a href="/school/봉래중-영월군-코딩과외.html">봉래중</a><a href="/school/상동중-영월군-코딩과외.html">상동중</a><a href="/school/석정여중-코딩과외.html">석정여중</a><a href="/school/쌍룡중-코딩과외.html">쌍룡중</a><a href="/school/연당중-코딩과외.html">연당중</a><a href="/school/영월중-코딩과외.html">영월중</a><a href="/school/옥동중-영월군-코딩과외.html">옥동중</a><a href="/school/주천중-영월군-코딩과외.html">주천중</a></div></div><div class="cm-grp"><h3>횡성군</h3><div class="cm-chips"><a href="/school/갑천중-횡성군-코딩과외.html">갑천중</a><a href="/school/강림중-코딩과외.html">강림중</a><a href="/school/공근중-코딩과외.html">공근중</a><a href="/school/대동여중-코딩과외.html">대동여중</a><a href="/school/둔내중-코딩과외.html">둔내중</a><a href="/school/서원중-횡성군-코딩과외.html">서원중</a><a href="/school/안흥중-코딩과외.html">안흥중</a><a href="/school/우천중-코딩과외.html">우천중</a><a href="/school/청일중-코딩과외.html">청일중</a><a href="/school/횡성중-코딩과외.html">횡성중</a></div></div><div class="cm-grp"><h3>정선군</h3><div class="cm-chips"><a href="/school/고한중-코딩과외.html">고한중</a><a href="/school/나전중-코딩과외.html">나전중</a><a href="/school/문곡중-코딩과외.html">문곡중</a><a href="/school/사북중-코딩과외.html">사북중</a><a href="/school/여량중-코딩과외.html">여량중</a><a href="/school/임계중-코딩과외.html">임계중</a><a href="/school/정선중-코딩과외.html">정선중</a><a href="/school/함백중-코딩과외.html">함백중</a><a href="/school/화동중-정선군-코딩과외.html">화동중</a></div></div><div class="cm-grp"><h3>평창군</h3><div class="cm-chips"><a href="/school/계촌중-코딩과외.html">계촌중</a><a href="/school/대관령중-코딩과외.html">대관령중</a><a href="/school/대화중-평창군-코딩과외.html">대화중</a><a href="/school/미탄중-코딩과외.html">미탄중</a><a href="/school/봉평중-코딩과외.html">봉평중</a><a href="/school/용전중-평창군-코딩과외.html">용전중</a><a href="/school/진부중-코딩과외.html">진부중</a><a href="/school/평창중-코딩과외.html">평창중</a></div></div><div class="cm-grp"><h3>동해시</h3><div class="cm-chips"><a href="/school/동해광희중-코딩과외.html">동해광희중</a><a href="/school/동해삼육중-코딩과외.html">동해삼육중</a><a href="/school/동해중-동해시-코딩과외.html">동해중</a><a href="/school/묵호중-코딩과외.html">묵호중</a><a href="/school/북평중-동해시-코딩과외.html">북평중</a><a href="/school/예람중-코딩과외.html">예람중</a><a href="/school/하랑중-동해시-코딩과외.html">하랑중</a></div></div><div class="cm-grp"><h3>양구군</h3><div class="cm-chips"><a href="/school/대암중-코딩과외.html">대암중</a><a href="/school/방산중-양구군-코딩과외.html">방산중</a><a href="/school/석천중-양구군-코딩과외.html">석천중</a><a href="/school/양구중-코딩과외.html">양구중</a><a href="/school/용하중-코딩과외.html">용하중</a><a href="/school/해안중-코딩과외.html">해안중</a></div></div><div class="cm-grp"><h3>인제군</h3><div class="cm-chips"><a href="/school/기린중-코딩과외.html">기린중</a><a href="/school/상남중-코딩과외.html">상남중</a><a href="/school/서화중-코딩과외.html">서화중</a><a href="/school/신남중-인제군-코딩과외.html">신남중</a><a href="/school/원통중-코딩과외.html">원통중</a><a href="/school/인제중-코딩과외.html">인제중</a></div></div><div class="cm-grp"><h3>태백시</h3><div class="cm-chips"><a href="/school/상장중-코딩과외.html">상장중</a><a href="/school/세연중-코딩과외.html">세연중</a><a href="/school/철암중-코딩과외.html">철암중</a><a href="/school/태백중-코딩과외.html">태백중</a><a href="/school/함태중-코딩과외.html">함태중</a><a href="/school/황지중-코딩과외.html">황지중</a></div></div><div class="cm-grp"><h3>철원군</h3><div class="cm-chips"><a href="/school/김화여중-코딩과외.html">김화여중</a><a href="/school/김화중-코딩과외.html">김화중</a><a href="/school/신철원중-코딩과외.html">신철원중</a><a href="/school/철원여중-코딩과외.html">철원여중</a><a href="/school/철원중-코딩과외.html">철원중</a></div></div><div class="cm-grp"><h3>고성군</h3><div class="cm-chips"><a href="/school/거진중-코딩과외.html">거진중</a><a href="/school/고성중-강원고성군-코딩과외.html">고성중</a><a href="/school/대진중-강원고성군-코딩과외.html">대진중</a><a href="/school/동광중-강원고성군-코딩과외.html">동광중</a></div></div><div class="cm-grp"><h3>속초시</h3><div class="cm-chips"><a href="/school/설악중-속초시-코딩과외.html">설악중</a><a href="/school/설온중-코딩과외.html">설온중</a><a href="/school/속초중-코딩과외.html">속초중</a><a href="/school/속초해랑중-코딩과외.html">속초해랑중</a></div></div><div class="cm-grp"><h3>양양군</h3><div class="cm-chips"><a href="/school/강현중-양양군-코딩과외.html">강현중</a><a href="/school/양양중-코딩과외.html">양양중</a><a href="/school/현남중-코딩과외.html">현남중</a><a href="/school/현북중-코딩과외.html">현북중</a></div></div><div class="cm-grp"><h3>화천군</h3><div class="cm-chips"><a href="/school/간동중-코딩과외.html">간동중</a><a href="/school/사내중-코딩과외.html">사내중</a><a href="/school/상서중-화천군-코딩과외.html">상서중</a><a href="/school/화천중-코딩과외.html">화천중</a></div></div></section>
+</div>
+<!--/학교목록-->
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">코딩미</div>
+        <p>자바스크립트로 앱·게임을 만들고 파이썬으로 데이터를 분석하는<br>초중고 1:1 코딩 수업 코딩미입니다.</p>
+      </div>
+      <div class="foot-col">
+        <h4>바로가기</h4>
+        <a href="/#why-necessary">왜 필수인가</a>
+        <a href="/#process">진행 방식</a>
+        <a href="/#track-js">자바스크립트</a>
+        <a href="/#track-py">파이썬</a>
+        <a href="/elementary.html">초등코딩과외</a>
+        <a href="/middle.html">중학코딩과외</a>
+        <a href="/high.html">고등코딩과외</a>
+        <a href="/#news">뉴스</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/areas/">지역별 코딩과외</a>
+      </div>
+      <div class="foot-col">
+        <h4>고객센터</h4>
+        <a href="https://open.kakao.com/o/svHm7W8b" data-chat>채팅 상담</a>
+        <a href="https://open.kakao.com/o/svHm7W8b" target="_blank" rel="noopener">카카오톡 문의</a>
+      </div>
+      <div class="foot-col">
+        <h4>관련 사이트</h4>
+        <a href="https://kukje-gwaoe.co.kr/" target="_blank" rel="noopener">국제학교전문과외 (국제학교 전문)</a>
+      </div>
+    </div>
+    <div class="foot-keywords">
+      <p><b>코딩 트랙</b>자바스크립트(웹·게임·앱) · 파이썬(데이터분석·AI)</p>
+      <p><b>대상</b>초등 저학년 · 초등 고학년 · 중학생 · 고등학생</p>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 코딩미. All rights reserved.</span>
+      <span>전국 서비스(화상) · 상담 평일 10:00–20:00</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ---------- Mobile nav toggle ---------- */
+(function(){
+  const burgerBtn = document.getElementById('burgerBtn');
+  const mobileNav = document.getElementById('mobileNav');
+  burgerBtn.addEventListener('click', () => {
+    const isOpen = mobileNav.classList.toggle('open');
+    burgerBtn.classList.toggle('active', isOpen);
+    burgerBtn.setAttribute('aria-expanded', isOpen);
+  });
+  mobileNav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      mobileNav.classList.remove('open');
+      burgerBtn.classList.remove('active');
+      burgerBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+})();
+
+/* ---------- FAQ accordion ---------- */
+document.querySelectorAll('.faq-q').forEach(q => {
+  if(!q.parentElement.classList.contains('faq-item')) return;
+  q.addEventListener('click', () => {
+    const item = q.parentElement;
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if(!wasOpen) item.classList.add('open');
+  });
+});
+</script>
+
+<script defer src="/assets/visit-alert.js" data-site="코딩미"></script>
+<script defer src="/assets/chat.js"></script>
+</body>
+</html>

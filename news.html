@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#1a1b3a">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/favicon.svg">
+<title>코딩·정보교육 뉴스 | 정보 교과·AI 교육 소식 - 코딩미</title>
+<meta name="description" content="초중고 정보 교과·코딩 교육 정책, AI·디지털 교육, 코딩 대회 소식을 모은 코딩미 뉴스 페이지입니다.">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<meta name="keywords" content="초등코딩과외, 초등 코딩과외, 초등 코딩학원, 초등 코딩교육, 초등 정보교육, 초등 정보 34시간, 스크래치 코딩, 엔트리 코딩, 블록코딩, 블록형 코딩 도구, 초등 저학년 코딩, 초등 고학년 코딩, 초등 코딩 시작 나이, 컴퓨팅 사고력, 알고리즘 기초, 초등 1:1 코딩과외, 화상 코딩수업, 비대면 코딩과외, 전국 코딩과외, 초등 코딩 무료체험, 2022 개정 교육과정, 코딩 흥미 없는 아이">
+<link rel="canonical" href="https://coding.me.kr/news.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="코딩미">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="코딩·정보교육 뉴스 | 정보 교과·AI 교육 소식 - 코딩미">
+<meta property="og:description" content="초중고 정보 교과·코딩 교육 정책, AI·디지털 교육, 코딩 대회 소식을 모은 코딩미 뉴스 페이지입니다.">
+<meta property="og:url" content="https://coding.me.kr/news.html">
+<meta property="og:image" content="https://coding.me.kr/og-image.jpg">
+<meta property="og:image:width" content="1920">
+<meta property="og:image:height" content="1280">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="코딩미 | 초등코딩과외">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="코딩·정보교육 뉴스 | 정보 교과·AI 교육 소식 - 코딩미">
+<meta name="twitter:description" content="초중고 정보 교과·코딩 교육 정책, AI·디지털 교육, 코딩 대회 소식을 모은 코딩미 뉴스 페이지입니다.">
+<meta name="twitter:image" content="https://coding.me.kr/og-image.jpg">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#1a1b3a;
+    --ink-2:#262755;
+    --paper:#f5f6fb;
+    --paper-2:#ffffff;
+    --cyan:#06b6d4;
+    --cyan-dark:#0891b2;
+    --cyan-light:#d6f5fb;
+    --violet:#6c5ce7;
+    --violet-light:#ece9fc;
+    --green:#22c55e;
+    --green-light:#dcfce7;
+    --slate:#5c6178;
+    --slate-2:#9498ab;
+    --line:#e3e5f0;
+    --line-dark:#33355e;
+    --radius:16px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Pretendard', -apple-system, sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4{font-family:'Pretendard', sans-serif; font-weight:800; letter-spacing:-0.02em;}
+  .mono{font-family:'JetBrains Mono',Pretendard,sans-serif;}
+  a{color:inherit; text-decoration:none;}
+  button{font-family:inherit; cursor:pointer;}
+  img{max-width:100%; display:block;}
+  .wrap{max-width:1180px; margin:0 auto; padding:0 32px;}
+  :focus-visible{outline:2px solid var(--cyan); outline-offset:3px;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky; top:0; z-index:100;
+    background:rgba(245,246,251,0.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav{display:flex; align-items:center; justify-content:space-between; height:76px;}
+  .logo{display:flex; align-items:center; gap:10px; font-weight:800; font-size:19px; color:var(--ink);}
+  .logo-mark{
+    width:36px; height:36px; border-radius:10px;
+    background:linear-gradient(135deg, var(--ink), var(--cyan-dark));
+    display:flex; align-items:center; justify-content:center;
+    color:var(--cyan-light); font-size:14px; font-weight:700;
+    font-family:'JetBrains Mono',Pretendard,sans-serif;
+  }
+  .nav-links{display:flex; gap:20px; font-size:13.5px; font-weight:600; color:var(--slate);}
+  .nav-links a{position:relative; padding:6px 0; white-space:nowrap;}
+  .nav-links a:hover{color:var(--ink);}
+  .nav-links a::after{
+    content:''; position:absolute; left:0; bottom:0; width:0; height:2px; border-radius:2px;
+    background:var(--cyan); transition:width .25s ease;
+  }
+  .nav-links a:hover::after{width:100%;}
+  .nav-cta{
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:2px;
+    background:var(--ink); color:#fff; font-size:13.5px; font-weight:700; line-height:1.2;
+    padding:10px 20px; border:none; border-radius:10px; letter-spacing:0.01em;
+  }
+  .nav-cta-num{font-family:'JetBrains Mono',Pretendard,sans-serif; font-size:11px; font-weight:500; color:var(--cyan-light); letter-spacing:0;}
+  .nav-cta:hover{background:var(--ink-2);}
+  .nav-right{display:flex; align-items:center; gap:14px;}
+  .burger{
+    display:none; width:38px; height:38px; padding:0; border:none; background:transparent;
+    flex-direction:column; align-items:center; justify-content:center; gap:5px; flex-shrink:0;
+  }
+  .burger span{display:block; width:22px; height:2px; border-radius:2px; background:var(--ink); transition:transform .2s ease, opacity .2s ease;}
+  .burger.active span:nth-child(1){transform:translateY(7px) rotate(45deg);}
+  .burger.active span:nth-child(2){opacity:0;}
+  .burger.active span:nth-child(3){transform:translateY(-7px) rotate(-45deg);}
+  .mobile-nav{
+    display:none; flex-direction:column; background:var(--paper-2);
+    border-top:1px solid var(--line); border-bottom:1px solid var(--line);
+  }
+  .mobile-nav.open{display:flex;}
+  .mobile-nav a{padding:17px 32px; font-size:15px; font-weight:700; color:var(--ink); border-bottom:1px solid var(--line);}
+  .mobile-nav a:last-child{border-bottom:none;}
+
+  /* ---------- Mobile sticky CTA bar ---------- */
+  .mobile-cta-bar{
+    display:none; position:fixed; left:0; right:0; bottom:0; z-index:200;
+    background:var(--paper-2); border-top:1px solid var(--line);
+    box-shadow:0 -6px 18px rgba(26,27,58,0.12);
+    padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+    gap:10px;
+  }
+  .mobile-cta-bar a, .mobile-cta-bar button{
+    flex:1; display:flex; align-items:center; justify-content:center; gap:6px;
+    height:48px; font-size:14.5px; font-weight:700; border:none; border-radius:10px;
+  }
+  .mobile-cta-call{background:var(--ink); color:#fff;}
+  .mobile-cta-kakao{background:#FEE500; color:#191919;}
+  .mobile-cta-apply{background:var(--cyan); color:#fff;}
+
+  /* ---------- Hero ---------- */
+  .hero{background:var(--ink); color:#fff; position:relative; overflow:hidden;}
+  .hero::after{
+    content:''; position:absolute; inset:-12px;
+    background:url('/assets/hero-bg.jpg') center/cover no-repeat;
+    filter:blur(5px) brightness(0.55) saturate(1.1);
+    z-index:0;
+  }
+  .hero::before{
+    content:''; position:absolute; inset:0; z-index:1;
+    background:
+      radial-gradient(ellipse 600px 400px at 85% 10%, rgba(6,182,212,0.22), transparent 60%),
+      radial-gradient(ellipse 500px 350px at 10% 90%, rgba(108,92,231,0.18), transparent 60%);
+    pointer-events:none;
+  }
+  .hero-grid{display:grid; grid-template-columns:1.15fr 0.85fr; gap:60px; padding:92px 0 80px; align-items:center; position:relative; z-index:2;}
+  .hero-eyebrow{display:inline-flex; align-items:center; gap:8px; font-size:13px; font-weight:700; color:var(--cyan-light); letter-spacing:0.06em; margin-bottom:20px; font-family:'JetBrains Mono',Pretendard,sans-serif;}
+  .hero-eyebrow .dot{width:6px; height:6px; border-radius:50%; background:var(--cyan);}
+  .hero h1{font-size:44px; line-height:1.32; color:#fff; margin-bottom:20px;}
+  .hero h1 em{font-style:normal; color:var(--cyan-light);}
+  .hero p{font-size:16px; color:#c4c6e0; max-width:500px; margin-bottom:30px;}
+  .hero-actions{display:flex; gap:14px; flex-wrap:wrap;}
+  .btn-primary{background:var(--cyan); color:#fff; font-weight:700; font-size:14.5px; padding:15px 28px; border:none; border-radius:10px; letter-spacing:0.01em;}
+  .btn-primary:hover{background:var(--cyan-dark);}
+  .btn-ghost{background:transparent; color:#fff; font-weight:600; font-size:14.5px; padding:15px 26px; border:1px solid rgba(255,255,255,0.25); border-radius:10px;}
+  .btn-ghost:hover{border-color:#fff;}
+
+  .hero-card{background:var(--ink-2); border:1px solid var(--line-dark); border-radius:20px; padding:32px 28px; position:relative;}
+  .hero-card-label{font-size:12px; color:#9a9dc2; letter-spacing:0.08em; margin-bottom:6px; font-family:'JetBrains Mono',Pretendard,sans-serif;}
+  .hero-card-title{font-size:16px; color:#f0f1fa; font-weight:700; margin-bottom:22px;}
+  .hero-stat{display:flex; align-items:center; gap:14px; padding:13px 0; border-top:1px solid var(--line-dark);}
+  .hero-stat:first-of-type{border-top:none;}
+  .hero-stat-icon{flex-shrink:0; width:38px; height:38px; border-radius:10px; display:flex; align-items:center; justify-content:center; font-size:16px; background:rgba(255,255,255,0.06);}
+  .hero-stat b{display:block; font-size:14px; color:#f0f1fa; font-weight:700;}
+  .hero-stat span{font-size:12.5px; color:#9a9dc2;}
+
+  /* ---------- Section shared ---------- */
+  section{padding:92px 0;}
+  .section-head{max-width:640px; margin-bottom:52px;}
+  .section-head.center{max-width:660px; margin-left:auto; margin-right:auto; text-align:center;}
+  .eyebrow-line{display:flex; align-items:center; gap:10px; margin-bottom:16px;}
+  .section-head.center .eyebrow-line{justify-content:center;}
+  .eyebrow-line .bar{width:24px; height:3px; border-radius:2px; background:var(--cyan);}
+  .eyebrow-line span{font-size:13px; font-weight:700; color:var(--cyan-dark); letter-spacing:0.08em; font-family:'JetBrains Mono',Pretendard,sans-serif;}
+  .section-head h2{font-size:32px; line-height:1.4; color:var(--ink);}
+  .section-head p{font-size:15px; color:var(--slate); margin-top:14px;}
+
+  /* ---------- Why necessary ---------- */
+  #why-necessary{background:var(--paper-2); border-top:1px solid var(--line); border-bottom:1px solid var(--line);}
+  .thinking-badges{display:flex; justify-content:center; gap:24px; margin:0 0 44px; flex-wrap:wrap;}
+  .thinking-badge{display:flex; flex-direction:column; align-items:center; gap:10px; width:140px;}
+  .thinking-badge-icon{width:64px; height:64px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:26px; background:var(--cyan-light); color:var(--cyan-dark);}
+  .thinking-badge span{font-size:13.5px; font-weight:700; color:var(--ink); text-align:center;}
+  .fact-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; max-width:960px; margin:0 auto;}
+  .compare-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:16px; max-width:960px; margin:40px auto 0;}
+  .compare-card{background:var(--paper-2); border:1px solid var(--line); border-radius:var(--radius); padding:24px 22px;}
+  .compare-card h4{font-family:'JetBrains Mono',Pretendard,sans-serif; font-size:13px; font-weight:700; color:var(--cyan-dark); margin-bottom:16px; letter-spacing:0.04em;}
+  .compare-row{padding:12px 0; border-top:1px solid var(--line);}
+  .compare-row:first-of-type{border-top:none; padding-top:0;}
+  .compare-row b{display:block; font-size:11.5px; color:var(--slate-2); margin-bottom:4px; font-weight:600;}
+  .compare-row span{font-size:13px; color:var(--ink); line-height:1.6;}
+  .compare-source{text-align:right; font-size:11.5px; color:var(--slate-2); margin-top:16px; max-width:960px; margin-left:auto; margin-right:auto;}
+  .fact-card{background:var(--paper); border:1px solid var(--line); border-radius:var(--radius); padding:26px 24px;}
+  .fact-year{font-family:'JetBrains Mono',Pretendard,sans-serif; font-size:13px; font-weight:700; color:var(--cyan-dark); margin-bottom:10px;}
+  .fact-card h3{font-size:16px; margin-bottom:8px; color:var(--ink);}
+  .fact-card p{font-size:13.5px; color:var(--slate); line-height:1.7;}
+
+  /* ---------- Process ---------- */
+  .process{background:var(--ink); color:#fff;}
+  .process .section-head h2{color:#fff;}
+  .process .section-head p{color:#c4c6e0;}
+  .process-grid{display:grid; grid-template-columns:repeat(3, 1fr); gap:20px;}
+  .p-step{position:relative; background:rgba(255,255,255,0.05); border:1px solid var(--line-dark); border-radius:var(--radius); padding:28px 24px;}
+  .p-num{
+    width:44px; height:44px; border-radius:10px; background:var(--cyan);
+    display:flex; align-items:center; justify-content:center; font-family:'JetBrains Mono',Pretendard,sans-serif;
+    font-size:15px; color:#fff; font-weight:700; margin-bottom:20px;
+  }
+  .p-step h3{font-size:16.5px; margin-bottom:10px; color:#fff;}
+  .p-step p{font-size:13.5px; color:#c4c6e0;}
+
+  /* ---------- Tracks ---------- */
+  .track-section{padding:80px 0; border-bottom:1px solid var(--line);}
+  .track-head{display:flex; align-items:flex-start; justify-content:space-between; gap:32px; margin-bottom:44px; flex-wrap:wrap;}
+  .track-tag{display:inline-block; font-family:'JetBrains Mono',Pretendard,sans-serif; font-size:12px; font-weight:700; letter-spacing:0.06em; padding:6px 12px; border-radius:999px; margin-bottom:14px;}
+  .track-js .track-tag{background:var(--violet-light); color:var(--violet);}
+  .track-py .track-tag{background:var(--green-light); color:#16803f;}
+  .track-head h2{font-size:28px; color:var(--ink); margin-bottom:10px;}
+  .track-head p{font-size:14.5px; color:var(--slate); max-width:480px;}
+  .track-meta{display:flex; flex-direction:column; gap:10px; flex-shrink:0; min-width:220px;}
+  .track-meta-item{display:flex; gap:10px; font-size:13px; color:var(--ink);}
+  .track-meta-item b{color:var(--slate-2); font-weight:600; min-width:76px;}
+  .level-grid{display:grid; grid-template-columns:repeat(5, 1fr); gap:14px;}
+  .track-py .level-grid{grid-template-columns:repeat(4, 1fr);}
+  .level-card{background:var(--paper-2); border:1px solid var(--line); border-radius:14px; padding:20px 16px; text-align:center;}
+  .track-js .level-card{border-top:3px solid var(--violet);}
+  .track-py .level-card{border-top:3px solid var(--green);}
+  .level-badge{font-family:'JetBrains Mono',Pretendard,sans-serif; font-size:12px; font-weight:700; margin-bottom:10px;}
+  .track-js .level-badge{color:var(--violet);}
+  .track-py .level-badge{color:#16803f;}
+  .level-card h4{font-size:13.5px; margin-bottom:6px; color:var(--ink); font-weight:700;}
+  .level-card p{font-size:11.5px; color:var(--slate); line-height:1.5;}
+
+  /* ---------- CTA / form ---------- */
+  .cta-section{background:var(--paper-2); border-top:1px solid var(--line);}
+  .cta-grid{display:grid; grid-template-columns:1fr 1fr; gap:64px; align-items:start;}
+  .cta-left h2{font-size:32px; margin-bottom:18px; color:var(--ink);}
+  .cta-left p{font-size:15px; color:var(--slate); margin-bottom:28px; max-width:420px;}
+  .cta-info-item{display:flex; gap:14px; margin-bottom:20px; align-items:flex-start;}
+  .cta-info-icon{width:38px; height:38px; border-radius:10px; background:var(--cyan-light); flex-shrink:0; display:flex; align-items:center; justify-content:center; color:var(--cyan-dark); font-size:15px;}
+  .cta-info-item b{display:block; font-size:14px; color:var(--ink); margin-bottom:2px;}
+  .cta-info-item span{font-size:13px; color:var(--slate);}
+
+  .form-card{background:var(--ink); padding:40px; color:#fff; border-radius:20px;}
+  .form-row{display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-bottom:14px;}
+  .field{margin-bottom:14px;}
+  .field label{display:block; font-size:12.5px; color:#9a9dc2; margin-bottom:7px; font-weight:600;}
+  .field input, .field select{
+    width:100%; padding:12px 14px; background:var(--ink-2); border:1px solid var(--line-dark);
+    color:#fff; font-size:16px; font-family:inherit; border-radius:10px;
+  }
+  .field input::placeholder{color:#6d70a0;}
+  .field input:focus, .field select:focus{border-color:var(--cyan); outline:none;}
+  .form-submit{width:100%; padding:15px; background:var(--cyan); color:#fff; border:none; border-radius:10px; font-weight:700; font-size:14.5px; margin-top:8px;}
+  .form-submit:hover{background:var(--cyan-dark);}
+  .form-note{font-size:11.5px; color:#9a9dc2; margin-top:12px; text-align:center;}
+
+  /* ---------- News ---------- */
+  .news-grid{display:flex; flex-direction:column; gap:18px; max-width:760px; margin:0 auto;}
+  .news-card{background:var(--paper-2); border:1px solid var(--line); border-radius:12px; padding:28px 26px;}
+  .news-date{font-size:12px; font-weight:700; color:var(--cyan-dark); letter-spacing:0.04em; margin-bottom:10px;}
+  .news-card h3{font-size:16px; line-height:1.5; margin-bottom:10px; color:var(--ink);}
+  .news-card p{font-size:13.5px; color:var(--slate); line-height:1.75; margin-bottom:12px;}
+  .news-card a{font-size:12.5px; font-weight:700; color:var(--cyan-dark); text-decoration:underline;}
+
+  /* ---------- FAQ ---------- */
+  .faq-item{border-bottom:1px solid var(--line);}
+  .faq-q{display:flex; justify-content:space-between; align-items:center; padding:22px 4px; cursor:pointer; font-size:15.5px; font-weight:700; color:var(--ink);}
+  .faq-q .plus{font-family:'JetBrains Mono',Pretendard,sans-serif; color:var(--cyan); font-size:18px; transition:transform .2s ease;}
+  .faq-item.open .plus{transform:rotate(45deg);}
+  .faq-a{max-height:0; overflow:hidden; transition:max-height .3s ease;}
+  .faq-item.open .faq-a{max-height:260px;}
+  .faq-a p{padding:0 4px 22px; font-size:14px; color:var(--slate); max-width:640px;}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--ink); color:#9a9dc2; padding:56px 0 28px;}
+  .foot-grid{display:grid; grid-template-columns:1.2fr 1fr 1fr 1fr; gap:40px; margin-bottom:40px;}
+  .foot-logo{font-size:19px; font-weight:800; color:#fff; margin-bottom:14px;}
+  .foot-grid p{font-size:13px; line-height:1.8;}
+  .foot-col h4{font-size:13px; color:#fff; margin-bottom:16px; font-weight:700;}
+  .foot-col a{display:block; font-size:13px; margin-bottom:10px; color:#9a9dc2;}
+  .foot-col a:hover{color:var(--cyan-light);}
+  .foot-keywords{border-top:1px solid var(--line-dark); padding:22px 0; font-size:12px; line-height:2;}
+  .foot-keywords b{color:#e3e5f5; font-weight:600; margin-right:8px;}
+  .foot-bottom{border-top:1px solid var(--line-dark); padding-top:22px; font-size:12px; display:flex; justify-content:space-between;}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:900px){
+    body{padding-bottom:70px;}
+    .nav-links{display:none;}
+    .burger{display:flex;}
+    .mobile-cta-bar{display:flex;}
+    section{padding:60px 0;}
+    .track-section{padding:56px 0;}
+    .section-head{margin-bottom:32px;}
+    .hero-grid{grid-template-columns:1fr; padding:40px 0 48px; gap:32px;}
+    .hero h1{font-size:32px;}
+    .fact-grid{grid-template-columns:1fr;}
+    .compare-grid{grid-template-columns:1fr;}
+    .process-grid{grid-template-columns:1fr;}
+    .track-head{flex-direction:column;}
+    .level-grid{grid-template-columns:repeat(3, 1fr);}
+    .track-py .level-grid{grid-template-columns:repeat(2, 1fr);}
+    .cta-grid{grid-template-columns:1fr; gap:36px;}
+    .form-card{padding:28px 22px;}
+    .form-row{grid-template-columns:1fr;}
+    .foot-grid{grid-template-columns:1fr 1fr; row-gap:28px;}
+  }
+  @media (max-width:640px){
+    .wrap{padding:0 20px;}
+    .nav{height:64px;}
+    section{padding:44px 0;}
+    .hero h1{font-size:27px;}
+    .section-head h2{font-size:25px;}
+    .hero-actions{flex-direction:column;}
+    .hero-actions button, .hero-actions a{width:100%;}
+    .level-grid{grid-template-columns:1fr 1fr;}
+    .foot-grid{grid-template-columns:1fr;}
+    .foot-bottom{flex-direction:column; gap:6px; align-items:flex-start;}
+  }
+  @media (max-width:420px){
+    .level-grid{grid-template-columns:1fr;}
+  }
+
+  /* ---------- Subpage: breadcrumb & page hero ---------- */
+  .breadcrumb{max-width:1180px; margin:0 auto; padding:16px 32px; font-size:12.5px; color:var(--slate-2);}
+  .breadcrumb a{color:var(--slate-2);}
+  .breadcrumb a:hover{color:var(--cyan-dark);}
+  .breadcrumb .sep{margin:0 6px;}
+  .page-hero{background:var(--ink); color:#fff; position:relative; overflow:hidden; padding:52px 0 64px;}
+  .page-hero::after{content:''; position:absolute; inset:-12px; background:url('/assets/hero-bg.jpg') center/cover no-repeat; filter:blur(5px) brightness(0.5) saturate(1.1); z-index:0;}
+  .page-hero::before{content:''; position:absolute; inset:0; z-index:1; background:radial-gradient(ellipse 600px 400px at 85% 10%, rgba(6,182,212,0.22), transparent 60%); pointer-events:none;}
+  .page-hero .wrap{position:relative; z-index:2;}
+  .page-hero h1{font-size:34px; line-height:1.38; color:#fff; margin-bottom:16px; max-width:720px;}
+  .page-hero h1 em{font-style:normal; color:var(--cyan-light);}
+  .page-hero p{font-size:15px; color:#c4c6e0; max-width:600px; margin-bottom:26px;}
+  .sibling-links{display:flex; gap:12px; flex-wrap:wrap; margin-top:22px; justify-content:center;}
+  .sibling-links a{font-size:13px; font-weight:700; color:var(--cyan-dark); background:var(--cyan-light); padding:9px 16px; border-radius:999px;}
+  .sibling-links a:hover{background:var(--cyan); color:#fff;}
+  .btn-ghost-light{background:transparent; color:var(--ink); font-weight:600; font-size:14.5px; padding:15px 26px; border:1px solid var(--line); border-radius:10px;}
+  .btn-ghost-light:hover{border-color:var(--ink);}
+  @media (max-width:640px){ .breadcrumb{padding:16px 20px;} .page-hero h1{font-size:25px;} }
+</style>
+<link rel="stylesheet" href="/assets/fix.css?v=20261217f">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"홈","item":"https://coding.me.kr/"},{"@type":"ListItem","position":2,"name":"코딩·정보교육 뉴스","item":"https://coding.me.kr/news.html"}]}</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="/"><span class="logo-mark">&lt;/&gt;</span>코딩미</a>
+    <nav class="nav-links">
+      <a href="/elementary.html">초등코딩</a>
+      <a href="/middle.html">중학코딩</a>
+      <a href="/high.html">고등코딩</a>
+      <a href="/teachers.html">선생님</a>
+      <a href="/schools.html">학교별 과외</a>
+      <a href="/faq.html">FAQ</a>
+    </nav>
+    <div class="nav-right">
+      <a class="nav-cta qn-q" href="https://open.kakao.com/o/svHm7W8b" data-chat>빠른 상담</a>
+      <button class="burger" id="burgerBtn" aria-label="메뉴 열기" aria-expanded="false" aria-controls="mobileNav">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="/elementary.html">초등코딩</a>
+    <a href="/middle.html">중학코딩</a>
+    <a href="/high.html">고등코딩</a>
+    <a href="/teachers.html">선생님</a>
+    <a href="/schools.html">학교별 과외</a>
+    <a href="/faq.html">FAQ</a>
+    <a href="/areas/">지역별 과외</a>
+    <a href="/#why-necessary">왜 필수인가</a>
+    <a href="/#process">진행 방식</a>
+    <a href="/#track-js">자바스크립트</a>
+    <a href="/#track-py">파이썬</a>
+    <a href="/news.html">뉴스</a>
+    <a href="/#apply">무료 시범수업</a>
+    <a href="https://kukje-gwaoe.co.kr/" target="_blank" rel="noopener">국제학교전문과외</a>
+  </nav>
+</header>
+
+<div class="mobile-cta-bar">
+  <a class="mobile-cta-call" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅</a>
+  <a class="mobile-cta-kakao" href="https://open.kakao.com/o/svHm7W8b" target="_blank" rel="noopener">💬 카톡</a>
+  <a class="mobile-cta-apply" href="/#apply">무료체험</a>
+</div>
+
+<div class="breadcrumb"><a href="/">홈</a><span class="sep">/</span><span>초등코딩과외</span></div>
+
+<section class="page-hero">
+  <div class="wrap">
+    <div class="hero-eyebrow"><span class="dot"></span>코딩·정보교육 뉴스</div>
+    <h1>코딩·정보교육 뉴스</h1>
+    <p>정보 교과 시수, AI·디지털 교육 정책, 코딩 대회처럼 초중고 코딩 교육과 관련된 소식을 모았습니다. 기사 원문은 각 언론사 링크로 이어집니다.</p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="/#apply">무료 시범수업 신청</a>
+      <a class="btn-ghost" href="/#track-js">자바스크립트 커리큘럼 보기</a>
+    </div>
+  </div>
+</section>
+<section id="news" data-page>
+  <div class="wrap">
+    <!--sh-->
+    <div class="news-grid">
+      <div class="news-card">
+        <div class="news-date">2026.12.12</div>
+        <h3>과기정통부·교육부, AI 인재양성 TF 2차 회의 — '초중등 생성형 AI 활용 가이드' 연내 학교 배포</h3>
+        <p>과학기술정보통신부와 교육부가 12월 4일 인공지능 인재양성 협력 전담팀(TF) 제2차 회의를 열고, 올해 상반기부터 개발해온 '초·중등 생성형 인공지능 활용 가이드'의 추진 현황과 배포 계획을 공유했습니다. 이 가이드는 학생용·교사용으로 나뉘며, 학생용은 안전하고 주도적인 AI 활용 사례를, 교사용은 수업에 AI를 활용할 때 고려할 기준을 담아 연내 최종안을 확정해 학교 현장에 배포할 예정입니다. 양 부처는 이와 함께 대학 AI 인재양성 사업 간 연계 방안도 논의했습니다. 학교 현장에 AI 활용 가이드가 본격적으로 보급되는 만큼, 가정에서도 아이가 코딩·AI 도구를 올바르게 다루는 기초 역량을 미리 갖춰두는 것이 도움이 될 수 있습니다.</p>
+        <a href="https://www.fnnews.com/news/202612041139463821" target="_blank" rel="noopener">파이낸셜뉴스에서 자세히 보기 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026.12.10</div>
+        <h3>국립경국대, 농어촌 학생 2,000여 명에 AI·디지털 교육 — 로봇 프로그래밍으로 마을 문제 해결</h3>
+        <p>국립경국대학교 디지털새싹 사업단이 과학창의재단의 2026년 디지털새싹 사업 아래 경상·강원·충청권 농어촌 지역 104개 학급, 학생 약 2,000명을 대상으로 AI·디지털 교육을 운영하고 있다고 밝혔습니다. 올해는 학생들이 자기 마을의 불편한 점이나 농사·재난 관련 문제를 직접 찾아 AI 기반 해결책을 설계하는 프로젝트 학습에 초점을 맞췄으며, 대표 프로그램에서는 로봇이 재난 상황을 인식하고 이동 경로를 계획하도록 직접 로봇 프로그래밍을 실습합니다. 초·중등 수준별로 맞춤 강사와 교재를 지원하고 현장 방문·만족도 조사로 피드백도 모은다고 합니다. 도시와 농촌의 디지털 교육 격차를 줄이려는 이런 체험형 로봇 코딩 프로그램이 늘고 있는 만큼, 가정에서도 1:1 코딩 학습으로 흥미를 꾸준히 이어가 보는 것을 권해드립니다.</p>
+        <a href="https://kbmaeil.com/article/20261110500521" target="_blank" rel="noopener">경북매일에서 자세히 보기 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026.11.16</div>
+        <h3>"AI교육 시급한데 고교는 넘치고 중학교는 모자란 정보교사" — 국정감사서 지역별 배치 격차 지적</h3>
+        <p>더불어민주당 한병도 의원이 교육부로부터 받은 자료에 따르면, 2026년 3월 기준 전국 국·공립 중학교 2,657곳 중 정보교사가 배치된 곳은 1,706곳(64.2%)에 그쳐 나머지는 순회교사 등에 의존하고 있는 것으로 나타났습니다. 전북은 중학교 206곳 중 정보 수업은 187곳에서 운영되지만 전담 교사는 88명(배치율 35.4%)에 불과했고, 반면 일반계 고등학교는 배치율이 118.3%로 오히려 과잉인 것으로 조사됐습니다. 2027년부터 중학교 정보 수업 시수가 34시간에서 68시간으로 두 배가 되고 초등학교에도 정보 수업이 새로 생기지만, 교사 확보 계획은 아직 구체적이지 않다는 지적도 나왔습니다. 학교 현장의 정보교사 공백이 이어지는 상황에서는, 가정에서 1:1로 코딩 기초를 꾸준히 챙겨두는 것이 더욱 중요해질 수 있습니다.</p>
+        <a href="https://www.seoul.co.kr/news/society/2026/10/20/20261020500145" target="_blank" rel="noopener">서울신문에서 자세히 보기 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026.10.22</div>
+        <h3>코스콤, 경기 안양시 비산종합사회복지관에 'IT희망교실' 1호 열어 — 초등 고학년 24명 대상 AI·코딩 체험교육</h3>
+        <p>코스콤이 경기 안양시 비산종합사회복지관에 아동·청소년을 위한 디지털 교육공간 '코스콤 IT희망교실' 1호를 열었다고 밝혔습니다. 안양시·초록우산과 함께 복지관 프로그램실을 디지털 교육 공간으로 리모델링하는 데 총 8,300만 원을 투입했으며, AI 교육용 교구와 스마트 칠판 등 기자재도 새로 마련했습니다. 10월부터 11월까지는 초등학교 고학년 24명을 대상으로 '코스콤패스 프론티어' 프로그램을 운영해 로봇·자율주행을 활용한 피지컬 AI 체험과 생성형 AI를 이용한 콘텐츠 제작 등 체험형 디지털 교육을 제공할 예정입니다. 이처럼 기업과 지역사회가 손잡고 아동·청소년을 위한 AI·코딩 체험 공간을 늘려가고 있는 만큼, 가정에서도 이런 체험형 프로그램과 1:1 코딩 학습을 함께 활용해보는 것이 도움이 될 수 있습니다.</p>
+        <a href="https://www.dailian.co.kr/news/view/1697481" target="_blank" rel="noopener">데일리안에서 자세히 보기 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026.10.07</div>
+        <h3>강남구, 관내 초·중학교 전체 대상 '찾아가는 디지털 미래인재 맞춤형 교육' 확대 — 중학생은 코딩·생성형 AI 등 8개 심화 트랙 16차시</h3>
+        <p>서울 강남구가 9월부터 관내 초등학교·중학교·특수학교 61곳 전체를 대상으로 '찾아가는 디지털 미래인재 맞춤형 교육'을 운영한다고 밝혔습니다. 초등학생은 드론, 로봇스포츠, 모빌리티, 휴머노이드 로봇, 스마트팜, 3D 디자인 중 하나를 골라 8차시 수업을 듣고, 중학생은 드론 제작·생성형 AI·자율주행·코딩 시스템 등 8개 심화 트랙을 16차시에 걸쳐 배웁니다. 수업마다 전문강사와 보조강사가 함께 투입되며 운영 규모도 2026년 상반기 250개 반(5,906명)에서 하반기 377개 반(9,420명)으로 크게 늘었습니다. 이처럼 지자체 차원의 학교 방문형 코딩·AI 교육이 빠르게 확대되고 있는 만큼, 학교 수업만으로 부족하다고 느껴진다면 가정에서 1:1로 보완 학습을 챙겨보는 것도 방법입니다.</p>
+        <a href="https://www.gangnam.go.kr/board/B_000031/1075364/view.do" target="_blank" rel="noopener">강남구청에서 자세히 보기 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026.10.06</div>
+        <h3>GICON, 광주 초·중학생 대상 'SW미래채움 바이브코딩 해커톤 챌린지' 개최 — 10월 17~18일, 생성형 AI로 지역문제 해결</h3>
+        <p>광주정보문화산업진흥원(GICON)이 10월 17일부터 18일까지 광주SW미래채움센터에서 초·중학생을 대상으로 '2026 광주 SW미래채움 바이브코딩 해커톤 챌린지'를 개최한다고 밝혔습니다. 참가 대상은 초등학교 4~6학년, 중학교 1~3학년 학생 총 40명(개인 또는 5인 팀 신청)이며, 17일 사전 교육에서 생성형 AI와 바이브코딩 등 관련 기술을 배우고 팀별 아이디어를 구체화한 뒤, 18일 본 대회에서 공공데이터와 최신 AI 기술을 연계해 지역문제 해결 결과물을 완성합니다. 참가 신청은 10월 14일 오후 1시까지이며, 자세한 사항은 SW미래채움 홈페이지(sweduhub.or.kr)에서 확인할 수 있습니다. 이처럼 생성형 AI 도구를 활용한 실전형 코딩 해커톤이 전국 곳곳에서 늘고 있는 만큼, 자녀가 코딩을 배우고 있다면 지역 기관이 여는 체험형 대회나 챌린지 일정을 미리 챙겨보는 것도 좋은 방법입니다.</p>
+        <a href="https://www.aipostkorea.com/news/articleView.html?idxno=12843" target="_blank" rel="noopener">AI포스트에서 자세히 보기 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026.09.30</div>
+        <h3>서산 오산초 'AI 미래 꿈마당' 열려 — AI 로봇·생성형 AI 게임 제작 등 20개 체험 부스 운영</h3>
+        <p>충남 서산 오산초등학교(교장 김진동)가 9월 30일 학교 체육관과 운동장에서 '2026 AI 미래 꿈마당'을 열어 오산초·운산초·석림초·동암초 학생과 학부모, 교직원 등 약 400명이 참여했습니다. 행사장에는 AI 반려로봇 체험, 자율주행 로봇 조립, 생성형 AI를 활용한 게임·웹툰 제작, 드론 축구, 가짜뉴스 찾기(미디어 리터러시) 등 20개 AI·SW 체험 부스가 마련됐습니다. 한 참가 학생은 "AI 로봇을 직접 움직여 보고 생성형 AI로 나만의 게임도 만들어 볼 수 있어 신기하고 재미있었다"며 "앞으로 인공지능과 컴퓨터 코딩을 더 공부해 보고 싶다"고 말했습니다. 김진동 교장은 "학생들이 스스로 디지털 기술을 탐색하고 미래사회에 필요한 역량을 키울 수 있었던 뜻깊은 자리였다"며 교과 연계 AI·SW 교육을 계속 확대하겠다고 밝혔습니다. 이런 학교 행사를 계기로 코딩에 흥미를 느꼈다면, 이어서 체계적인 1:1 코딩 학습으로 연결해보는 것도 좋은 방법입니다.</p>
+        <a href="https://www.joongdo.co.kr/web/view.php?key=20260930010009375" target="_blank" rel="noopener">중도일보에서 자세히 보기 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026.09.28</div>
+        <h3>광주 AI교육원, 초·중학생 AI·SW 체험교육 메카 '우뚝'</h3>
+        <p>지난 3월 개원한 광주 AI교육원이 초·중학생 AI·SW 체험교육의 거점으로 자리잡고 있습니다. 4~12월 프로그램에 초등 5~6학년 500학급, 중학교 1~3학년 250학급 등 총 750학급, 학생 1만6천여 명이 참여할 예정으로 이전 시설 대비 참여자가 4배 이상 늘었습니다. 초등 과정은 로봇·코딩 기초·자율주행 등 6개 프로그램, 중학 과정은 자율주행·생성형 AI 활용·AI 윤리 교육 등 5개 프로그램으로 강의식이 아닌 실습형 체험 위주로 구성되며, 2학기 추가 신청은 10분 만에 마감될 정도로 수요가 높았습니다. 코딩·AI 체험 프로그램에 대한 수요가 빠르게 늘고 있는 만큼, 방과후·주말 체험형 코딩 수업도 미리 신청 일정을 확인해두는 것이 좋습니다.</p>
+        <a href="https://www.newswhoplus.com/news/articleView.html?idxno=70565" target="_blank" rel="noopener">뉴스후플러스에서 자세히 보기 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026.09.27</div>
+        <h3>중학교 3곳 중 1곳은 정보교사 없어 — 2027년 정보 시수 2배 확대 앞두고 교원 공백 우려</h3>
+        <p>더불어민주당 한병도 의원이 교육부 자료를 분석한 결과, 전국 국·공립 중학교 2,657곳 중 951곳(35.8%)이 정보교사 없이 운영되고 있는 것으로 나타났습니다. 강원(31.0%)·전남(33.2%)·전북(33.8%) 등 지역별 배치율 격차도 뚜렷합니다. 2027년부터 중학교 정보 시수가 34시간에서 68시간으로 두 배 늘고 초등학교에도 정보 34시간이 새로 생길 예정이어서, 학교 정보 수업만으로는 충분한 학습이 어려울 수 있는 만큼 가정에서도 코딩 학습을 미리 준비해두는 것이 도움이 됩니다.</p>
+        <a href="https://www.nuriilbo.com/news/article.html?no=916501" target="_blank" rel="noopener">누리일보에서 자세히 보기 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026.09.17</div>
+        <h3>'2026 에듀테크 코리아 페어' 9월 17~19일 코엑스 개최 — 코딩·로봇 STEAM 교육 총출동</h3>
+        <p>교육부·산업통상부 등이 주최하는 '2026 에듀테크 코리아 페어'가 9월 17일(목)부터 19일(토)까지 서울 코엑스 A홀에서 열립니다. 소프트웨어·코딩·로봇 등 STEAM 교육 분야가 주요 전시 품목으로, 학생들의 창의성과 문제 해결 능력을 키우는 체험형 학습 콘텐츠와 교구를 직접 확인할 수 있습니다. 입장은 무료이며 사전등록 마감은 9월 14일(월)까지입니다.</p>
+        <a href="https://www.kmjournal.net/news/articleView.html?idxno=13362" target="_blank" rel="noopener">KMJ에서 자세히 보기 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026.09.16</div>
+        <h3>한국과학창의재단 'AI 동행' 해커톤 성료 — 전국 중고생 168명, 생성형 AI로 이동약자 문제 해결 도전</h3>
+        <p>한국과학창의재단이 주최하고 ㈜유비온이 주관한 '2026 AI 동행 생성형 AI 해커톤'이 대전컨벤션센터에서 열려 전국 중·고등학생 36개 팀, 총 168명이 참가했습니다. 참가 학생들은 "우리 사회 이동약자의 다차원 이동장벽 해소"를 주제로 시뮬레이터, Vision AI, 피지컬 교구 등 첨단 기술을 융합한 아이디어톤 방식으로 기획안을 완성했습니다. 주관사 유비온의 구재명 부장은 "학생들이 생성형 AI를 활용해 현실 문제를 직접 정의하고 해결책을 설계한 점이 큰 의미가 있다"고 평가했습니다. 완성된 기획안은 강사와 청년 멘토의 지원 아래 시제품 수준으로 구현되며, 향후 데모데이에서 공개될 예정입니다. 자녀가 코딩을 배우고 있다면, 단순 문법 암기보다 생성형 AI 도구로 실생활 문제를 직접 정의하고 해결책을 설계해보는 프로젝트형 학습 기회를 함께 찾아주는 것이 실질적인 역량 향상에 도움이 됩니다.</p>
+        <a href="https://www.edaily.co.kr/News/Read?newsId=03794966645580776" target="_blank" rel="noopener">이데일리에서 자세히 보기 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026.09.08</div>
+        <h3>국립순천대 SW코딩캠프 성료 — 전남 중고생 41명, 팀 코딩으로 실전 문제 해결</h3>
+        <p>국립순천대학교 SW중심대학사업단이 9월 5일 전남 광양시 커뮤니티센터에서 '2026년 SCNU 전남청소년 SW코딩캠프'를 열어 중·고교생 41명(중등부 7팀, 고등부 8팀)이 참가했습니다. 참가팀은 "더 나은 우리 생활을 만드는 스마트 솔루션"을 주제로 C·C++·Python 중 하나를 골라 현장에서 공개된 문제를 팀 단위로 해결했으며, 생성형 AI와 개인 메신저 사용을 제한해 학생 스스로의 협업·문제 해결력을 평가했습니다. 중등부는 '만두좋아'팀, 고등부는 '광순이'팀이 각각 우승했고, 고등부 우승자 서승헌(순천 금당고) 학생은 "팀원들과 아이디어를 구체화하는 과정에서 협업의 중요성을 배웠다"고 소감을 밝혔습니다. 정답이 정해진 문제풀이가 아니라 즉석 주제를 팀워크로 풀어내는 실전형 캠프는 코딩 실력뿐 아니라 발표·협업 경험까지 쌓을 수 있어, 자녀가 코딩을 배운다면 지역 SW중심대학이 여는 이런 청소년 캠프나 경진대회에 팀 단위로 참가시켜 보는 것도 참고할 만합니다.</p>
+        <a href="https://www.dhnews.co.kr/news/view/1065577489619970" target="_blank" rel="noopener">대학저널에서 자세히 보기 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026.08.21</div>
+        <h3>제38회 국제정보올림피아드, 한국 대표팀 금2·은1·동1 — 종합 4위</h3>
+        <p>8월 9일부터 16일까지 우즈베키스탄 타슈켄트에서 열린 제38회 국제정보올림피아드(IOI)에서 한국 대표팀이 정민찬·양승민 학생 금메달, 변재우 학생 은메달, 손재원 학생 동메달을 획득하며 종합 4위를 기록했습니다. 국제정보올림피아드는 한국정보올림피아드(KOI) 등 국내 대회를 거쳐 선발된 학생들이 출전하는 최고 권위의 코딩·알고리즘 경시대회로, 어릴 때부터 꾸준히 알고리즘 사고력을 다진 결과가 국제무대에서도 빛을 발한 사례입니다.</p>
+        <a href="https://www.ioikorea.or.kr/notice/2026/08/21/ioi-2026-results/" target="_blank" rel="noopener">국제정보올림피아드 한국위원회에서 자세히 보기 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026.07.15</div>
+        <h3>국회 세미나서 "초등 '정보' 독립교과로 신설해야" 제안</h3>
+        <p>국회에서 열린 생성형 AI 리터러시 교육 세미나에서 김홍래 춘천교육대학교 교수가 초등학교 '정보' 과목을 독립 교과로 신설하자고 제안했습니다. 유치원부터 중학교까지 주 1시간 이상 편성하고, 저학년의 놀이 기반 컴퓨팅 사고부터 고학년의 블록 코딩, 알고리즘·AI 기초 윤리까지 단계적으로 심화하는 방안이 제시됐습니다.</p>
+        <a href="https://www.educhang.co.kr/news/articleView.html?idxno=9560" target="_blank" rel="noopener">교육언론창에서 자세히 보기 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026.07.03</div>
+        <h3>"AI 시대 초등 정보교육, 독립 교과화 필요" — 학교별 편차 문제 지적</h3>
+        <p>전자신문 기고에서 초등학교 정보교육이 현재 실과 교과 내 일부 영역으로만 편성돼 학교별 운영 편차가 크다는 문제가 제기됐습니다. 2026년 기준 초등 5~6학년에서 34시간 이상 정보수업이 운영 중이며, 한국정보교육학회는 유아부터 초등 6학년까지 컴퓨팅 시스템·데이터·알고리즘과 프로그래밍·인공지능·디지털 문화 5개 영역으로 구성된 체계적 교육과정을 개발했습니다.</p>
+        <a href="https://www.etnews.com/20260703000025" target="_blank" rel="noopener">전자신문에서 자세히 보기 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026.05.27</div>
+        <h3>'2026년 디지털새싹' 초중고생 16만 5천명 지원 — AI 특화과정 신설</h3>
+        <p>정부가 초·중·고 학생 16만 5,000명을 대상으로 한 '2026년 디지털새싹' 사업을 운영합니다. 45개 우수 기관이 개발한 267종의 AI·디지털 교육 프로그램을 학교·기관 단위로 8~12차시 이상 제공하며, 인공지능 활용 문제해결 능력을 키우는 'AI 특화과정'이 새로 생겼습니다. 도서벽지·농산어촌 지역 학생, 이주배경 학생, 특수교육대상 학생 3만 명을 위한 맞춤형 프로그램도 별도로 운영됩니다.</p>
+        <a href="https://ggnews.co.kr/117964" target="_blank" rel="noopener">경기뉴스에서 자세히 보기 →</a>
+      </div>
+      <div class="news-card">
+        <div class="news-date">2026.02.21</div>
+        <h3>AI디지털교과서 2026년 국어·사회·과학까지 확대 — 정보 교과는 2025년부터 이미 적용</h3>
+        <p>2025년 수학·영어·정보 교과에서 시작된 AI디지털교과서(AIDT)가 2026년에는 국어·사회·과학 등 주요 교과로 확대됩니다. 정부 로드맵상 2028년까지는 예체능 등 일부를 제외한 대부분 교과에 AIDT가 도입될 예정이며, 접속 지연을 1초 미만으로 유지하기 위해 전국 학교 무선 AP 교체와 10G급 인터넷망 확충도 함께 진행되고 있습니다. 정보(코딩) 교과는 이미 1년 앞서 AIDT를 도입해 운영 중인 셈입니다.</p>
+        <a href="https://www.kyobit.com/news/articleView.html?idxno=4218" target="_blank" rel="noopener">교육을 비추다에서 자세히 보기 →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-section">
+  <div class="wrap" style="max-width:560px; text-align:center;">
+    <h2>무료 시범수업으로<br>먼저 확인해보세요</h2>
+    <p style="margin-top:14px;">신청 후 간단한 상담을 거쳐 시범수업 일정을 잡아드립니다. 시범수업은 무료로 진행되며, 등록을 강요하지 않습니다.</p>
+    <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap; margin-top:24px;">
+      <a class="btn-primary" href="/#apply">무료 시범수업 신청</a>
+      <a class="btn-ghost-light" href="https://open.kakao.com/o/svHm7W8b" data-chat>🎧 채팅 문의</a>
+    </div>
+  </div>
+</section>
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo">코딩미</div>
+        <p>자바스크립트로 앱·게임을 만들고 파이썬으로 데이터를 분석하는<br>초중고 1:1 코딩 수업 코딩미입니다.</p>
+      </div>
+      <div class="foot-col">
+        <h4>바로가기</h4>
+        <a href="/#why-necessary">왜 필수인가</a>
+        <a href="/#process">진행 방식</a>
+        <a href="/#track-js">자바스크립트</a>
+        <a href="/#track-py">파이썬</a>
+        <a href="/elementary.html">초등코딩과외</a>
+        <a href="/middle.html">중학코딩과외</a>
+        <a href="/high.html">고등코딩과외</a>
+        <a href="/#news">뉴스</a>
+        <a href="/#faq">FAQ</a>
+        <a href="/areas/">지역별 코딩과외</a>
+      </div>
+      <div class="foot-col">
+        <h4>고객센터</h4>
+        <a href="https://open.kakao.com/o/svHm7W8b" data-chat>채팅 상담</a>
+        <a href="https://open.kakao.com/o/svHm7W8b" target="_blank" rel="noopener">카카오톡 문의</a>
+      </div>
+      <div class="foot-col">
+        <h4>관련 사이트</h4>
+        <a href="https://kukje-gwaoe.co.kr/" target="_blank" rel="noopener">국제학교전문과외 (국제학교 전문)</a>
+      </div>
+    </div>
+    <div class="foot-keywords">
+      <p><b>코딩 트랙</b>자바스크립트(웹·게임·앱) · 파이썬(데이터분석·AI)</p>
+      <p><b>대상</b>초등 저학년 · 초등 고학년 · 중학생 · 고등학생</p>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 코딩미. All rights reserved.</span>
+      <span>전국 서비스(화상) · 상담 평일 10:00–20:00</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ---------- Mobile nav toggle ---------- */
+(function(){
+  const burgerBtn = document.getElementById('burgerBtn');
+  const mobileNav = document.getElementById('mobileNav');
+  burgerBtn.addEventListener('click', () => {
+    const isOpen = mobileNav.classList.toggle('open');
+    burgerBtn.classList.toggle('active', isOpen);
+    burgerBtn.setAttribute('aria-expanded', isOpen);
+  });
+  mobileNav.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      mobileNav.classList.remove('open');
+      burgerBtn.classList.remove('active');
+      burgerBtn.setAttribute('aria-expanded', 'false');
+    });
+  });
+})();
+
+/* ---------- FAQ accordion ---------- */
+document.querySelectorAll('.faq-q').forEach(q => {
+  if(!q.parentElement.classList.contains('faq-item')) return;
+  q.addEventListener('click', () => {
+    const item = q.parentElement;
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if(!wasOpen) item.classList.add('open');
+  });
+});
+</script>
+
+<script defer src="/assets/visit-alert.js" data-site="코딩미"></script>
+<script defer src="/assets/chat.js"></script>
+</body>
+</html>
